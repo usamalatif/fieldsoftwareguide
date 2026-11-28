@@ -112,6 +112,11 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [FieldEdge vs Service Fusion](${site.url}/compare/fieldedge-vs-service-fusion): quote-only annual memberships on Xplor terms vs published prices with unlimited users, HVAC dispatch and agreements
 - [ServiceM8 vs Kickserv](${site.url}/compare/servicem8-vs-kickserv): pricing by jobs a month with unlimited users vs user-capped plans, cost by crew size and job volume, QuickBooks and fees
 - [FieldEdge vs Workiz](${site.url}/compare/fieldedge-vs-workiz): two quote-only tools compared on renewal notice, price increase rules, plans, QuickBooks and phones
+- [GorillaDesk vs FieldRoutes](${site.url}/compare/gorilladesk-vs-fieldroutes): pest control and lawn care tools compared: per-route published prices vs quote-only pricing by active customers, contract terms and usage fees
+- [Jobber vs QuoteIQ](${site.url}/compare/jobber-vs-quoteiq): how each prices users, yearly billing, payment fees and terms
+- [Housecall Pro vs QuoteIQ](${site.url}/compare/housecall-pro-vs-quoteiq): user caps and extra-user costs by team size, add-ons, card fees and terms
+- [FieldRoutes Alternatives](${site.url}/compare/fieldroutes-alternatives): options for pest control and lawn care businesses compared by billing basis, contract terms and features
+- [QuoteIQ Alternatives](${site.url}/compare/quoteiq-alternatives): options compared by how they price users or jobs, contract and cancellation terms and card fees
 - [FieldEdge Alternatives](${site.url}/compare/fieldedge-alternatives): FieldEdge alternatives compared on published pricing, trials, QuickBooks Desktop, flat rate and FieldEdge's published contract terms
 - [Field Service Invoicing Software](${site.url}/guides/field-service-invoicing-software): card and ACH processing fees, reminders, progress billing and QuickBooks sync by plan
 - [Field Service Quoting Software](${site.url}/guides/field-service-quoting-software): quote options, e-signature, deposits, follow-ups and financing by plan

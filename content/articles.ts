@@ -97,4 +97,10 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/fieldedge-vs-service-fusion': { firstPublished: '2026-11-28', contentUpdated: '2026-11-28' },
   '/compare/servicem8-vs-kickserv': { firstPublished: '2026-11-28', contentUpdated: '2026-11-28' },
   '/compare/fieldedge-vs-workiz': { firstPublished: '2026-11-28', contentUpdated: '2026-11-28' },
+  // Batch 24 drafts: set firstPublished and contentUpdated to the merge day when published.
+  '/compare/gorilladesk-vs-fieldroutes': { contentUpdated: '2026-11-28' },
+  '/compare/jobber-vs-quoteiq': { contentUpdated: '2026-11-28' },
+  '/compare/housecall-pro-vs-quoteiq': { contentUpdated: '2026-11-28' },
+  '/compare/fieldroutes-alternatives': { contentUpdated: '2026-11-28' },
+  '/compare/quoteiq-alternatives': { contentUpdated: '2026-11-28' },
 }

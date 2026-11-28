@@ -323,6 +323,12 @@ export default function ComparePage() {
             <Link href="/compare/fieldedge-vs-service-fusion" className="font-semibold text-orange-600 dark:text-orange-400">FieldEdge vs Service Fusion</Link>,{' '}
             <Link href="/compare/fieldedge-vs-workiz" className="font-semibold text-orange-600 dark:text-orange-400">FieldEdge vs Workiz</Link> and{' '}
             <Link href="/compare/servicem8-vs-kickserv" className="font-semibold text-orange-600 dark:text-orange-400">ServiceM8 vs Kickserv</Link>.
+            Pest control, lawn care and quoting tools:{' '}
+            <Link href="/compare/gorilladesk-vs-fieldroutes" className="font-semibold text-orange-600 dark:text-orange-400">GorillaDesk vs FieldRoutes</Link>,{' '}
+            <Link href="/compare/fieldroutes-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">FieldRoutes alternatives</Link>,{' '}
+            <Link href="/compare/jobber-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs QuoteIQ</Link>,{' '}
+            <Link href="/compare/housecall-pro-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs QuoteIQ</Link> and{' '}
+            <Link href="/compare/quoteiq-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">QuoteIQ alternatives</Link>.
           </p>
         </section>
 
