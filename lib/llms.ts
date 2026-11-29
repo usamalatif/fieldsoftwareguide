@@ -117,6 +117,11 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Housecall Pro vs QuoteIQ](${site.url}/compare/housecall-pro-vs-quoteiq): user caps and extra-user costs by team size, add-ons, card fees and terms
 - [FieldRoutes Alternatives](${site.url}/compare/fieldroutes-alternatives): options for pest control and lawn care businesses compared by billing basis, contract terms and features
 - [QuoteIQ Alternatives](${site.url}/compare/quoteiq-alternatives): options compared by how they price users or jobs, contract and cancellation terms and card fees
+- [Jobber vs Synchroteam](${site.url}/compare/jobber-vs-synchroteam): user bands vs per-user pricing, annual vs monthly billing, route optimization, card fees and terms
+- [ServiceTitan vs Zuper](${site.url}/compare/servicetitan-vs-zuper): two quote-only tools compared on packages, contract length, renewal and price change rules, payment fees and data export
+- [GorillaDesk vs QuoteIQ](${site.url}/compare/gorilladesk-vs-quoteiq): per-route pricing with unlimited users vs plans with users included, cost by routes and team size, fees and terms
+- [Synchroteam Alternatives](${site.url}/compare/synchroteam-alternatives): options compared by billing basis, published prices and contract terms
+- [Zuper Alternatives](${site.url}/compare/zuper-alternatives): published-price and quote-only options compared on contract terms, renewal and fees
 - [FieldEdge Alternatives](${site.url}/compare/fieldedge-alternatives): FieldEdge alternatives compared on published pricing, trials, QuickBooks Desktop, flat rate and FieldEdge's published contract terms
 - [Field Service Invoicing Software](${site.url}/guides/field-service-invoicing-software): card and ACH processing fees, reminders, progress billing and QuickBooks sync by plan
 - [Field Service Quoting Software](${site.url}/guides/field-service-quoting-software): quote options, e-signature, deposits, follow-ups and financing by plan

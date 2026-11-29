@@ -329,6 +329,12 @@ export default function ComparePage() {
             <Link href="/compare/jobber-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs QuoteIQ</Link>,{' '}
             <Link href="/compare/housecall-pro-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs QuoteIQ</Link> and{' '}
             <Link href="/compare/quoteiq-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">QuoteIQ alternatives</Link>.
+            Synchroteam and Zuper:{' '}
+            <Link href="/compare/jobber-vs-synchroteam" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Synchroteam</Link>,{' '}
+            <Link href="/compare/servicetitan-vs-zuper" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs Zuper</Link>,{' '}
+            <Link href="/compare/gorilladesk-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">GorillaDesk vs QuoteIQ</Link>,{' '}
+            <Link href="/compare/synchroteam-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Synchroteam alternatives</Link> and{' '}
+            <Link href="/compare/zuper-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Zuper alternatives</Link>.
           </p>
         </section>
 
