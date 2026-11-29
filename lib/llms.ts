@@ -159,6 +159,9 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Zuper Pricing](${site.url}/pricing/zuper): Zuper publishes no subscription prices; Starter, Core and Premium, Zuper Pay card and ACH fees, support plans and auto-renewing terms
 - [FieldRoutes Pricing](${site.url}/pricing/fieldroutes): FieldRoutes Growth and Corporate priced by active customers on request, two-year initial term, renewal increases and published usage fees
 - [QuoteIQ Pricing](${site.url}/pricing/quoteiq): five plans from $29.99 to $699.99 a month for 1 to 20 users, $25 per extra user, yearly billing, IQ Credits, add-ons and card fees
+- [PestPac Pricing](${site.url}/pricing/pestpac): PestPac publishes no prices; its packages, how the WorkWave contract renews, renewal price rules and payment fees
+- [Service Autopilot Pricing](${site.url}/pricing/service-autopilot): Startup $49, Pro $199 and Pro Plus $499 a month on annual rates plus a sign-up fee, licenses per plan, Elite quote-only
+- [Markate Pricing](${site.url}/pricing/markate): $49.95 a month or $45.95 billed yearly plus $5 per active employee, add-on prices, payment fees and contract terms
 - [Best for Small Business](${site.url}/for-small-business): verified 1-user and 5-user pricing
 - [By Business Size](${site.url}/by-size): solo operator to enterprise
 - [How We Review](${site.url}/how-we-review): our pricing-confidence standard
