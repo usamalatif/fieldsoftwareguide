@@ -102,10 +102,9 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/housecall-pro-vs-quoteiq': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
   '/compare/fieldroutes-alternatives': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
   '/compare/quoteiq-alternatives': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
-  // Batch 25 drafts: set firstPublished and contentUpdated to the merge day when published.
-  '/compare/jobber-vs-synchroteam': { contentUpdated: '2026-11-29' },
-  '/compare/servicetitan-vs-zuper': { contentUpdated: '2026-11-29' },
-  '/compare/gorilladesk-vs-quoteiq': { contentUpdated: '2026-11-29' },
-  '/compare/synchroteam-alternatives': { contentUpdated: '2026-11-29' },
-  '/compare/zuper-alternatives': { contentUpdated: '2026-11-29' },
+  '/compare/jobber-vs-synchroteam': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
+  '/compare/servicetitan-vs-zuper': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
+  '/compare/gorilladesk-vs-quoteiq': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
+  '/compare/synchroteam-alternatives': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
+  '/compare/zuper-alternatives': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
 }
