@@ -97,4 +97,9 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/fieldedge-vs-service-fusion': { firstPublished: '2026-11-28', contentUpdated: '2026-11-28' },
   '/compare/servicem8-vs-kickserv': { firstPublished: '2026-11-28', contentUpdated: '2026-11-28' },
   '/compare/fieldedge-vs-workiz': { firstPublished: '2026-11-28', contentUpdated: '2026-11-28' },
+  '/compare/gorilladesk-vs-fieldroutes': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
+  '/compare/jobber-vs-quoteiq': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
+  '/compare/housecall-pro-vs-quoteiq': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
+  '/compare/fieldroutes-alternatives': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
+  '/compare/quoteiq-alternatives': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
 }
