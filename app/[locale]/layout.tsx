@@ -62,6 +62,11 @@ export default async function LocaleLayout({
             strategy="afterInteractive"
           />
         )}
+        {site.gtmId && (
+          <Script id="gtm-init" strategy="afterInteractive">
+            {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${site.gtmId}');`}
+          </Script>
+        )}
         {site.gaMeasurementId && (
           <>
             <Script
@@ -78,6 +83,16 @@ gtag('config', '${site.gaMeasurementId}');`}
         )}
       </head>
       <body className="min-h-screen bg-white antialiased dark:bg-[#0B0F17]">
+        {site.gtmId && (
+          <noscript>
+            <iframe
+              src={`https://www.googletagmanager.com/ns.html?id=${site.gtmId}`}
+              height="0"
+              width="0"
+              style={{ display: 'none', visibility: 'hidden' }}
+            />
+          </noscript>
+        )}
         <Header locale={locale as Locale} dict={dict} />
         <main>{children}</main>
         <Footer locale={locale as Locale} dict={dict} />

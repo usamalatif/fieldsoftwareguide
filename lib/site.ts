@@ -18,6 +18,8 @@ export const site = {
   adsenseClient: null as string | null,
   // Google Analytics 4 measurement ID (gtag.js). Null = no analytics markup.
   gaMeasurementId: 'G-VFL6YGR44D' as string | null,
+  // Google Tag Manager container ID. Null = no GTM markup.
+  gtmId: 'GTM-TDVSWFSM' as string | null,
   // ── Nav ─────────────────────────────────────────────────────────
   nav: [
     { label: 'By Industry', href: '/by-industry' },
