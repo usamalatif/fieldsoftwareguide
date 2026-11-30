@@ -341,6 +341,12 @@ export default function ComparePage() {
             <Link href="/compare/pestpac-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">PestPac alternatives</Link>,{' '}
             <Link href="/compare/jobber-vs-markate" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Markate</Link> and{' '}
             <Link href="/compare/service-autopilot-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Service Autopilot alternatives</Link>.
+            Small-team pairs:{' '}
+            <Link href="/compare/housecall-pro-vs-markate" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs Markate</Link>,{' '}
+            <Link href="/compare/servicem8-vs-synchroteam" className="font-semibold text-orange-600 dark:text-orange-400">ServiceM8 vs Synchroteam</Link>,{' '}
+            <Link href="/compare/tradify-vs-synchroteam" className="font-semibold text-orange-600 dark:text-orange-400">Tradify vs Synchroteam</Link>,{' '}
+            <Link href="/compare/kickserv-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Kickserv vs QuoteIQ</Link> and{' '}
+            <Link href="/compare/markate-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Markate alternatives</Link>.
           </p>
         </section>
 
