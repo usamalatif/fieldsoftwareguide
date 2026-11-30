@@ -143,6 +143,9 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Job Costing Software for Contractors](${site.url}/guides/job-costing-software-for-contractors): which plan unlocks job costing in 11 tools, what each tracks and how job profit is reported
 - [Contractor Time Tracking Software](${site.url}/guides/contractor-time-tracking-software): clock in, job timers, GPS on time entries, payroll export and timesheet-only users in 10 tools
 - [Field Service Customer Portal](${site.url}/guides/customer-portal-software): which tools include a client portal, on which plan, and what customers can do in it
+- [Work Order Management Software](${site.url}/guides/work-order-management-software): how each tool creates, assigns and tracks work orders, with checklists, photos, signatures and recurring jobs by plan
+- [Field Service CRM Software](${site.url}/guides/field-service-crm-software): customer and property records, service history, leads, follow-ups and review requests, and which plan includes them
+- [Pesticide Application Record Software](${site.url}/guides/pesticide-application-record-software): chemical records for pest, lawn, mosquito and tree work by vendor and plan
 - [Free FSM Software](${site.url}/free): what is actually free, verified on vendor sites
 - [QuickBooks Compatibility](${site.url}/quickbooks): which FSM tools sync with QuickBooks Online vs Desktop
 - [Field Service Software Pricing](${site.url}/pricing): published prices, 1 to 15 user costs, billing terms, add-ons and payment fees for six FSM platforms; which tools are quote-only
