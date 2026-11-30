@@ -73,10 +73,9 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/pricing/zuper': { firstPublished: '2026-11-28', contentUpdated: '2026-11-28' },
   '/pricing/fieldroutes': { firstPublished: '2026-11-28', contentUpdated: '2026-11-28' },
   '/pricing/quoteiq': { firstPublished: '2026-11-28', contentUpdated: '2026-11-28' },
-  // Batch 26 drafts: set firstPublished and contentUpdated to the merge day when published.
-  '/pricing/pestpac': { contentUpdated: '2026-11-29' },
-  '/pricing/service-autopilot': { contentUpdated: '2026-11-29' },
-  '/pricing/markate': { contentUpdated: '2026-11-29' },
+  '/pricing/pestpac': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/pricing/service-autopilot': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/pricing/markate': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/compare/servicem8-vs-tradify': { firstPublished: '2026-11-26', contentUpdated: '2026-11-26' },
   '/compare/tradify-vs-fergus': { firstPublished: '2026-11-26', contentUpdated: '2026-11-26' },
   '/compare/servicem8-vs-fergus': { firstPublished: '2026-11-26', contentUpdated: '2026-11-26' },
