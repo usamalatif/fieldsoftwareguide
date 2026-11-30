@@ -110,4 +110,9 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/gorilladesk-vs-quoteiq': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
   '/compare/synchroteam-alternatives': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
   '/compare/zuper-alternatives': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
+  '/compare/gorilladesk-vs-pestpac': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/compare/fieldroutes-vs-pestpac': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/compare/jobber-vs-markate': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/compare/pestpac-alternatives': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/compare/service-autopilot-alternatives': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
 }
