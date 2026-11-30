@@ -165,6 +165,9 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Field Service GPS Tracking Software](${site.url}/guides/field-service-gps-tracking-software): vehicle and technician GPS by tool and plan, included or add-on, and published prices
 - [Contractor Review Management Software](${site.url}/guides/contractor-review-management-software): review requests and Google review tools by tool and plan, included or add-on, and published prices
 - [Field Service Software Free Trials](${site.url}/guides/field-service-software-free-trial): trial length, card requirements, what a trial includes and which vendors offer a demo only
+- [Online Booking Software for Contractors](${site.url}/guides/online-booking-software-for-contractors): which plans let customers book or request work online, what the booking form can do and what it costs
+- [Field Service Forms and Checklists](${site.url}/guides/field-service-forms-and-checklists): custom forms, job checklists, photos and signatures by plan
+- [Customer Financing for Contractors](${site.url}/guides/contractor-financing-software): which field service tools offer consumer financing on quotes and invoices, the lending partner and plan placement
 - [Free FSM Software](${site.url}/free): what is actually free, verified on vendor sites
 - [QuickBooks Compatibility](${site.url}/quickbooks): which FSM tools sync with QuickBooks Online vs Desktop
 - [Field Service Software Pricing](${site.url}/pricing): published prices, 1 to 15 user costs, billing terms, add-ons and payment fees for six FSM platforms; which tools are quote-only
