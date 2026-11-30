@@ -232,7 +232,7 @@ export default function ContractorReviewManagementSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Where a tool documents how it asks for reviews, it does so after the job is paid or completed, by
             text or email, with a link to your Google review page. <strong>QuoteIQ</strong> sends customers to

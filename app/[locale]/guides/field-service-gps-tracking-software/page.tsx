@@ -267,7 +267,7 @@ export default function FieldServiceGpsTrackingSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Field service tools track location in two ways. <strong>Technician tracking</strong> comes from the
             mobile app on each phone and is usually part of a plan: <strong>ServiceM8</strong> on every plan

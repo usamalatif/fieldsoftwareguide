@@ -284,7 +284,7 @@ export default function FieldServiceSoftwareFreeTrialPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Twelve of the 21 tools we track advertise a free trial. Most run <strong>14 days with no card</strong>:
             Jobber (Grow plan), Housecall Pro (MAX), ServiceM8, Tradify, Fergus (Essentials), GorillaDesk, Markate
