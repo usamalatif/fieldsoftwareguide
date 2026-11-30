@@ -110,4 +110,10 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/gorilladesk-vs-quoteiq': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
   '/compare/synchroteam-alternatives': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
   '/compare/zuper-alternatives': { firstPublished: '2026-11-29', contentUpdated: '2026-11-29' },
+  // Batch 27 drafts: set firstPublished and contentUpdated to the merge day when published.
+  '/compare/gorilladesk-vs-pestpac': { contentUpdated: '2026-11-30' },
+  '/compare/fieldroutes-vs-pestpac': { contentUpdated: '2026-11-30' },
+  '/compare/jobber-vs-markate': { contentUpdated: '2026-11-30' },
+  '/compare/pestpac-alternatives': { contentUpdated: '2026-11-30' },
+  '/compare/service-autopilot-alternatives': { contentUpdated: '2026-11-30' },
 }

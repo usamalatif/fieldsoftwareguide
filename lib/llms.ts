@@ -122,6 +122,11 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [GorillaDesk vs QuoteIQ](${site.url}/compare/gorilladesk-vs-quoteiq): per-route pricing with unlimited users vs plans with users included, cost by routes and team size, fees and terms
 - [Synchroteam Alternatives](${site.url}/compare/synchroteam-alternatives): options compared by billing basis, published prices and contract terms
 - [Zuper Alternatives](${site.url}/compare/zuper-alternatives): published-price and quote-only options compared on contract terms, renewal and fees
+- [GorillaDesk vs PestPac](${site.url}/compare/gorilladesk-vs-pestpac): pest control software with published per-route prices vs quote-only WorkWave contracts, renewal and price rules, fees and data at exit
+- [FieldRoutes vs PestPac](${site.url}/compare/fieldroutes-vs-pestpac): two quote-only pest control tools compared on what drives price, initial term, renewal notice, price rules, usage and payment fees
+- [Jobber vs Markate](${site.url}/compare/jobber-vs-markate): user bands vs a base price plus $5 per active employee, cost by team size, add-ons, payment fees and terms
+- [PestPac Alternatives](${site.url}/compare/pestpac-alternatives): pest control options compared by published vs quote-only pricing, billing basis and contract terms
+- [Service Autopilot Alternatives](${site.url}/compare/service-autopilot-alternatives): lawn care, landscaping and cleaning options compared by how they price, published fees and documented terms
 - [FieldEdge Alternatives](${site.url}/compare/fieldedge-alternatives): FieldEdge alternatives compared on published pricing, trials, QuickBooks Desktop, flat rate and FieldEdge's published contract terms
 - [Field Service Invoicing Software](${site.url}/guides/field-service-invoicing-software): card and ACH processing fees, reminders, progress billing and QuickBooks sync by plan
 - [Field Service Quoting Software](${site.url}/guides/field-service-quoting-software): quote options, e-signature, deposits, follow-ups and financing by plan

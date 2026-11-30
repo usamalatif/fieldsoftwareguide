@@ -335,6 +335,12 @@ export default function ComparePage() {
             <Link href="/compare/gorilladesk-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">GorillaDesk vs QuoteIQ</Link>,{' '}
             <Link href="/compare/synchroteam-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Synchroteam alternatives</Link> and{' '}
             <Link href="/compare/zuper-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Zuper alternatives</Link>.
+            PestPac, Markate and Service Autopilot:{' '}
+            <Link href="/compare/gorilladesk-vs-pestpac" className="font-semibold text-orange-600 dark:text-orange-400">GorillaDesk vs PestPac</Link>,{' '}
+            <Link href="/compare/fieldroutes-vs-pestpac" className="font-semibold text-orange-600 dark:text-orange-400">FieldRoutes vs PestPac</Link>,{' '}
+            <Link href="/compare/pestpac-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">PestPac alternatives</Link>,{' '}
+            <Link href="/compare/jobber-vs-markate" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Markate</Link> and{' '}
+            <Link href="/compare/service-autopilot-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Service Autopilot alternatives</Link>.
           </p>
         </section>
 
