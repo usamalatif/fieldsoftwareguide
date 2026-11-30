@@ -14,7 +14,10 @@ import type { Industry } from '@/lib/industries'
  * (checked 2026-11-21). Specialists: LMN publishes Starter $297 and Professional $648 a month billed
  * monthly after a one-time onboarding fee; Aspire Crew Control publishes $39 and $59 a month per crew
  * (billing basis not stated); Aspire and PropertyIntel publish no prices. Service Autopilot and
- * Yardbook could not be read. No vendor confirmed chemical or fertilizer application records.
+ * Yardbook could not be read. Corrected 2026-11-30: an earlier version said no vendor documented
+ * chemical records; Jobber (select plans, entered on jobber.com), QuoteIQ (Pro and above) and Service
+ * Autopilot (Pro) document chemical tracking, per the sources used on
+ * /guides/pesticide-application-record-software.
  * Black Friday promotions are not mentioned.
  */
 export const landscaping: Industry = {
@@ -27,7 +30,7 @@ export const landscaping: Industry = {
   datePublished: '2026-11-21',
 
   answer:
-    'Landscaping and lawn care run on recurring visits and tight routes, so check where route optimization and seasonal billing sit before you compare prices. Jobber (from $29/month billed annually) lists landscaping and lawn care among its industries and puts route optimization on Connect ($99/month for one user). Housecall Pro (from $59/month) limits route optimization and Recurring Service Plans to MAX ($299/month for up to 8 users). ServiceTitan sells lawn treatment memberships and bulk booking with routing by quote, and sells Aspire to larger commercial landscapers. Workiz (quote only) has lawn and landscaping pages, with service plans on Ultimate. Landscape-specific tools publish prices too: LMN starts at $297/month for a lead and five crew licenses, and Aspire Crew Control at $39/month per crew. None of the tools we checked documents chemical or fertilizer application records, so ask in the demo if you apply treatments.',
+    'Landscaping and lawn care run on recurring visits and tight routes, so check where route optimization and seasonal billing sit before you compare prices. Jobber (from $29/month billed annually) lists landscaping and lawn care among its industries and puts route optimization on Connect ($99/month for one user). Housecall Pro (from $59/month) limits route optimization and Recurring Service Plans to MAX ($299/month for up to 8 users). ServiceTitan sells lawn treatment memberships and bulk booking with routing by quote, and sells Aspire to larger commercial landscapers. Workiz (quote only) has lawn and landscaping pages, with service plans on Ultimate. Landscape-specific tools publish prices too: LMN starts at $297/month for a lead and five crew licenses, and Aspire Crew Control at $39/month per crew. Jobber documents chemical tracking on select plans, and QuoteIQ and Service Autopilot from their Pro plans, so check the plan if you apply treatments.',
 
   intro:
     'A landscaping or lawn care company earns its margin on the route. Weekly mowing, seasonal cleanups and treatment programs repeat all year, so the software has to create recurring visits on its own, group them into efficient daily routes for each crew, track crew time on site, and bill either per visit or on a seasonal schedule. Larger companies add estimating for installs, equipment costs and job costing by property. Snow removal often fills the winter. Generalist FSM tools cover recurring scheduling and billing well; job costing by crew, property measurement and commercial maintenance contracts are where landscape-specific platforms like LMN and Aspire focus.',
@@ -162,7 +165,7 @@ export const landscaping: Industry = {
     'Assuming every plan includes route optimization. Jobber starts it on Connect and Housecall Pro only on MAX.',
     'Comparing per-crew, per-user and flat-plan prices as if they were the same. Aspire Crew Control prices per crew, LMN by license bundle, and Jobber and Housecall Pro by plan and user count.',
     'Forgetting onboarding fees. LMN’s published monthly prices apply after a one-time onboarding fee.',
-    'Expecting chemical or fertilizer application records by default. None of the tools we checked documents them, so ask in the demo if you apply treatments.',
+    'Expecting chemical or fertilizer records on every plan. Jobber documents chemical tracking on select plans, and QuoteIQ and Service Autopilot from their Pro plans, so check which plan carries it and what each record stores.',
   ],
 
   faqs: [
@@ -189,7 +192,7 @@ export const landscaping: Industry = {
     {
       question: 'Does landscaping software track fertilizer and chemical applications?',
       answer:
-        'None of the tools we checked documents chemical or fertilizer application records as a feature. ServiceTitan’s lawn page mentions notes on previous lawn treatments and tracking lawn treatment products. If you need application records for compliance, ask each vendor to show them in a demo.',
+        'Some do. Jobber documents chemical tracking with registration numbers and target pests on select plans, entered on jobber.com rather than the mobile app. QuoteIQ includes chemical tracking from Pro ($199.99 a month for 4 users), and Service Autopilot lists chemical tracking from its Pro plan. ServiceTitan’s lawn page mentions notes on previous lawn treatments and tracking lawn treatment products. If you need application records for compliance, ask each vendor to show the record it stores in a demo.',
     },
     {
       question: 'Which landscaping software works with QuickBooks Desktop?',
@@ -198,7 +201,7 @@ export const landscaping: Industry = {
     },
   ],
 
-  lastUpdated: '2026-11-21',
+  lastUpdated: '2026-11-30',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-21' },
@@ -223,5 +226,10 @@ export const landscaping: Industry = {
     { name: 'Aspire Crew Control (per-crew pricing)', url: 'https://www.youraspire.com/products/crew-control', checked: '2026-11-21' },
     { name: 'Aspire landscape business software', url: 'https://www.youraspire.com/industries/landscape-business-software', checked: '2026-11-21' },
     { name: 'Aspire PropertyIntel (aerial measuring)', url: 'https://www.youraspire.com/products/propertyintel', checked: '2026-11-21' },
+    { name: 'Jobber chemical tracking (registration numbers, target pests)', url: 'https://www.getjobber.com/features/chemical-tracking/', checked: '2026-11-07' },
+    { name: 'Jobber help: chemical tracking (select plans, jobber.com only)', url: 'https://help.getjobber.com/en/articles/chemical-tracking/', checked: '2026-11-07' },
+    { name: 'QuoteIQ chemical tracking (Pro and above)', url: 'https://myquoteiq.com/features/chemical-tracking/', checked: '2026-11-30' },
+    { name: 'QuoteIQ pricing', url: 'https://myquoteiq.com/pricing/', checked: '2026-11-28' },
+    { name: 'Service Autopilot pricing (chemical tracking on Pro)', url: 'https://www.serviceautopilot.com/pricing/', checked: '2026-11-29' },
   ],
 }
