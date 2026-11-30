@@ -146,6 +146,9 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Work Order Management Software](${site.url}/guides/work-order-management-software): how each tool creates, assigns and tracks work orders, with checklists, photos, signatures and recurring jobs by plan
 - [Field Service CRM Software](${site.url}/guides/field-service-crm-software): customer and property records, service history, leads, follow-ups and review requests, and which plan includes them
 - [Pesticide Application Record Software](${site.url}/guides/pesticide-application-record-software): chemical records for pest, lawn, mosquito and tree work by vendor and plan
+- [Contractor Texting Software](${site.url}/guides/contractor-texting-software): reminders, on-my-way texts, two-way texting, business numbers and per-text fees by tool and plan
+- [Field Service Reporting Software](${site.url}/guides/field-service-reporting-software): which reports each tool documents, custom reports and exports, and which plan unlocks them
+- [Field Service Mobile App](${site.url}/guides/field-service-mobile-app): iPhone, Android and tablet support, what technicians can do in the app, and which plan or license gives access
 - [Free FSM Software](${site.url}/free): what is actually free, verified on vendor sites
 - [QuickBooks Compatibility](${site.url}/quickbooks): which FSM tools sync with QuickBooks Online vs Desktop
 - [Field Service Software Pricing](${site.url}/pricing): published prices, 1 to 15 user costs, billing terms, add-ons and payment fees for six FSM platforms; which tools are quote-only
