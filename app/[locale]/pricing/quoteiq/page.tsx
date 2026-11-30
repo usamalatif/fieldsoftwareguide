@@ -26,8 +26,9 @@ import { articleDates } from '@/content/articles'
  * Not used: the pricing page countdown offer and promo code, ratings and review counts, QuoteIQ
  * claims about competitors, prices from before October 2026, "lifetime plans" (named only in the
  * Terms refund clause, with no price published), ACH, dispute and payout details (not stated), and
- * third-party price listings. Cost examples are arithmetic on published prices. Nothing tested
- * hands-on.
+ * third-party price listings. Cost examples are arithmetic on published prices; the team-cost table
+ * was corrected on 2026-11-30 to show Essentials plus extra users as the lowest total at every size (it
+ * had shown higher plans as the cheapest). Nothing tested hands-on.
  */
 
 const PATH = '/pricing/quoteiq'
@@ -111,12 +112,12 @@ const plans: {
   },
 ]
 
-const teamCosts: { team: string; plan: string; math: string; total: string }[] = [
-  { team: '1 user', plan: 'Essentials', math: '$29.99', total: '$29.99' },
-  { team: '3 users', plan: 'Beginner + 1 extra user', math: '$99.99 + $25', total: '$124.99' },
-  { team: '6 users', plan: 'Pro + 2 extra users', math: '$199.99 + (2 × $25)', total: '$249.99' },
-  { team: '12 users', plan: 'Elite + 2 extra users', math: '$299.99 + (2 × $25)', total: '$349.99' },
-  { team: '20 users', plan: 'Max', math: '$699.99', total: '$699.99' },
+const teamCosts: { team: string; lowest: string; higher: string }[] = [
+  { team: '1 user', lowest: 'Essentials: $29.99', higher: 'Beginner (2 users included): $99.99' },
+  { team: '3 users', lowest: 'Essentials + 2 extra users: $29.99 + (2 × $25) = $79.99', higher: 'Beginner + 1 extra user: $99.99 + $25 = $124.99; Pro (4 users included): $199.99' },
+  { team: '6 users', lowest: 'Essentials + 5 extra users: $29.99 + (5 × $25) = $154.99', higher: 'Pro + 2 extra users: $199.99 + (2 × $25) = $249.99' },
+  { team: '12 users', lowest: 'Essentials + 11 extra users: $29.99 + (11 × $25) = $304.99', higher: 'Elite + 2 extra users: $299.99 + (2 × $25) = $349.99' },
+  { team: '20 users', lowest: 'Essentials + 19 extra users: $29.99 + (19 × $25) = $504.99', higher: 'Elite + 10 extra users: $299.99 + (10 × $25) = $549.99; Max (20 users included): $699.99' },
 ]
 
 const addons: { item: string; price: string; source: string }[] = [
@@ -278,7 +279,7 @@ export default function QuoteIQPricingPage() {
             <table className="tnum w-full border-collapse text-left">
               <thead>
                 <tr className="bg-slate-900">
-                  {['Team', 'Plan', 'Math', 'Per month'].map((h) => (
+                  {['Team', 'Lowest total (Essentials + extra users)', 'Higher plan with more features'].map((h) => (
                     <th key={h} className={TH}>{h}</th>
                   ))}
                 </tr>
@@ -287,18 +288,19 @@ export default function QuoteIQPricingPage() {
                 {teamCosts.map((r) => (
                   <tr key={r.team} className={ROW}>
                     <td className={TD1}>{r.team}</td>
-                    <td className={TD}>{r.plan}</td>
-                    <td className={TD}>{r.math}</td>
-                    <td className={TD}>{r.total}</td>
+                    <td className={TD}>{r.lowest}</td>
+                    <td className={TD}>{r.higher}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
           <p className="mt-3 text-[13px] text-slate-500 dark:text-slate-400">
-            Each row uses the cheapest plan that holds the team with extra users added; a higher plan may be worth it
-            for its features. Three users on Beginner plus one extra user ($124.99) costs less than Pro ($199.99),
-            but Pro adds QuickBooks Online, job costing and automation.
+            QuoteIQ sells extra users at $25 a month on any paid plan, so Essentials plus extra users is the lowest
+            total at every team size. Essentials does not include the features listed for higher plans: satellite
+            measuring on Beginner, QuickBooks Online, job costing and automation on Pro, and route optimization and
+            self-booking on Elite. The right column shows a higher plan that holds more of the team; pick the plan
+            by features first, then add users.
           </p>
         </section>
 

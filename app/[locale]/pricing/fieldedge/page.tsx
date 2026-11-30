@@ -16,7 +16,9 @@ import { articleDates } from '@/content/articles'
  * estimates, per the site's pricing policy. Plan contents, licenses, trial, memberships, training
  * and payments were checked on fieldedge.com on 2026-11-24; contract terms come from the Xplor US
  * SaaS terms FieldEdge links as its Service Agreement (checked 2026-11-20). Published-price
- * comparisons reuse the site's verified pricing data (dates in `sources`). Nothing tested hands-on.
+ * comparisons reuse the site's verified pricing data (dates in `sources`). The MarketingEdge row was
+ * rechecked on 2026-11-30: "Call for Pricing" on Select and Premier (it had read "No"), and the FAQ
+ * says it can be added to those tiers. Nothing tested hands-on.
  */
 
 const PATH = '/pricing/fieldedge'
@@ -54,7 +56,7 @@ const planRows: { feature: string; select: string; premier: string; elite: strin
   { feature: 'Performance, commission and prospect tracking', select: 'No', premier: 'Included', elite: 'Included' },
   { feature: 'Outbound call recording', select: 'No', premier: 'No', elite: 'Included' },
   { feature: 'Proposal Pro and Consumer Management Portal', select: 'Call for pricing', premier: 'Call for pricing', elite: 'Included' },
-  { feature: 'MarketingEdge with 2-way texting', select: 'No', premier: 'No', elite: 'Included' },
+  { feature: 'MarketingEdge (email, two-way texting, forms, campaigns)', select: 'Call for pricing', premier: 'Call for pricing', elite: 'Included' },
   { feature: 'Support', select: 'Chat', premier: 'Email or phone', elite: 'Dedicated customer success rep' },
 ]
 
@@ -105,6 +107,7 @@ const faqs = [
 
 const sources = [
   { name: 'FieldEdge pricing (plans, licenses, trial, annual memberships, feature table, FAQ)', url: 'https://fieldedge.com/pricing/', checked: '2026-11-24' },
+  { name: 'FieldEdge pricing (MarketingEdge by plan; FAQ: can be added to Select and Premier)', url: 'https://fieldedge.com/pricing/', checked: '2026-11-30' },
   { name: 'Xplor US SaaS terms, linked as FieldEdge’s Service Agreement (October 2023)', url: 'https://www.xplortechnologies.com/wp-content/uploads/sites/13/2024/05/231026-Xplor-US-SaaS-Terms-Online-v1-2.pdf', checked: '2026-11-20' },
   { name: 'FieldEdge Payments (Xplor Pay)', url: 'https://fieldedge.com/fe-payments/', checked: '2026-11-24' },
   { name: 'FieldEdge member training (onsite daily rate, Power Hour)', url: 'https://fieldedge.com/member-training/', checked: '2026-11-24' },
