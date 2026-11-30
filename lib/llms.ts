@@ -132,6 +132,11 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Tradify vs Synchroteam](${site.url}/compare/tradify-vs-synchroteam): two per-user tools compared on plans, free admin login, routing, payment fees and cancellation
 - [Kickserv vs QuoteIQ](${site.url}/compare/kickserv-vs-quoteiq): plans with 5 to 20 users vs plans with 1 to 20 users plus extra users, QuickBooks, card fees and terms
 - [Markate Alternatives](${site.url}/compare/markate-alternatives): options compared by how they price users or jobs, add-ons, payment fees and contract terms
+- [Jobber vs Service Autopilot](${site.url}/compare/jobber-vs-service-autopilot): plans priced by user bands vs licenses per plan plus a sign-up fee, lawn care features, fees and terms
+- [Service Autopilot vs QuoteIQ](${site.url}/compare/service-autopilot-vs-quoteiq): two lawn care tools compared on plan prices, users included, extra users, card fees and terms
+- [FieldRoutes vs Service Autopilot](${site.url}/compare/fieldroutes-vs-service-autopilot): quote-only pricing by active customers vs published plans with a sign-up fee, lawn care fit and terms
+- [Markate vs QuoteIQ](${site.url}/compare/markate-vs-quoteiq): a base price plus $5 per active employee vs plans with users included, cost by team size, fees and terms
+- [Jobber vs Zuper](${site.url}/compare/jobber-vs-zuper): published plans by user bands vs quote-only pricing, team-size fit, payment fees and contract terms
 - [FieldEdge Alternatives](${site.url}/compare/fieldedge-alternatives): FieldEdge alternatives compared on published pricing, trials, QuickBooks Desktop, flat rate and FieldEdge's published contract terms
 - [Field Service Invoicing Software](${site.url}/guides/field-service-invoicing-software): card and ACH processing fees, reminders, progress billing and QuickBooks sync by plan
 - [Field Service Quoting Software](${site.url}/guides/field-service-quoting-software): quote options, e-signature, deposits, follow-ups and financing by plan

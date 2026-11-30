@@ -129,4 +129,9 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/tradify-vs-synchroteam': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/compare/kickserv-vs-quoteiq': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/compare/markate-alternatives': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/compare/jobber-vs-service-autopilot': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/compare/service-autopilot-vs-quoteiq': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/compare/fieldroutes-vs-service-autopilot': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/compare/markate-vs-quoteiq': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/compare/jobber-vs-zuper': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
 }
