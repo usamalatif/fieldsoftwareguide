@@ -58,10 +58,9 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/work-order-management-software': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/guides/field-service-crm-software': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/guides/pesticide-application-record-software': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
-  // Batch 29 drafts: set firstPublished and contentUpdated to the merge day when published.
-  '/guides/contractor-texting-software': { contentUpdated: '2026-11-30' },
-  '/guides/field-service-reporting-software': { contentUpdated: '2026-11-30' },
-  '/guides/field-service-mobile-app': { contentUpdated: '2026-11-30' },
+  '/guides/contractor-texting-software': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/guides/field-service-reporting-software': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/guides/field-service-mobile-app': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/pricing/servicem8': { firstPublished: '2026-11-24', contentUpdated: '2026-11-24' },
   '/pricing/kickserv': { firstPublished: '2026-11-24', contentUpdated: '2026-11-24' },
   '/pricing/commusoft': { firstPublished: '2026-11-24', contentUpdated: '2026-11-24' },
