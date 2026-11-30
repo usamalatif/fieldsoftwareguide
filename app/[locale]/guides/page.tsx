@@ -44,6 +44,9 @@ const guides = [
   { title: 'Job costing software for contractors (2026)', desc: 'Which plan unlocks job costing in 11 tools and what each tracks: labor, materials, bills and markup.', href: '/guides/job-costing-software-for-contractors', tag: 'Job costing' },
   { title: 'Contractor time tracking software (2026)', desc: 'Clock in, job timers, GPS on time entries, payroll export and timesheet-only users in 10 tools.', href: '/guides/contractor-time-tracking-software', tag: 'Timesheets' },
   { title: 'Field service customer portal (2026)', desc: 'Which tools include a client portal, on which plan, and what customers can do: approve quotes, pay, book, save cards.', href: '/guides/customer-portal-software', tag: 'Portal' },
+  { title: 'Work order management software (2026)', desc: 'How each tool creates, assigns and tracks work orders, with checklists, photos, signatures and recurring jobs by plan.', href: '/guides/work-order-management-software', tag: 'Work orders' },
+  { title: 'Field service CRM software (2026)', desc: 'Customer and property records, service history, leads, follow-ups and review requests, and which plan includes them.', href: '/guides/field-service-crm-software', tag: 'CRM' },
+  { title: 'Pesticide application record software (2026)', desc: 'Chemical records for pest, lawn, mosquito and tree work: products, rates, weather and state reports, by vendor and plan.', href: '/guides/pesticide-application-record-software', tag: 'Chemicals' },
   { title: 'HVAC software guide', desc: 'The highest-demand trade guide — real pricing and top picks.', href: '/by-industry/hvac', tag: 'Popular' },
 ]
 
