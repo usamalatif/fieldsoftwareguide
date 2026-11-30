@@ -149,6 +149,9 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Contractor Texting Software](${site.url}/guides/contractor-texting-software): reminders, on-my-way texts, two-way texting, business numbers and per-text fees by tool and plan
 - [Field Service Reporting Software](${site.url}/guides/field-service-reporting-software): which reports each tool documents, custom reports and exports, and which plan unlocks them
 - [Field Service Mobile App](${site.url}/guides/field-service-mobile-app): iPhone, Android and tablet support, what technicians can do in the app, and which plan or license gives access
+- [Field Service Software Integrations](${site.url}/guides/field-service-software-integrations): QuickBooks, Xero, Zapier, open API and other integrations by tool and plan, and which cost extra
+- [Customer Equipment Tracking Software](${site.url}/guides/customer-equipment-tracking-software): equipment and asset records at customer sites, service history, serial numbers and reminders by tool and plan
+- [Field Service Software Onboarding Costs](${site.url}/guides/field-service-software-onboarding-costs): setup, sign-up, onboarding, training and data migration fees each tool publishes
 - [Free FSM Software](${site.url}/free): what is actually free, verified on vendor sites
 - [QuickBooks Compatibility](${site.url}/quickbooks): which FSM tools sync with QuickBooks Online vs Desktop
 - [Field Service Software Pricing](${site.url}/pricing): published prices, 1 to 15 user costs, billing terms, add-ons and payment fees for six FSM platforms; which tools are quote-only
