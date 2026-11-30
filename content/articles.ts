@@ -129,4 +129,10 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/tradify-vs-synchroteam': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/compare/kickserv-vs-quoteiq': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/compare/markate-alternatives': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  // Batch 32 drafts: set firstPublished and contentUpdated to the merge day when published.
+  '/compare/jobber-vs-service-autopilot': { contentUpdated: '2026-11-30' },
+  '/compare/service-autopilot-vs-quoteiq': { contentUpdated: '2026-11-30' },
+  '/compare/fieldroutes-vs-service-autopilot': { contentUpdated: '2026-11-30' },
+  '/compare/markate-vs-quoteiq': { contentUpdated: '2026-11-30' },
+  '/compare/jobber-vs-zuper': { contentUpdated: '2026-11-30' },
 }

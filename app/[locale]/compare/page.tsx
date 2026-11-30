@@ -347,6 +347,12 @@ export default function ComparePage() {
             <Link href="/compare/tradify-vs-synchroteam" className="font-semibold text-orange-600 dark:text-orange-400">Tradify vs Synchroteam</Link>,{' '}
             <Link href="/compare/kickserv-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Kickserv vs QuoteIQ</Link> and{' '}
             <Link href="/compare/markate-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Markate alternatives</Link>.
+            Service Autopilot, QuoteIQ and Zuper:{' '}
+            <Link href="/compare/jobber-vs-service-autopilot" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Service Autopilot</Link>,{' '}
+            <Link href="/compare/service-autopilot-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Service Autopilot vs QuoteIQ</Link>,{' '}
+            <Link href="/compare/fieldroutes-vs-service-autopilot" className="font-semibold text-orange-600 dark:text-orange-400">FieldRoutes vs Service Autopilot</Link>,{' '}
+            <Link href="/compare/markate-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Markate vs QuoteIQ</Link> and{' '}
+            <Link href="/compare/jobber-vs-zuper" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Zuper</Link>.
           </p>
         </section>
 
