@@ -134,4 +134,8 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/fieldroutes-vs-service-autopilot': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/compare/markate-vs-quoteiq': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/compare/jobber-vs-zuper': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  // Batch 33 drafts: set firstPublished and contentUpdated to the merge day when published.
+  '/guides/field-service-gps-tracking-software': { contentUpdated: '2026-11-30' },
+  '/guides/contractor-review-management-software': { contentUpdated: '2026-11-30' },
+  '/guides/field-service-software-free-trial': { contentUpdated: '2026-11-30' },
 }
