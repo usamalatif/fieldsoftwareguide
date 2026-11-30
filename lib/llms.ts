@@ -127,6 +127,11 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Jobber vs Markate](${site.url}/compare/jobber-vs-markate): user bands vs a base price plus $5 per active employee, cost by team size, add-ons, payment fees and terms
 - [PestPac Alternatives](${site.url}/compare/pestpac-alternatives): pest control options compared by published vs quote-only pricing, billing basis and contract terms
 - [Service Autopilot Alternatives](${site.url}/compare/service-autopilot-alternatives): lawn care, landscaping and cleaning options compared by how they price, published fees and documented terms
+- [Housecall Pro vs Markate](${site.url}/compare/housecall-pro-vs-markate): user-capped plans vs a base price plus $5 per active employee, cost by team size, add-ons, fees and terms
+- [ServiceM8 vs Synchroteam](${site.url}/compare/servicem8-vs-synchroteam): pricing by jobs with unlimited users vs per-user pricing, cost by team and job volume, routing, fees and terms
+- [Tradify vs Synchroteam](${site.url}/compare/tradify-vs-synchroteam): two per-user tools compared on plans, free admin login, routing, payment fees and cancellation
+- [Kickserv vs QuoteIQ](${site.url}/compare/kickserv-vs-quoteiq): plans with 5 to 20 users vs plans with 1 to 20 users plus extra users, QuickBooks, card fees and terms
+- [Markate Alternatives](${site.url}/compare/markate-alternatives): options compared by how they price users or jobs, add-ons, payment fees and contract terms
 - [FieldEdge Alternatives](${site.url}/compare/fieldedge-alternatives): FieldEdge alternatives compared on published pricing, trials, QuickBooks Desktop, flat rate and FieldEdge's published contract terms
 - [Field Service Invoicing Software](${site.url}/guides/field-service-invoicing-software): card and ACH processing fees, reminders, progress billing and QuickBooks sync by plan
 - [Field Service Quoting Software](${site.url}/guides/field-service-quoting-software): quote options, e-signature, deposits, follow-ups and financing by plan
