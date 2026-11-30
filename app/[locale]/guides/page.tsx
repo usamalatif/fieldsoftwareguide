@@ -50,6 +50,9 @@ const guides = [
   { title: 'Contractor texting software (2026)', desc: 'Reminders, on-my-way texts, two-way texting, business numbers and per-text fees, by tool and plan.', href: '/guides/contractor-texting-software', tag: 'Texting' },
   { title: 'Field service reporting software (2026)', desc: 'Revenue, job, technician and receivables reports, custom reports and exports, and which plan unlocks them.', href: '/guides/field-service-reporting-software', tag: 'Reports' },
   { title: 'Field service mobile app (2026)', desc: 'iPhone, Android and tablet support, what technicians can do in the app, and which plan or license gives access.', href: '/guides/field-service-mobile-app', tag: 'Mobile' },
+  { title: 'Field service software integrations (2026)', desc: 'QuickBooks, Xero, Zapier, open API and other integrations by tool and plan, and which cost extra.', href: '/guides/field-service-software-integrations', tag: 'Integrations' },
+  { title: 'Customer equipment tracking software (2026)', desc: 'Equipment and asset records at customer sites: service history, serial numbers, QR codes and reminders, by tool and plan.', href: '/guides/customer-equipment-tracking-software', tag: 'Equipment' },
+  { title: 'Field service software onboarding costs (2026)', desc: 'Setup, sign-up, onboarding, training and data migration fees: what each tool publishes and what to ask.', href: '/guides/field-service-software-onboarding-costs', tag: 'Onboarding' },
   { title: 'HVAC software guide', desc: 'The highest-demand trade guide — real pricing and top picks.', href: '/by-industry/hvac', tag: 'Popular' },
 ]
 
