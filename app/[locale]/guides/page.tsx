@@ -47,6 +47,9 @@ const guides = [
   { title: 'Work order management software (2026)', desc: 'How each tool creates, assigns and tracks work orders, with checklists, photos, signatures and recurring jobs by plan.', href: '/guides/work-order-management-software', tag: 'Work orders' },
   { title: 'Field service CRM software (2026)', desc: 'Customer and property records, service history, leads, follow-ups and review requests, and which plan includes them.', href: '/guides/field-service-crm-software', tag: 'CRM' },
   { title: 'Pesticide application record software (2026)', desc: 'Chemical records for pest, lawn, mosquito and tree work: products, rates, weather and state reports, by vendor and plan.', href: '/guides/pesticide-application-record-software', tag: 'Chemicals' },
+  { title: 'Contractor texting software (2026)', desc: 'Reminders, on-my-way texts, two-way texting, business numbers and per-text fees, by tool and plan.', href: '/guides/contractor-texting-software', tag: 'Texting' },
+  { title: 'Field service reporting software (2026)', desc: 'Revenue, job, technician and receivables reports, custom reports and exports, and which plan unlocks them.', href: '/guides/field-service-reporting-software', tag: 'Reports' },
+  { title: 'Field service mobile app (2026)', desc: 'iPhone, Android and tablet support, what technicians can do in the app, and which plan or license gives access.', href: '/guides/field-service-mobile-app', tag: 'Mobile' },
   { title: 'HVAC software guide', desc: 'The highest-demand trade guide — real pricing and top picks.', href: '/by-industry/hvac', tag: 'Popular' },
 ]
 
