@@ -162,6 +162,9 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Field Service Software Integrations](${site.url}/guides/field-service-software-integrations): QuickBooks, Xero, Zapier, open API and other integrations by tool and plan, and which cost extra
 - [Customer Equipment Tracking Software](${site.url}/guides/customer-equipment-tracking-software): equipment and asset records at customer sites, service history, serial numbers and reminders by tool and plan
 - [Field Service Software Onboarding Costs](${site.url}/guides/field-service-software-onboarding-costs): setup, sign-up, onboarding, training and data migration fees each tool publishes
+- [Field Service GPS Tracking Software](${site.url}/guides/field-service-gps-tracking-software): vehicle and technician GPS by tool and plan, included or add-on, and published prices
+- [Contractor Review Management Software](${site.url}/guides/contractor-review-management-software): review requests and Google review tools by tool and plan, included or add-on, and published prices
+- [Field Service Software Free Trials](${site.url}/guides/field-service-software-free-trial): trial length, card requirements, what a trial includes and which vendors offer a demo only
 - [Free FSM Software](${site.url}/free): what is actually free, verified on vendor sites
 - [QuickBooks Compatibility](${site.url}/quickbooks): which FSM tools sync with QuickBooks Online vs Desktop
 - [Field Service Software Pricing](${site.url}/pricing): published prices, 1 to 15 user costs, billing terms, add-ons and payment fees for six FSM platforms; which tools are quote-only

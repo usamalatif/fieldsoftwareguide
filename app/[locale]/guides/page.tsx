@@ -53,6 +53,9 @@ const guides = [
   { title: 'Field service software integrations (2026)', desc: 'QuickBooks, Xero, Zapier, open API and other integrations by tool and plan, and which cost extra.', href: '/guides/field-service-software-integrations', tag: 'Integrations' },
   { title: 'Customer equipment tracking software (2026)', desc: 'Equipment and asset records at customer sites: service history, serial numbers, QR codes and reminders, by tool and plan.', href: '/guides/customer-equipment-tracking-software', tag: 'Equipment' },
   { title: 'Field service software onboarding costs (2026)', desc: 'Setup, sign-up, onboarding, training and data migration fees: what each tool publishes and what to ask.', href: '/guides/field-service-software-onboarding-costs', tag: 'Onboarding' },
+  { title: 'Field service GPS tracking software (2026)', desc: 'Vehicle and technician GPS: which tools include it, which sell it as an add-on, and what it costs.', href: '/guides/field-service-gps-tracking-software', tag: 'GPS' },
+  { title: 'Contractor review management software (2026)', desc: 'Review requests and Google review tools by plan: what is included, what is an add-on and what it costs.', href: '/guides/contractor-review-management-software', tag: 'Reviews' },
+  { title: 'Field service software free trials (2026)', desc: 'Trial length, card requirements and demo-only vendors: how each tool lets you try it before you pay.', href: '/guides/field-service-software-free-trial', tag: 'Trials' },
   { title: 'HVAC software guide', desc: 'The highest-demand trade guide — real pricing and top picks.', href: '/by-industry/hvac', tag: 'Popular' },
 ]
 
