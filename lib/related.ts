@@ -225,7 +225,7 @@ const tradeGroups: { slugs: string[]; guides: string[] }[] = [
   },
   {
     // Lawn, outdoor and seasonal routes
-    slugs: ['landscaping', 'tree-care', 'irrigation', 'snow-removal', 'pool-service', 'pest-control', 'mosquito-control', 'gutter'],
+    slugs: ['landscaping', 'tree-care', 'irrigation', 'snow-removal', 'pool-service', 'pest-control', 'mosquito-control', 'gutter', 'holiday-lighting'],
     guides: ['route-optimization-software', 'recurring-billing-software-for-service-businesses', 'online-booking-software-for-contractors', 'pesticide-application-record-software'],
   },
   {
@@ -235,7 +235,7 @@ const tradeGroups: { slugs: string[]; guides: string[] }[] = [
   },
   {
     // Building, exterior and repair projects
-    slugs: ['roofing', 'siding', 'painting', 'flooring', 'fencing', 'handyman', 'restoration', 'moving'],
+    slugs: ['roofing', 'siding', 'painting', 'flooring', 'fencing', 'handyman', 'restoration', 'moving', 'general-contractor', 'concrete', 'property-maintenance'],
     guides: ['field-service-quoting-software', 'job-costing-software-for-contractors', 'contractor-financing-software', 'subcontractor-management-software'],
   },
 ]
