@@ -153,7 +153,6 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/housecall-pro-vs-fieldroutes': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
   '/compare/servicetitan-vs-pestpac': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
   '/compare/workiz-vs-quoteiq': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
-  // Batch 40 drafts: firstPublished is set on the day they go live.
-  '/guides/contractor-photo-documentation-app': { contentUpdated: '2026-12-02' },
-  '/guides/ai-field-service-software': { contentUpdated: '2026-12-02' },
+  '/guides/contractor-photo-documentation-app': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
+  '/guides/ai-field-service-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
 }
