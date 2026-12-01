@@ -5,6 +5,7 @@ import { AnswerBlock } from '@/components/AnswerBlock'
 import { FAQSection } from '@/components/FAQSection'
 import { CalloutBox } from '@/components/CalloutBox'
 import { AuthorBio } from '@/components/AuthorBio'
+import { RelatedPages } from '@/components/RelatedPages'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
 import { articleDates } from '@/content/articles'
 
@@ -475,6 +476,7 @@ export default function FieldServiceSoftwareFreeTrialPage() {
             what happens to your data on the last day. For ServiceTitan, FieldEdge, FieldPulse and other quote-only
             tools, plan on a demo instead.
           </CalloutBox>
+          <RelatedPages path={PATH} />
           <AuthorBio />
           <div className="mt-8 flex flex-wrap gap-4 border-t border-slate-200 pt-6 text-sm font-semibold dark:border-slate-800">
             <Link href="/free" className="text-orange-600 hover:text-orange-800">Free field service software →</Link>

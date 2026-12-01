@@ -5,6 +5,7 @@ import { AnswerBlock } from '@/components/AnswerBlock'
 import { FAQSection } from '@/components/FAQSection'
 import { CalloutBox } from '@/components/CalloutBox'
 import { AuthorBio } from '@/components/AuthorBio'
+import { RelatedPages } from '@/components/RelatedPages'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
 import { articleDates } from '@/content/articles'
 
@@ -461,6 +462,7 @@ export default function QuoteIQPricingPage() {
             optimization on Elite), then budget for IQ Credit top-ups if you lean on AI calls, plus the 3.9% plus
             $0.30 card fee.
           </CalloutBox>
+          <RelatedPages path={PATH} />
           <AuthorBio />
           <div className="mt-8 flex flex-wrap gap-4 border-t border-slate-200 pt-6 text-sm font-semibold dark:border-slate-800">
             <Link href="/compare" className="text-orange-600 hover:text-orange-800">Compare all FSM software →</Link>

@@ -5,6 +5,7 @@ import { AnswerBlock } from '@/components/AnswerBlock'
 import { FAQSection } from '@/components/FAQSection'
 import { CalloutBox } from '@/components/CalloutBox'
 import { AuthorBio } from '@/components/AuthorBio'
+import { RelatedPages } from '@/components/RelatedPages'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
 import { articleDates } from '@/content/articles'
 
@@ -577,6 +578,7 @@ export default function ZuperAlternativesPage() {
             clause, and ServiceTitan or ServiceTrade if you are comfortable with a quote and want a larger
             residential or commercial platform. Whatever you pick, get the term and notice date in writing.
           </CalloutBox>
+          <RelatedPages path={PATH} />
           <AuthorBio />
           <div className="mt-8 flex flex-wrap gap-4 border-t border-slate-200 pt-6 text-sm font-semibold dark:border-slate-800">
             <Link href="/pricing/zuper" className="text-orange-600 hover:text-orange-800">Zuper pricing →</Link>

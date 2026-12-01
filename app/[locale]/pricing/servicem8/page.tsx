@@ -5,6 +5,7 @@ import { AnswerBlock } from '@/components/AnswerBlock'
 import { FAQSection } from '@/components/FAQSection'
 import { CalloutBox } from '@/components/CalloutBox'
 import { AuthorBio } from '@/components/AuthorBio'
+import { RelatedPages } from '@/components/RelatedPages'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
 import { articleDates } from '@/content/articles'
 
@@ -310,6 +311,7 @@ export default function ServiceM8PricingPage() {
             jobs: count your monthly jobs, including quotes, before you pick a plan. Add 3.10% + 30¢ for card
             payments, and $32 or more if you want its phone system and AI agent.
           </CalloutBox>
+          <RelatedPages path={PATH} />
           <AuthorBio />
           <div className="mt-8 flex flex-wrap gap-4 border-t border-slate-200 pt-6 text-sm font-semibold dark:border-slate-800">
             <Link href="/compare/servicem8-alternatives" className="text-orange-600 hover:text-orange-800">ServiceM8 alternatives →</Link>
