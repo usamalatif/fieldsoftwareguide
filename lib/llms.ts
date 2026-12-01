@@ -137,6 +137,11 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [FieldRoutes vs Service Autopilot](${site.url}/compare/fieldroutes-vs-service-autopilot): quote-only pricing by active customers vs published plans with a sign-up fee, lawn care fit and terms
 - [Markate vs QuoteIQ](${site.url}/compare/markate-vs-quoteiq): a base price plus $5 per active employee vs plans with users included, cost by team size, fees and terms
 - [Jobber vs Zuper](${site.url}/compare/jobber-vs-zuper): published plans by user bands vs quote-only pricing, team-size fit, payment fees and contract terms
+- [Housecall Pro vs Zuper](${site.url}/compare/housecall-pro-vs-zuper): published plans by user count vs quote-only pricing, team-size fit, payment fees and contract terms
+- [Workiz vs Markate](${site.url}/compare/workiz-vs-markate): quote-only plans vs a published base price plus per-employee fees, add-ons and contract terms
+- [Housecall Pro vs Service Autopilot](${site.url}/compare/housecall-pro-vs-service-autopilot): general home services plans vs lawn and landscaping plans with fixed licenses, fees and terms
+- [ServiceTitan vs FieldRoutes](${site.url}/compare/servicetitan-vs-fieldroutes): two quote-only platforms: user-based vs customer-based pricing, trade focus and contract terms
+- [GorillaDesk vs Markate](${site.url}/compare/gorilladesk-vs-markate): per-route pricing vs a base price plus per-employee fees, add-ons and payment terms
 - [FieldEdge Alternatives](${site.url}/compare/fieldedge-alternatives): FieldEdge alternatives compared on published pricing, trials, QuickBooks Desktop, flat rate and FieldEdge's published contract terms
 - [Field Service Invoicing Software](${site.url}/guides/field-service-invoicing-software): card and ACH processing fees, reminders, progress billing and QuickBooks sync by plan
 - [Field Service Quoting Software](${site.url}/guides/field-service-quoting-software): quote options, e-signature, deposits, follow-ups and financing by plan

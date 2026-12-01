@@ -140,4 +140,9 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/online-booking-software-for-contractors': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
   '/guides/field-service-forms-and-checklists': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
   '/guides/contractor-financing-software': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/compare/housecall-pro-vs-zuper': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/compare/workiz-vs-markate': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/compare/housecall-pro-vs-service-autopilot': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/compare/servicetitan-vs-fieldroutes': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/compare/gorilladesk-vs-markate': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
 }
