@@ -235,7 +235,7 @@ const tradeGroups: { slugs: string[]; guides: string[] }[] = [
   },
   {
     // Building, exterior and repair projects
-    slugs: ['roofing', 'siding', 'painting', 'flooring', 'fencing', 'handyman', 'restoration', 'moving', 'general-contractor', 'concrete', 'property-maintenance'],
+    slugs: ['roofing', 'siding', 'painting', 'flooring', 'fencing', 'handyman', 'restoration', 'moving', 'general-contractor', 'concrete', 'property-maintenance', 'sealcoating'],
     guides: ['field-service-quoting-software', 'job-costing-software-for-contractors', 'contractor-financing-software', 'subcontractor-management-software'],
   },
 ]

@@ -171,6 +171,7 @@ import { generalContractor } from '@/content/industries/general-contractor'
 import { concrete } from '@/content/industries/concrete'
 import { propertyMaintenance } from '@/content/industries/property-maintenance'
 import { holidayLighting } from '@/content/industries/holiday-lighting'
+import { sealcoating } from '@/content/industries/sealcoating'
 
 export const industries: Industry[] = [
   hvac,
@@ -219,6 +220,7 @@ export const industries: Industry[] = [
   concrete,
   propertyMaintenance,
   holidayLighting,
+  sealcoating,
 ]
 
 const bySlug = new Map(industries.map((i) => [i.slug, i]))
