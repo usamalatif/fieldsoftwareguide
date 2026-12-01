@@ -145,8 +145,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/housecall-pro-vs-service-autopilot': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
   '/compare/servicetitan-vs-fieldroutes': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
   '/compare/gorilladesk-vs-markate': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
-  // Batch 36 drafts: set firstPublished and contentUpdated to the merge day when published.
-  '/guides/recurring-billing-software-for-service-businesses': { contentUpdated: '2026-12-01' },
-  '/guides/multi-location-field-service-software': { contentUpdated: '2026-12-01' },
-  '/guides/contractor-phone-system': { contentUpdated: '2026-12-01' },
+  '/guides/recurring-billing-software-for-service-businesses': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/guides/multi-location-field-service-software': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/guides/contractor-phone-system': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
 }
