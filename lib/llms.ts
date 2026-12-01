@@ -142,6 +142,11 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Housecall Pro vs Service Autopilot](${site.url}/compare/housecall-pro-vs-service-autopilot): general home services plans vs lawn and landscaping plans with fixed licenses, fees and terms
 - [ServiceTitan vs FieldRoutes](${site.url}/compare/servicetitan-vs-fieldroutes): two quote-only platforms: user-based vs customer-based pricing, trade focus and contract terms
 - [GorillaDesk vs Markate](${site.url}/compare/gorilladesk-vs-markate): per-route pricing vs a base price plus per-employee fees, add-ons and payment terms
+- [Jobber vs FieldRoutes](${site.url}/compare/jobber-vs-fieldroutes): published plans by user bands vs quote-only pricing by active customers, lawn and pest fit, contract terms
+- [Jobber vs PestPac](${site.url}/compare/jobber-vs-pestpac): published plans vs quote-only pest control packages, pest features, payment fees and contract terms
+- [Housecall Pro vs FieldRoutes](${site.url}/compare/housecall-pro-vs-fieldroutes): plans with a set number of users vs quote-only pricing by active customers, lawn and pest fit, contract terms
+- [ServiceTitan vs PestPac](${site.url}/compare/servicetitan-vs-pestpac): two quote-only platforms for pest control: pricing basis, packages, pest features and contract terms
+- [Workiz vs QuoteIQ](${site.url}/compare/workiz-vs-quoteiq): quote-only plans on a renewing term vs five published plans with $25 extra users, features and terms
 - [FieldEdge Alternatives](${site.url}/compare/fieldedge-alternatives): FieldEdge alternatives compared on published pricing, trials, QuickBooks Desktop, flat rate and FieldEdge's published contract terms
 - [Field Service Invoicing Software](${site.url}/guides/field-service-invoicing-software): card and ACH processing fees, reminders, progress billing and QuickBooks sync by plan
 - [Field Service Quoting Software](${site.url}/guides/field-service-quoting-software): quote options, e-signature, deposits, follow-ups and financing by plan
