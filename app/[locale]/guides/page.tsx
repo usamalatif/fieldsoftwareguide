@@ -56,6 +56,9 @@ const guides = [
   { title: 'Field service GPS tracking software (2026)', desc: 'Vehicle and technician GPS: which tools include it, which sell it as an add-on, and what it costs.', href: '/guides/field-service-gps-tracking-software', tag: 'GPS' },
   { title: 'Contractor review management software (2026)', desc: 'Review requests and Google review tools by plan: what is included, what is an add-on and what it costs.', href: '/guides/contractor-review-management-software', tag: 'Reviews' },
   { title: 'Field service software free trials (2026)', desc: 'Trial length, card requirements and demo-only vendors: how each tool lets you try it before you pay.', href: '/guides/field-service-software-free-trial', tag: 'Trials' },
+  { title: 'Online booking software for contractors (2026)', desc: 'Which plans let customers book or request work online, what the booking form can do and what it costs.', href: '/guides/online-booking-software-for-contractors', tag: 'Booking' },
+  { title: 'Field service forms and checklists (2026)', desc: 'Custom forms, job checklists, photos and signatures: which plans include them and where the limits are.', href: '/guides/field-service-forms-and-checklists', tag: 'Forms' },
+  { title: 'Customer financing for contractors (2026)', desc: 'Which field service tools let customers pay over time, who the lending partner is and which plans include it.', href: '/guides/contractor-financing-software', tag: 'Financing' },
   { title: 'HVAC software guide', desc: 'The highest-demand trade guide — real pricing and top picks.', href: '/by-industry/hvac', tag: 'Popular' },
 ]
 
