@@ -71,6 +71,8 @@ const guideLabels: Record<string, string> = {
   'route-optimization-software': 'Route optimization',
   'subcontractor-management-software': 'Subcontractor management',
   'work-order-management-software': 'Work order management',
+  'contractor-photo-documentation-app': 'Photo documentation',
+  'ai-field-service-software': 'AI features',
 }
 
 /** Guides grouped by the job a reader is doing; a guide links the others in its group. */
@@ -97,6 +99,7 @@ const guideClusters: { title: string; slugs: string[] }[] = [
       'contractor-time-tracking-software',
       'field-service-forms-and-checklists',
       'work-order-management-software',
+      'contractor-photo-documentation-app',
     ],
   },
   {
@@ -123,6 +126,7 @@ const guideClusters: { title: string; slugs: string[] }[] = [
       'subcontractor-management-software',
       'field-service-inventory-management-software',
       'open-source-field-service-software',
+      'ai-field-service-software',
     ],
   },
   {

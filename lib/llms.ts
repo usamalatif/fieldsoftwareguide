@@ -181,6 +181,8 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Recurring Billing Software for Service Businesses](${site.url}/guides/recurring-billing-software-for-service-businesses): autopay, card on file and recurring invoices for service plans, by vendor and plan
 - [Multi-Location Field Service Software](${site.url}/guides/multi-location-field-service-software): branches, franchises and multiple business units: which plans support them and how they are priced
 - [Contractor Phone System](${site.url}/guides/contractor-phone-system): VoIP calling built into field service software: numbers, call recording, call tracking and add-on prices
+- [Contractor Photo Documentation](${site.url}/guides/contractor-photo-documentation-app): job photos, markup, before and afters and photo reports by plan, and when CompanyCam is worth adding
+- [AI Field Service Software](${site.url}/guides/ai-field-service-software): AI assistants, AI estimates, AI scheduling and review replies by vendor, with the plan or price of each
 - [Free FSM Software](${site.url}/free): what is actually free, verified on vendor sites
 - [QuickBooks Compatibility](${site.url}/quickbooks): which FSM tools sync with QuickBooks Online vs Desktop
 - [Field Service Software Pricing](${site.url}/pricing): published prices, 1 to 15 user costs, billing terms, add-ons and payment fees for six FSM platforms; which tools are quote-only
