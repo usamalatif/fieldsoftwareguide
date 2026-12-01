@@ -5,6 +5,7 @@ import { AnswerBlock } from '@/components/AnswerBlock'
 import { FAQSection } from '@/components/FAQSection'
 import { CalloutBox } from '@/components/CalloutBox'
 import { AuthorBio } from '@/components/AuthorBio'
+import { RelatedPages } from '@/components/RelatedPages'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
 import { articleDates } from '@/content/articles'
 
@@ -481,6 +482,7 @@ export default function QuoteIQAlternativesPage() {
             fees and will consider annual billing, ServiceM8 if you want unlimited users priced by jobs, Tradify
             for a simple per-user price, and GorillaDesk if you run routes with a larger office team.
           </CalloutBox>
+          <RelatedPages path={PATH} />
           <AuthorBio />
           <div className="mt-8 flex flex-wrap gap-4 border-t border-slate-200 pt-6 text-sm font-semibold dark:border-slate-800">
             <Link href="/pricing/quoteiq" className="text-orange-600 hover:text-orange-800">QuoteIQ pricing →</Link>

@@ -5,6 +5,7 @@ import { AnswerBlock } from '@/components/AnswerBlock'
 import { FAQSection } from '@/components/FAQSection'
 import { CalloutBox } from '@/components/CalloutBox'
 import { AuthorBio } from '@/components/AuthorBio'
+import { RelatedPages } from '@/components/RelatedPages'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
 import { articleDates } from '@/content/articles'
 
@@ -497,6 +498,7 @@ export default function CustomerEquipmentTrackingSoftwarePage() {
             Essentials for make, model and serial at $149 a month billed annually. Workiz, Commusoft, Zuper and
             ServiceTitan add scanning or QR codes but are quote only. Jobber documents no equipment records.
           </CalloutBox>
+          <RelatedPages path={PATH} />
           <AuthorBio />
           <div className="mt-8 flex flex-wrap gap-4 border-t border-slate-200 pt-6 text-sm font-semibold dark:border-slate-800">
             <Link href="/guides/hvac-maintenance-agreement-software" className="text-orange-600 hover:text-orange-800">HVAC maintenance agreement software →</Link>

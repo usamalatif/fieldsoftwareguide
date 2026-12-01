@@ -1,0 +1,210 @@
+import { staticRoutes } from '@/lib/routes'
+
+/**
+ * Related-page links for compare, pricing and guide pages.
+ *
+ * Built from the published route list (lib/routes.ts), so a page is only linked once it
+ * is live in the sitemap, and every new compare or alternatives page is picked up by
+ * the vendor pages it mentions without editing them.
+ */
+
+export type RelatedLink = { href: string; label: string }
+export type RelatedGroup = { title: string; links: RelatedLink[] }
+
+export const vendorNames: Record<string, string> = {
+  commusoft: 'Commusoft',
+  fergus: 'Fergus',
+  fieldedge: 'FieldEdge',
+  fieldpulse: 'FieldPulse',
+  fieldroutes: 'FieldRoutes',
+  gorilladesk: 'GorillaDesk',
+  'housecall-pro': 'Housecall Pro',
+  jobber: 'Jobber',
+  kickserv: 'Kickserv',
+  markate: 'Markate',
+  pestpac: 'PestPac',
+  quoteiq: 'QuoteIQ',
+  'service-autopilot': 'Service Autopilot',
+  'service-fusion': 'Service Fusion',
+  servicem8: 'ServiceM8',
+  servicetitan: 'ServiceTitan',
+  servicetrade: 'ServiceTrade',
+  synchroteam: 'Synchroteam',
+  tradify: 'Tradify',
+  workiz: 'Workiz',
+  zuper: 'Zuper',
+}
+
+const guideLabels: Record<string, string> = {
+  'ai-answering-service-for-contractors': 'AI answering services',
+  'commercial-hvac-software': 'Commercial HVAC software',
+  'contractor-financing-software': 'Customer financing',
+  'contractor-phone-system': 'Contractor phone systems',
+  'contractor-review-management-software': 'Review management',
+  'contractor-texting-software': 'Contractor texting',
+  'contractor-time-tracking-software': 'Time tracking',
+  'customer-equipment-tracking-software': 'Customer equipment tracking',
+  'customer-portal-software': 'Customer portals',
+  'field-service-crm-software': 'Field service CRM',
+  'field-service-forms-and-checklists': 'Forms and checklists',
+  'field-service-gps-tracking-software': 'GPS tracking',
+  'field-service-inventory-management-software': 'Inventory management',
+  'field-service-invoicing-software': 'Invoicing and payment fees',
+  'field-service-mobile-app': 'Mobile apps',
+  'field-service-quoting-software': 'Quoting software',
+  'field-service-reporting-software': 'Reporting',
+  'field-service-scheduling-software': 'Scheduling software',
+  'field-service-software-contract-terms': 'Contract terms',
+  'field-service-software-free-trial': 'Free trials',
+  'field-service-software-integrations': 'Integrations',
+  'field-service-software-onboarding-costs': 'Onboarding costs',
+  'hvac-dispatch-software': 'HVAC dispatch software',
+  'hvac-maintenance-agreement-software': 'HVAC maintenance agreements',
+  'job-costing-software-for-contractors': 'Job costing',
+  'multi-location-field-service-software': 'Multi-location software',
+  'offline-field-service-app': 'Offline field service apps',
+  'online-booking-software-for-contractors': 'Online booking',
+  'open-source-field-service-software': 'Open source options',
+  'pesticide-application-record-software': 'Pesticide application records',
+  'recurring-billing-software-for-service-businesses': 'Recurring billing',
+  'refrigerant-tracking-software': 'Refrigerant tracking',
+  'route-optimization-software': 'Route optimization',
+  'subcontractor-management-software': 'Subcontractor management',
+  'work-order-management-software': 'Work order management',
+}
+
+/** Guides grouped by the job a reader is doing; a guide links the others in its group. */
+const guideClusters: { title: string; slugs: string[] }[] = [
+  {
+    title: 'Getting paid',
+    slugs: [
+      'field-service-invoicing-software',
+      'field-service-quoting-software',
+      'recurring-billing-software-for-service-businesses',
+      'contractor-financing-software',
+      'job-costing-software-for-contractors',
+      'customer-portal-software',
+    ],
+  },
+  {
+    title: 'Running the day',
+    slugs: [
+      'field-service-scheduling-software',
+      'route-optimization-software',
+      'field-service-gps-tracking-software',
+      'field-service-mobile-app',
+      'offline-field-service-app',
+      'contractor-time-tracking-software',
+      'field-service-forms-and-checklists',
+      'work-order-management-software',
+    ],
+  },
+  {
+    title: 'Winning and keeping customers',
+    slugs: [
+      'online-booking-software-for-contractors',
+      'contractor-review-management-software',
+      'contractor-texting-software',
+      'contractor-phone-system',
+      'ai-answering-service-for-contractors',
+      'field-service-crm-software',
+      'customer-portal-software',
+    ],
+  },
+  {
+    title: 'Choosing and setting up software',
+    slugs: [
+      'field-service-software-free-trial',
+      'field-service-software-contract-terms',
+      'field-service-software-onboarding-costs',
+      'field-service-software-integrations',
+      'field-service-reporting-software',
+      'multi-location-field-service-software',
+      'subcontractor-management-software',
+      'field-service-inventory-management-software',
+      'open-source-field-service-software',
+    ],
+  },
+  {
+    title: 'Trade-specific records',
+    slugs: [
+      'hvac-dispatch-software',
+      'hvac-maintenance-agreement-software',
+      'commercial-hvac-software',
+      'refrigerant-tracking-software',
+      'pesticide-application-record-software',
+      'customer-equipment-tracking-software',
+    ],
+  },
+]
+
+const published = new Set(staticRoutes)
+const isLive = (href: string) => published.has(href)
+const name = (slug: string) => vendorNames[slug] ?? slug
+
+/** Split a compare slug into its vendors: "a-vs-b" gives [a, b], "a-alternatives" gives [a]. */
+function vendorsOf(compareSlug: string): string[] {
+  if (compareSlug.endsWith('-alternatives')) return [compareSlug.slice(0, -'-alternatives'.length)]
+  const parts = compareSlug.split('-vs-')
+  return parts.length === 2 ? parts : []
+}
+
+function compareLabel(slug: string): string {
+  if (slug.endsWith('-alternatives')) return `${name(vendorsOf(slug)[0])} alternatives`
+  const [a, b] = vendorsOf(slug)
+  return `${name(a)} vs ${name(b)}`
+}
+
+const compareSlugs = staticRoutes
+  .filter((r) => r.startsWith('/compare/'))
+  .map((r) => r.slice('/compare/'.length))
+
+/** Head-to-head pages that include a vendor, excluding the current page. */
+function headToHeads(vendor: string, current: string): RelatedLink[] {
+  return compareSlugs
+    .filter((s) => s !== current && !s.endsWith('-alternatives') && vendorsOf(s).includes(vendor))
+    .map((s) => ({ href: `/compare/${s}`, label: compareLabel(s) }))
+    .sort((x, y) => x.label.localeCompare(y.label))
+}
+
+function vendorBasics(vendor: string, skip: string): RelatedLink[] {
+  const links: RelatedLink[] = [
+    { href: `/pricing/${vendor}`, label: `${name(vendor)} pricing` },
+    { href: `/compare/${vendor}-alternatives`, label: `${name(vendor)} alternatives` },
+  ]
+  return links.filter((l) => l.href !== skip && isLive(l.href))
+}
+
+export function relatedFor(path: string): RelatedGroup[] {
+  const [, section, slug] = path.split('/')
+  if (!slug) return []
+
+  if (section === 'compare') {
+    return vendorsOf(slug)
+      .filter((v) => v in vendorNames)
+      .map((v) => ({
+        title: `More on ${name(v)}`,
+        links: [...vendorBasics(v, path), ...headToHeads(v, slug)],
+      }))
+      .filter((g) => g.links.length > 0)
+  }
+
+  if (section === 'pricing' && slug in vendorNames) {
+    const links = [...vendorBasics(slug, path), ...headToHeads(slug, '')]
+    return links.length ? [{ title: `${name(slug)} comparisons`, links }] : []
+  }
+
+  if (section === 'guides') {
+    return guideClusters
+      .filter((c) => c.slugs.includes(slug))
+      .map((c) => ({
+        title: `More guides: ${c.title.toLowerCase()}`,
+        links: c.slugs
+          .filter((s) => s !== slug && isLive(`/guides/${s}`))
+          .map((s) => ({ href: `/guides/${s}`, label: guideLabels[s] ?? s })),
+      }))
+      .filter((g) => g.links.length > 0)
+  }
+
+  return []
+}
