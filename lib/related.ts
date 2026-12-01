@@ -208,3 +208,71 @@ export function relatedFor(path: string): RelatedGroup[] {
 
   return []
 }
+
+/* Industry pages ---------------------------------------------------------------------- */
+
+/** Trades grouped by how the work runs; an industry links the others in its groups. */
+const tradeGroups: { slugs: string[]; guides: string[] }[] = [
+  {
+    // Heating, cooling and mechanical service
+    slugs: ['hvac', 'refrigeration', 'air-duct-cleaning', 'chimney-sweep', 'generator', 'water-treatment', 'plumbing', 'septic', 'appliance-repair'],
+    guides: ['hvac-maintenance-agreement-software', 'customer-equipment-tracking-software', 'hvac-dispatch-software', 'field-service-forms-and-checklists'],
+  },
+  {
+    // Electrical, safety and access systems
+    slugs: ['electrical', 'solar', 'security-alarm', 'fire-protection', 'generator', 'garage-door', 'locksmith'],
+    guides: ['customer-equipment-tracking-software', 'field-service-forms-and-checklists', 'field-service-quoting-software', 'job-costing-software-for-contractors'],
+  },
+  {
+    // Lawn, outdoor and seasonal routes
+    slugs: ['landscaping', 'tree-care', 'irrigation', 'snow-removal', 'pool-service', 'pest-control', 'mosquito-control', 'gutter'],
+    guides: ['route-optimization-software', 'recurring-billing-software-for-service-businesses', 'online-booking-software-for-contractors', 'pesticide-application-record-software'],
+  },
+  {
+    // Cleaning crews
+    slugs: ['cleaning', 'janitorial', 'carpet-cleaning', 'window-cleaning', 'pressure-washing', 'air-duct-cleaning', 'junk-removal'],
+    guides: ['recurring-billing-software-for-service-businesses', 'online-booking-software-for-contractors', 'field-service-scheduling-software', 'contractor-review-management-software'],
+  },
+  {
+    // Building, exterior and repair projects
+    slugs: ['roofing', 'siding', 'painting', 'flooring', 'fencing', 'handyman', 'restoration', 'moving'],
+    guides: ['field-service-quoting-software', 'job-costing-software-for-contractors', 'contractor-financing-software', 'subcontractor-management-software'],
+  },
+]
+
+type IndustryLike = { slug: string; name: string; datePublished?: string; providers: { slug: string }[] }
+
+/** Industry pages first published before this date are in the measured set and stay unchanged. */
+const INDUSTRY_LINKS_FROM = '2026-11-18'
+
+export function relatedForIndustry(ind: IndustryLike, published: IndustryLike[]): RelatedGroup[] {
+  if (!ind.datePublished || ind.datePublished < INDUSTRY_LINKS_FROM) return []
+  const names = new Map(published.map((i) => [i.slug, i.name]))
+  const groups = tradeGroups.filter((g) => g.slugs.includes(ind.slug))
+
+  const trades = [...new Set(groups.flatMap((g) => g.slugs))]
+    .filter((s) => s !== ind.slug && names.has(s))
+    .map((s) => ({ href: `/by-industry/${s}`, label: `${names.get(s)} software` }))
+
+  const vendors = [...new Set(ind.providers.map((p) => p.slug))].filter((v) => v in vendorNames)
+  const tools: RelatedLink[] = vendors
+    .map((v) => ({ href: `/pricing/${v}`, label: `${name(v)} pricing` }))
+    .filter((l) => isLive(l.href))
+  for (let i = 0; i < vendors.length; i++) {
+    for (let j = i + 1; j < vendors.length; j++) {
+      for (const s of [`${vendors[i]}-vs-${vendors[j]}`, `${vendors[j]}-vs-${vendors[i]}`]) {
+        if (isLive(`/compare/${s}`)) tools.push({ href: `/compare/${s}`, label: compareLabel(s) })
+      }
+    }
+  }
+
+  const guides = [...new Set(groups.flatMap((g) => g.guides))]
+    .filter((s) => isLive(`/guides/${s}`))
+    .map((s) => ({ href: `/guides/${s}`, label: guideLabels[s] ?? s }))
+
+  return [
+    { title: 'Similar trades', links: trades },
+    { title: `Software picked for ${ind.name.toLowerCase()}`, links: tools },
+    { title: `Guides for ${ind.name.toLowerCase()} businesses`, links: guides },
+  ].filter((g) => g.links.length > 0)
+}
