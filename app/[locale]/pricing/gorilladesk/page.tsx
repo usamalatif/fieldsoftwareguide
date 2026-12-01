@@ -170,12 +170,12 @@ export default function GorillaDeskPricingPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             GorillaDesk prices by <strong>route</strong>, not by user: a route is one technician&rsquo;s
             schedule, and office users are unlimited and free. The first route costs <strong>$49</strong> a month
             on <strong>Basic</strong>, <strong>$99</strong> on <strong>Pro</strong> and <strong>$149</strong> on{' '}
-            <strong>Growth</strong>, in US dollars, with each extra route from $30 to $100. There are no setup
+            <strong>Growth</strong>, with each extra route from $30 to $100. There are no setup
             fees or contracts, yearly billing gives one month free, and there is a 14-day free trial. Texts,
             the VoIP phone system ($65 to $275 a month) and Stripe or Square card fees cost extra.
           </p>
