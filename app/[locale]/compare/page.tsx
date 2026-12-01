@@ -353,6 +353,12 @@ export default function ComparePage() {
             <Link href="/compare/fieldroutes-vs-service-autopilot" className="font-semibold text-orange-600 dark:text-orange-400">FieldRoutes vs Service Autopilot</Link>,{' '}
             <Link href="/compare/markate-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Markate vs QuoteIQ</Link> and{' '}
             <Link href="/compare/jobber-vs-zuper" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Zuper</Link>.
+            Zuper, Markate, Service Autopilot and FieldRoutes pairs:{' '}
+            <Link href="/compare/housecall-pro-vs-zuper" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs Zuper</Link>,{' '}
+            <Link href="/compare/workiz-vs-markate" className="font-semibold text-orange-600 dark:text-orange-400">Workiz vs Markate</Link>,{' '}
+            <Link href="/compare/housecall-pro-vs-service-autopilot" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs Service Autopilot</Link>,{' '}
+            <Link href="/compare/servicetitan-vs-fieldroutes" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs FieldRoutes</Link> and{' '}
+            <Link href="/compare/gorilladesk-vs-markate" className="font-semibold text-orange-600 dark:text-orange-400">GorillaDesk vs Markate</Link>.
           </p>
         </section>
 
