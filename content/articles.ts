@@ -148,10 +148,9 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/recurring-billing-software-for-service-businesses': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
   '/guides/multi-location-field-service-software': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
   '/guides/contractor-phone-system': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
-  // Batch 37 drafts: set firstPublished and contentUpdated to the merge day when published.
-  '/compare/jobber-vs-fieldroutes': { contentUpdated: '2026-12-01' },
-  '/compare/jobber-vs-pestpac': { contentUpdated: '2026-12-01' },
-  '/compare/housecall-pro-vs-fieldroutes': { contentUpdated: '2026-12-01' },
-  '/compare/servicetitan-vs-pestpac': { contentUpdated: '2026-12-01' },
-  '/compare/workiz-vs-quoteiq': { contentUpdated: '2026-12-01' },
+  '/compare/jobber-vs-fieldroutes': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/compare/jobber-vs-pestpac': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/compare/housecall-pro-vs-fieldroutes': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/compare/servicetitan-vs-pestpac': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/compare/workiz-vs-quoteiq': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
 }
