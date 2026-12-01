@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { buildMetadata } from '@/lib/seo'
-import { getIndustryData, getAllIndustrySlugs, isPricePublishable, type Industry } from '@/lib/industries'
+import { getIndustryData, getAllIndustrySlugs, getPublishedIndustries, isPricePublishable, type Industry } from '@/lib/industries'
 import { getProvider } from '@/lib/providers'
 import { rentalPlatforms, rentalPlatformsChecked, type RentalPlatformRow } from '@/content/industries/equipment-rental'
 import { oilfieldTools, oilfieldToolsChecked, type OilfieldToolRow } from '@/content/industries/oil-gas'
@@ -14,6 +14,8 @@ import { FAQSection } from '@/components/FAQSection'
 import { CalloutBox } from '@/components/CalloutBox'
 import { AdUnit } from '@/components/AdUnit'
 import { AuthorBio } from '@/components/AuthorBio'
+import { RelatedPages } from '@/components/RelatedPages'
+import { relatedForIndustry } from '@/lib/related'
 import { ArticleJsonLd, FAQJsonLd, BreadcrumbJsonLd } from '@/components/JsonLd'
 import { localizePath, isLocale, defaultLocale, locales, type Locale } from '@/lib/i18n/config'
 import { getDictionary, type Dictionary } from '@/lib/i18n/dictionaries'
@@ -282,6 +284,7 @@ export default async function IndustryPage({ params }: { params: Promise<Params>
               </>
             )}
           </CalloutBox>
+          <RelatedPages groups={relatedForIndustry(ind, getPublishedIndustries())} />
           <AuthorBio />
           <SourcesBlock current={ind} title={t.sources} />
           <RelatedLinks t={t} L={L} />
