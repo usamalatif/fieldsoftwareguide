@@ -59,6 +59,9 @@ const guides = [
   { title: 'Online booking software for contractors (2026)', desc: 'Which plans let customers book or request work online, what the booking form can do and what it costs.', href: '/guides/online-booking-software-for-contractors', tag: 'Booking' },
   { title: 'Field service forms and checklists (2026)', desc: 'Custom forms, job checklists, photos and signatures: which plans include them and where the limits are.', href: '/guides/field-service-forms-and-checklists', tag: 'Forms' },
   { title: 'Customer financing for contractors (2026)', desc: 'Which field service tools let customers pay over time, who the lending partner is and which plans include it.', href: '/guides/contractor-financing-software', tag: 'Financing' },
+  { title: 'Recurring billing software for service businesses (2026)', desc: 'Autopay, card on file and recurring invoices: which plans bill service customers automatically and what it costs.', href: '/guides/recurring-billing-software-for-service-businesses', tag: 'Billing' },
+  { title: 'Multi-location field service software (2026)', desc: 'Branches, franchises and business units: which tools support more than one location and on which plan.', href: '/guides/multi-location-field-service-software', tag: 'Locations' },
+  { title: 'Contractor phone system (2026)', desc: 'VoIP calling inside field service software: business numbers, call recording, call tracking and what each add-on costs.', href: '/guides/contractor-phone-system', tag: 'Phone' },
   { title: 'HVAC software guide', desc: 'The highest-demand trade guide — real pricing and top picks.', href: '/by-industry/hvac', tag: 'Popular' },
 ]
 
