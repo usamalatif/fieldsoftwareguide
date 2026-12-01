@@ -31,7 +31,7 @@ export const septic: Industry = {
     'Septic companies live on repeat pump-outs and paperwork, so due-date reminders, tank records and manifests matter most. ServiceTitan and FieldPulse have septic pages with recurring service agreements, inspections or reports, and routes (quote only), but neither mentions gallons pumped or manifests. Septic-specific tools cover the compliance side. ServiceCore records each tank’s lid on a map, emails homeowners when a pump-out is due and turns your state manifest into a phone form (quote only). PumpDocket publishes prices by truck count: $139 a month for 1 to 3 trucks, $329 for 4 to 10 and $649 for 11 or more, with no per-user fees. Its manifests, reminders and QuickBooks sync start on the $329 plan.',
 
   intro:
-    'A septic business pumps the same tanks every few years, inspects systems for home sales and hauls waste to approved disposal sites. The software has to remember when each tank is due, keep a record of where the lid is and how big the tank is, record gallons pumped and where they were dumped, and produce the manifest or county log your state requires. Pump trucks fill up mid-route, so routes need dump stops. Many companies also pump grease traps or portable toilets, so check which job types each tool supports.',
+    'A septic business pumps the same tanks every few years, inspects systems for home sales and hauls waste to approved disposal sites. The software has to remember when each tank is due, keep a record of where the lid is and how big the tank is, record gallons pumped and where they were dumped, and produce any manifest or county log your area asks for (check your local rules). Pump trucks fill up mid-route, so routes need dump stops. Many companies also pump grease traps or portable toilets, so check which job types each tool supports.',
 
   keyFeatures: [
     'Pump-out due reminders and recurring schedules',
@@ -166,7 +166,7 @@ export const septic: Industry = {
     },
   ],
 
-  lastUpdated: '2026-11-23',
+  lastUpdated: '2026-12-02',
   dataVerified: true,
   sources: [
     { name: 'ServiceTitan septic business software', url: 'https://www.servicetitan.com/industries/septic-business-software', checked: '2026-11-23' },

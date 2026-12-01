@@ -170,7 +170,7 @@ export default function GorillaDeskVsQuoteIQPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             <strong>GorillaDesk</strong> charges per route, meaning one technician’s schedule: $49 a month on
             Basic, $99 on Pro and $149 on Growth for the first route, with office, sales and crew users free.{' '}
@@ -187,7 +187,7 @@ export default function GorillaDeskVsQuoteIQPage() {
           <h2 className={H2}>GorillaDesk vs QuoteIQ, point by point</h2>
           <p className={SUB}>
             Documented capabilities and published prices only, not a hands-on test or a score. Monthly prices
-            in US dollars; QuoteIQ’s pricing page shows a “$” sign but no currency code. Sources and check
+            as shown on each vendor’s pricing page; GorillaDesk and QuoteIQ show a “$” sign but no currency code. Sources and check
             dates are at the end of this page.
           </p>
           <div className="overflow-x-auto rounded-[18px] border border-slate-200 dark:border-slate-800">

@@ -134,7 +134,7 @@ const faqs = [
   {
     question: 'How much does QuoteIQ cost?',
     answer:
-      'QuoteIQ lists five plans billed monthly in US dollars: Essentials $29.99 a month (1 user), Beginner $99.99 (2 users), Pro $199.99 (4 users), Elite $299.99 (10 users) and Max $699.99 (20 users). Extra users cost $25 per additional user per month on any plan.',
+      'QuoteIQ lists five plans billed monthly: Essentials $29.99 a month (1 user), Beginner $99.99 (2 users), Pro $199.99 (4 users), Elite $299.99 (10 users) and Max $699.99 (20 users). Extra users cost $25 per additional user per month on any plan.',
   },
   {
     question: 'Does QuoteIQ charge per user?',
@@ -207,9 +207,9 @@ export default function QuoteIQPricingPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
-            QuoteIQ has five plans with a set number of users each, billed monthly in US dollars:{' '}
+            QuoteIQ has five plans with a set number of users each, billed monthly:{' '}
             <strong>Essentials $29.99</strong> (1 user), <strong>Beginner $99.99</strong> (2 users),{' '}
             <strong>Pro $199.99</strong> (4 users), <strong>Elite $299.99</strong> (10 users) and{' '}
             <strong>Max $699.99</strong> (20 users). Extra users cost <strong>$25</strong> per additional user per

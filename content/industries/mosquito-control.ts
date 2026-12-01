@@ -29,7 +29,7 @@ export const mosquitoControl: Industry = {
     'Mosquito companies run season-long spray programs, so recurring treatments, chemical records, routes and autopay matter most. None of the six big field service tools we cover has a mosquito page, though ServiceTitan and FieldPulse have pest control pages with chemical logging and seasonal agreements (quote only). GorillaDesk has a mosquito page with treatments every 14, 21 or 30 days, autopay and a product library with EPA registration numbers through its Material Usage add-on, from $49 a month per route. QuoteIQ has a mosquito page that blocks saving an application when wind is above the label limit, from $29.99 a month. FieldRoutes covers pest and mosquito work with weather-aware scheduling (quote only).',
 
   intro:
-    'A mosquito control business sells a season: a barrier spray every few weeks from spring until the first cold snap, often on autopay. The software has to schedule the whole season at once, route trucks tightly, move a day’s sprays when it rains and record what was applied, where and how much, for state pesticide rules. Wind matters too, because spraying above the label limit is a compliance problem. If you also do general pest work, see our pest control page.',
+    'A mosquito control business sells a season: a barrier spray every few weeks from spring until the first cold snap, often on autopay. The software has to schedule the whole season at once, route trucks tightly, move a day’s sprays when it rains and record what was applied, where and how much. Wind matters too: QuoteIQ checks the wind reading against the product’s label limit. Check your state’s rules for what to record. If you also do general pest work, see our pest control page.',
 
   keyFeatures: [
     'Season programs with treatments every 14 to 30 days',
@@ -124,7 +124,7 @@ export const mosquitoControl: Industry = {
 
   mistakes: [
     'Scheduling sprays one by one. Set the whole season’s treatments when the customer signs up.',
-    'Keeping chemical records on paper. Most states require product, amount and location for each application.',
+    'Keeping chemical records on paper. A tool can store the product, amount and location for each application; check your state’s rules for what you must keep.',
     'Spraying in high wind. Use a tool that checks wind against the label limit before the record is saved.',
     'Chasing payments every 21 days. Put season customers on autopay.',
   ],
@@ -162,7 +162,7 @@ export const mosquitoControl: Industry = {
     },
   ],
 
-  lastUpdated: '2026-11-24',
+  lastUpdated: '2026-12-02',
   dataVerified: true,
   sources: [
     { name: 'ServiceTitan pest control software', url: 'https://www.servicetitan.com/industries/pest-control-software', checked: '2026-11-23' },
