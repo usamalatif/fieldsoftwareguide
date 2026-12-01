@@ -137,8 +137,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/field-service-gps-tracking-software': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
   '/guides/contractor-review-management-software': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
   '/guides/field-service-software-free-trial': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
-  // Batch 34 drafts: set firstPublished and contentUpdated to the merge day when published.
-  '/guides/online-booking-software-for-contractors': { contentUpdated: '2026-12-01' },
-  '/guides/field-service-forms-and-checklists': { contentUpdated: '2026-12-01' },
-  '/guides/contractor-financing-software': { contentUpdated: '2026-12-01' },
+  '/guides/online-booking-software-for-contractors': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/guides/field-service-forms-and-checklists': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
+  '/guides/contractor-financing-software': { firstPublished: '2026-12-01', contentUpdated: '2026-12-01' },
 }
