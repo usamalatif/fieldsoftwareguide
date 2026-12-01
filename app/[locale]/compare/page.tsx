@@ -359,6 +359,12 @@ export default function ComparePage() {
             <Link href="/compare/housecall-pro-vs-service-autopilot" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs Service Autopilot</Link>,{' '}
             <Link href="/compare/servicetitan-vs-fieldroutes" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs FieldRoutes</Link> and{' '}
             <Link href="/compare/gorilladesk-vs-markate" className="font-semibold text-orange-600 dark:text-orange-400">GorillaDesk vs Markate</Link>.
+            Pest control and lawn pairs, plus Workiz vs QuoteIQ:{' '}
+            <Link href="/compare/jobber-vs-fieldroutes" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs FieldRoutes</Link>,{' '}
+            <Link href="/compare/jobber-vs-pestpac" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs PestPac</Link>,{' '}
+            <Link href="/compare/housecall-pro-vs-fieldroutes" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs FieldRoutes</Link>,{' '}
+            <Link href="/compare/servicetitan-vs-pestpac" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs PestPac</Link> and{' '}
+            <Link href="/compare/workiz-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Workiz vs QuoteIQ</Link>.
           </p>
         </section>
 
