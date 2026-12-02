@@ -237,14 +237,14 @@ export default function PesticideApplicationRecordSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
-            Four tools document chemical records with EPA registration numbers: <strong>PestPac</strong>,
-            which also names built-in California Material, California Cal-Ag and Arizona TARF reports (quote
-            only); <strong>GorillaDesk</strong>, through its paid Material Usage add-on on plans from $49 a
-            month per route; <strong>QuoteIQ</strong>, on Pro and above from $199.99 a month, the only one
-            that documents a wind check; and <strong>Jobber</strong>, on select plans and entered on
-            jobber.com. Service Autopilot, FieldRoutes, ServiceTitan and FieldPulse track chemicals with fewer
+            Four tools document chemical records with EPA registration numbers: PestPac, GorillaDesk, QuoteIQ
+            and Jobber. <strong>PestPac</strong> also names built-in California Material, California Cal-Ag and
+            Arizona TARF reports (quote only). <strong>GorillaDesk</strong> records them through its paid
+            Material Usage add-on on plans from $49 a month per route. <strong>QuoteIQ</strong> has them on Pro
+            and above, from $199.99 a month, and is the only one that documents a wind check.{' '}
+            <strong>Jobber</strong> has them on select plans, entered on jobber.com. Service Autopilot, FieldRoutes, ServiceTitan and FieldPulse track chemicals with fewer
             documented fields, and Housecall Pro reports material quantities only. No vendor promises
             compliance, so check your state&rsquo;s rules.
           </p>

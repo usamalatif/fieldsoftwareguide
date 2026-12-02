@@ -57,7 +57,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/customer-portal-software': { firstPublished: '2026-11-28', contentUpdated: '2026-11-28' },
   '/guides/work-order-management-software': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/guides/field-service-crm-software': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
-  '/guides/pesticide-application-record-software': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
+  '/guides/pesticide-application-record-software': { firstPublished: '2026-11-30', contentUpdated: '2026-12-02' },
   '/guides/contractor-texting-software': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/guides/field-service-reporting-software': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
   '/guides/field-service-mobile-app': { firstPublished: '2026-11-30', contentUpdated: '2026-11-30' },
