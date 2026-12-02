@@ -60,7 +60,7 @@ const rows: { feature: string; jobber: string; tradify: string }[] = [
   { feature: 'Billing options', jobber: 'Annual prepaid, 1-year commitment billed monthly, or no commitment', tradify: 'Monthly prices only on the pricing page; terms mention “monthly or yearly charges”' },
   { feature: 'Trial', jobber: '14 days of Grow, no credit card; no free plan', tradify: '14 days with all features, no credit card' },
   { feature: 'Cancellation and refunds', jobber: 'Cancel any time on no commitment; annual prepaid non-refundable; plans renew unless cancelled 30 days before renewal', tradify: 'Cancel any time in the app; monthly or yearly charges not refunded; Tradify Limited (New Zealand) is the contracting party' },
-  { feature: 'Accounting sync', jobber: 'QuickBooks Online and Xero from Connect; no QuickBooks Desktop listed', tradify: 'Xero and QuickBooks on every plan, from Lite; Online or Desktop not specified' },
+  { feature: 'Accounting sync', jobber: 'QuickBooks Online and Xero from Connect; no QuickBooks Desktop listed', tradify: 'Xero and QuickBooks Online on every plan, from Lite; Desktop not mentioned' },
   { feature: 'Job costing and time', jobber: 'Time and expense tracking from Connect; job costing from Grow', tradify: 'Costing, bill tracking and timesheets from Pro' },
   { feature: 'Recurring and progress billing', jobber: 'Progress invoicing on every plan, including Core', tradify: 'Recurring jobs and progress invoicing from Pro; bulk invoicing on Plus' },
   { feature: 'Bills, purchasing and subcontractors', jobber: 'Receipt capture and supplier invoice scanning on Plus; purchase orders and subcontractor scheduling not documented', tradify: 'Subcontractor scheduling from Pro; purchase orders, kit bundles and SmartRead for Bills on Plus' },
@@ -83,7 +83,7 @@ const faqs = [
   {
     question: 'Which works with QuickBooks or Xero on the cheapest plan?',
     answer:
-      'Tradify. Its pricing page lists Xero and QuickBooks sync on Lite, its cheapest plan. Jobber’s Core plan has no accounting sync; QuickBooks Online and Xero start on Connect. Jobber does not list QuickBooks Desktop, and Tradify’s pages do not say whether its QuickBooks sync covers Online, Desktop or both, so confirm if you run Desktop.',
+      'Tradify. Its pricing page lists Xero and QuickBooks Online sync on Lite, its cheapest plan. Jobber’s Core plan has no accounting sync; QuickBooks Online and Xero start on Connect. Jobber does not list QuickBooks Desktop and Tradify’s pricing page does not mention it, so confirm with the vendor if you run Desktop.',
   },
   {
     question: 'Is Tradify built for electricians and plumbers?',
@@ -112,7 +112,7 @@ const sources = [
   { name: 'Jobber help: Jobber Payments payout window', url: 'https://help.getjobber.com/en/articles/jobber-payments-payout-window/', checked: '2026-11-03' },
   { name: 'Jobber help: bank payments (ACH)', url: 'https://help.getjobber.com/hc/en-us/articles/1500004781762-Bank-Payments-ACH', checked: '2026-11-03' },
   { name: 'Jobber help: Tap to Pay', url: 'https://help.getjobber.com/hc/en-us/articles/34647042014615-Tap-to-Pay', checked: '2026-11-03' },
-  { name: 'Tradify pricing (plans, per-user prices, features by plan, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
+  { name: 'Tradify pricing (plans, per-user prices, features by plan, QuickBooks Online sync, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades served, team sizes, 14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts, passing on fees)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service (Tradify Limited, cancellation, refunds)', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
@@ -252,8 +252,8 @@ export default function JobberVsTradifyPage() {
 
           <h2 id="accounting">Accounting: QuickBooks and Xero</h2>
           <p>
-            Tradify lists Xero and QuickBooks sync on Lite, its cheapest plan. Its pages do not say whether
-            that means QuickBooks Online, Desktop or both. Jobber syncs with QuickBooks Online and Xero from
+            Tradify lists Xero and QuickBooks Online sync on Lite, its cheapest plan, and its pricing page
+            does not mention QuickBooks Desktop. Jobber syncs with QuickBooks Online and Xero from
             Connect, $99 a month billed annually for one user, and does not list QuickBooks Desktop. If you run
             Desktop, our <Link href="/quickbooks" className={A}>QuickBooks guide</Link> covers tools that
             support it.

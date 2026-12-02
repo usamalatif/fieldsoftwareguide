@@ -93,7 +93,7 @@ const tools: Tool[] = [
     price: 'Lite $47, Pro $51, Plus $61 per user; Custom on request',
     model: 'Per user per month, like Synchroteam',
     routing: 'Not documented in our sources',
-    quickbooks: 'Xero and QuickBooks sync from Lite; Online or Desktop not stated',
+    quickbooks: 'Xero and QuickBooks Online sync from Lite; Desktop not mentioned',
     terms: 'Cancel any time; monthly or yearly charges not refunded; Tradify Limited (New Zealand)',
     trial: '14 days, no card',
   },
@@ -187,7 +187,7 @@ const faqs = [
   {
     question: 'Which alternatives work with QuickBooks Desktop?',
     answer:
-      'Service Fusion supports QuickBooks Online and Desktop from Starter, with the Desktop tool on Windows only. Jobber, ServiceM8 and QuoteIQ list QuickBooks Online, not Desktop. Tradify says it syncs with QuickBooks without saying which version, and our sources do not document QuickBooks for Zuper. Synchroteam lists QuickBooks Online only.',
+      'Service Fusion supports QuickBooks Online and Desktop from Starter, with the Desktop tool on Windows only. Jobber, ServiceM8, QuoteIQ and Tradify list QuickBooks Online, not Desktop, and our sources do not document QuickBooks for Zuper. Synchroteam lists QuickBooks Online only.',
   },
   {
     question: 'Do any alternatives have no long-term contract?',
@@ -203,7 +203,7 @@ const sources = [
   { name: 'Jobber pricing (plans, user bands, extra users, billing options, trial)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-03' },
   { name: 'Jobber help: route optimization (Connect and up)', url: 'https://help.getjobber.com/en/articles/route-optimization-new-schedule/', checked: '2026-11-19' },
   { name: 'Jobber help: use the Jobber app offline', url: 'https://help.getjobber.com/en/articles/use-the-jobber-app-offline/', checked: '2026-11-19' },
-  { name: 'Tradify pricing (plans, per-user prices, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
+  { name: 'Tradify pricing (plans, per-user prices, QuickBooks Online sync, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades, 14-day trial, no card)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
@@ -389,7 +389,7 @@ export default function SynchroteamAlternativesPage() {
           <p>
             <strong>What differs:</strong> Tradify is the closest match in billing basis: every plan is a price per
             user per month, Lite $47, Pro $51 and Plus $61, with a Custom plan on request. It is aimed at
-            electricians, plumbers, HVAC and other trades, and syncs with Xero and QuickBooks.{' '}
+            electricians, plumbers, HVAC and other trades, and syncs with Xero and QuickBooks Online.{' '}
             <strong>Watch for:</strong> the pricing page shows no annual option or discount, its terms give no
             refunds for monthly or yearly charges, the contracting party is Tradify Limited in New Zealand, and our
             sources do not document route optimization. Stripe card payments cost 3.1% + $0.30. See{' '}

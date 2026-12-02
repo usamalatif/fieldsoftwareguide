@@ -65,7 +65,7 @@ const rows: { feature: string; tradify: string; synchro: string }[] = [
   { feature: 'What the higher plans add', tradify: 'Pro: branding, inquiry form and inbox, recurring jobs, progress invoicing, costing, timesheets, subcontractor scheduling. Plus: purchase orders, service reminders, job tasks, bulk invoicing, SmartTools', synchro: 'Premium adds one thing, Route Optimization; Standard has every other feature' },
   { feature: 'Routing and maps', tradify: 'Interactive map with live staff locations; route optimization not documented', synchro: 'Route Optimization on Premium only' },
   { feature: 'Mobile and offline', tradify: 'iOS and Android apps; offline use not documented', synchro: 'Offline mobile client for iOS and Android on both plans; offline limits not documented' },
-  { feature: 'Accounting and API', tradify: 'Xero and QuickBooks sync from Lite; Online vs Desktop not stated; API not documented', synchro: 'QuickBooks Online two-way sync, Xero and Sage connectors and a free API on both plans; Desktop not mentioned' },
+  { feature: 'Accounting and API', tradify: 'Xero and QuickBooks Online sync from Lite; Desktop not mentioned; API not documented', synchro: 'QuickBooks Online two-way sync, Xero and Sage connectors and a free API on both plans; Desktop not mentioned' },
   { feature: 'Customer-facing tools and texts', tradify: 'Online forms and emails to collect leads; no customer portal mentioned; text message pricing not documented', synchro: 'Online booking form and customer portal (jobs, quotes, invoices); free email notifications; text credits from $12 for 50' },
   { feature: 'Card payments', tradify: 'Stripe: 3.1% + $0.30 per card charge; first payout 7 days after payment, then 2 days; fee can be passed to the customer', synchro: 'Stripe: 3.4% + $0.30 per US transaction (Visa, Mastercard, Amex); no module fee; payout timing and ACH not documented' },
   { feature: 'Trial, setup and extras', tradify: '14-day trial, no credit card; free one-on-one training and phone support; Instant Website $12 a month; free Connections for subcontractors', synchro: '14-day trial, no credit card; free setup and training; no setup, hosting or upgrade fees; one-click data import and export' },
@@ -107,7 +107,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'Tradify pricing (plans, per-user prices, plan features, Instant Website, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
+  { name: 'Tradify pricing (plans, per-user prices, plan features, QuickBooks Online sync, Instant Website, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify features (iOS and Android apps, live staff locations)', url: 'https://www.tradifyhq.com/features', checked: '2026-11-25' },
   { name: 'Tradify job tracking software (interactive map, job tasks, recurring jobs)', url: 'https://www.tradifyhq.com/features/job-tracking-software', checked: '2026-11-30' },
@@ -237,7 +237,7 @@ export default function TradifyVsSynchroteamPage() {
           <p>
             Tradify adds features as you move up. Lite covers job management, scheduling with Google Calendar
             sync, quoting and invoicing, pricing and markups, online payments, email tracking and Xero and
-            QuickBooks sync. Pro adds custom branding, an inquiry form and email inbox, recurring jobs,
+            QuickBooks Online sync. Pro adds custom branding, an inquiry form and email inbox, recurring jobs,
             progress invoicing, costing and bill tracking, timesheets and subcontractor scheduling. Plus adds
             the SmartTools (SmartRead for Bills and SmartWrite), service reminders, job tasks, purchase orders,
             bulk invoicing, kit bundles, staff activity history and job service reports. Tradify’s Connections
@@ -269,9 +269,9 @@ export default function TradifyVsSynchroteamPage() {
 
           <h2 id="accounting">Accounting, customers and texts</h2>
           <p>
-            Tradify syncs with Xero and QuickBooks from Lite but does not say whether that means QuickBooks
-            Online, Desktop or both. Synchroteam lists QuickBooks Online two-way sync, Xero and Sage connectors
-            and a free API on both plans, and does not mention Desktop. If you run Desktop, our{' '}
+            Tradify syncs with Xero and QuickBooks Online from Lite and does not mention QuickBooks Desktop.
+            Synchroteam lists QuickBooks Online two-way sync, Xero and Sage connectors and a free API on both
+            plans, and does not mention Desktop either. If you run Desktop, our{' '}
             <Link href="/quickbooks" className={A}>QuickBooks guide</Link> covers tools that support it.
           </p>
           <p>

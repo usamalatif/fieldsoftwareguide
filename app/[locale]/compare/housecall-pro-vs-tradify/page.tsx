@@ -100,7 +100,7 @@ const faqs = [
   {
     question: 'Which includes QuickBooks on the cheapest plan?',
     answer:
-      'Tradify lists Xero and QuickBooks sync on Lite, its entry plan, but does not say whether that covers QuickBooks Online, Desktop or both. Housecall Pro starts QuickBooks Online sync on Essentials ($149 a month billed annually), not Basic; its plan data lists Desktop on Essentials too, while its QuickBooks page names no plan, so confirm it.',
+      'Tradify lists Xero and QuickBooks Online sync on Lite, its entry plan, and its pricing page does not mention QuickBooks Desktop. Housecall Pro starts QuickBooks Online sync on Essentials ($149 a month billed annually), not Basic; its plan data lists Desktop on Essentials too, while its QuickBooks page names no plan, so confirm it.',
   },
 ]
 
@@ -116,7 +116,7 @@ const sources = [
   { name: 'Housecall Pro help: import and export jobs and customers', url: 'https://help.housecallpro.com/en/articles/6797101-how-to-import-export-jobs-and-customers', checked: '2026-11-21' },
   { name: 'Housecall Pro HVAC software (separate HVAC package)', url: 'https://www.housecallpro.com/industries/hvac-software/', checked: '2026-11-20' },
   { name: 'Housecall Pro pest control software', url: 'https://www.housecallpro.com/industries/pest-control-software/', checked: '2026-07-08' },
-  { name: 'Tradify pricing (plans, per-user prices, features by plan, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
+  { name: 'Tradify pricing (plans, per-user prices, features by plan, QuickBooks Online sync, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades served, team sizes, 14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify features (iOS and Android apps, staff locations on a map)', url: 'https://www.tradifyhq.com/features', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts, passing on fees)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
@@ -275,8 +275,8 @@ export default function HousecallProVsTradifyPage() {
 
           <h2 id="accounting">QuickBooks and Xero</h2>
           <p>
-            Tradify lists Xero and QuickBooks sync on Lite, its cheapest plan, without saying whether that means
-            QuickBooks Online, Desktop or both. Housecall Pro starts QuickBooks Online sync on Essentials; its
+            Tradify lists Xero and QuickBooks Online sync on Lite, its cheapest plan, and its pricing page does
+            not mention QuickBooks Desktop. Housecall Pro starts QuickBooks Online sync on Essentials; its
             plan data lists Desktop there too, while its QuickBooks page confirms Desktop support but names no
             plan, so confirm it for your plan. Our sources do not document a Xero sync for Housecall Pro. Our{' '}
             <Link href="/quickbooks" className={A}>QuickBooks guide</Link> covers how other tools handle Online

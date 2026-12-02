@@ -66,7 +66,7 @@ const rows: { feature: string; sm8: string; tradify: string }[] = [
   { feature: 'Cancellation', sm8: 'Help center: no contracts, cancel at any time. Terms: notice at least 30 days before the end of the payment period', tradify: 'Cancel at any time through the cancellation process in the app (terms, section 5.1.2)' },
   { feature: 'Refunds', sm8: 'No refund clause in the terms we read', tradify: 'Monthly or yearly charges are not refunded when you cancel (section 5.1.3)' },
   { feature: 'Contracting company and law', sm8: 'ServiceM8 Pty Ltd; Australian law and courts, including on the US terms page', tradify: 'Tradify Limited, incorporated in New Zealand; governing law sits in Access Group terms we did not read' },
-  { feature: 'Accounting', sm8: 'QuickBooks Online and Xero on every plan, including Free; MYOB also supported; Desktop not mentioned', tradify: 'Xero and QuickBooks sync from Lite; Online vs Desktop not specified; MYOB not mentioned' },
+  { feature: 'Accounting', sm8: 'QuickBooks Online and Xero on every plan, including Free; MYOB also supported; Desktop not mentioned', tradify: 'Xero and QuickBooks Online sync from Lite; Desktop and MYOB not mentioned' },
   { feature: 'Card fees and payouts', sm8: '3.10% + 30¢ US domestic (payments page) or 3.05% + 30¢ (help center, as of September 2024); international 4.60% + 30¢; next-business-day deposits', tradify: 'Stripe at 3.1% + $0.30 per card charge; first payout 7 days after payment, then 2 days; fee can be passed to the customer' },
   { feature: 'Phone and AI answering', sm8: 'ServiceM8 Phone: $19 (500 minutes, no AI), $32 (500 minutes plus AI Phone Agent), $119 (unlimited minutes plus AI)', tradify: 'Not documented' },
   { feature: 'Mobile, maps and offline', sm8: 'iOS and Android apps; Auto Routing and live staff GPS on every plan; offline updates to synced jobs, no final quotes or invoices offline', tradify: 'iOS and Android apps; live staff locations on a map; route optimization and offline use not documented' },
@@ -102,7 +102,7 @@ const faqs = [
   {
     question: 'Which works with QuickBooks, Xero or MYOB?',
     answer:
-      'Both sync with Xero and QuickBooks. ServiceM8 names QuickBooks Online, includes the sync on every plan including Free, and also supports MYOB. Tradify includes Xero and QuickBooks from Lite but does not say whether that is QuickBooks Online or Desktop, and does not mention MYOB on the pages we read.',
+      'Both sync with Xero and QuickBooks Online. ServiceM8 includes the sync on every plan including Free, and also supports MYOB. Tradify includes Xero and QuickBooks Online from Lite, and does not mention QuickBooks Desktop or MYOB on the pages we read.',
   },
 ]
 
@@ -116,7 +116,7 @@ const sources = [
   { name: 'ServiceM8 help: connect to QuickBooks Online', url: 'https://support.servicem8.com/help-center/servicem8-add-ons/quickbooks/how-do-i-connect-servicem8-to-quickbooks-online', checked: '2026-11-24' },
   { name: 'ServiceM8 help: offline use', url: 'https://support.servicem8.com/questions/mobile/does-servicem8-work-offline-without-mobile-coverage-or-internet', checked: '2026-11-24' },
   { name: 'ServiceM8 Terms of Service (termination, Australian law)', url: 'https://www.servicem8.com/us/terms-of-service', checked: '2026-11-24' },
-  { name: 'Tradify pricing (per-user plans, Custom plan, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
+  { name: 'Tradify pricing (per-user plans, Custom plan, QuickBooks Online sync, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (audience, 14-day trial, no credit card)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify features (iOS and Android apps, staff locations, costing, timesheets)', url: 'https://www.tradifyhq.com/features', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts, surcharging)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
@@ -270,9 +270,9 @@ export default function ServiceM8VsTradifyPage() {
           <h2 id="accounting">Accounting: QuickBooks, Xero and MYOB</h2>
           <p>
             ServiceM8 syncs with QuickBooks Online and Xero on every plan, including Free, and also connects to
-            MYOB; QuickBooks Desktop is not mentioned. Tradify includes Xero and QuickBooks sync from Lite, but
-            its pages do not say whether that means QuickBooks Online or Desktop, and do not mention MYOB. If you
-            run Desktop, confirm with Tradify and see our{' '}
+            MYOB; QuickBooks Desktop is not mentioned. Tradify includes Xero and QuickBooks Online sync from
+            Lite, and its pages mention neither QuickBooks Desktop nor MYOB. If you run Desktop, confirm with
+            the vendor and see our{' '}
             <Link href="/quickbooks" className={A}>QuickBooks guide</Link>.
           </p>
 

@@ -71,7 +71,7 @@ const tools: Tool[] = [
     name: 'Tradify (for reference)',
     model: 'Per user: Lite $47, Pro $51, Plus $61 a month in USD; Custom on request',
     five: 'Lite $235, Pro $255, Plus $305 (5 × per-user price)',
-    accounting: 'Xero and QuickBooks; Online or Desktop not stated',
+    accounting: 'Xero and QuickBooks Online on every plan; Desktop not mentioned',
     cards: '3.1% + $0.30 (Stripe)',
     terms: '14-day trial, no card; cancel any time in the app; charges not refunded; Tradify Limited (New Zealand)',
   },
@@ -150,7 +150,7 @@ const faqs = [
   {
     question: 'Which alternatives support QuickBooks Desktop?',
     answer:
-      'Service Fusion lists QuickBooks Online and Desktop on every plan, and Kickserv offers Desktop for $50 a month. Jobber connects to QuickBooks Online only, and ServiceM8 does not mention Desktop. Tradify and Fergus say they sync with QuickBooks without saying which version, so ask them if you run Desktop.',
+      'Service Fusion lists QuickBooks Online and Desktop on every plan, and Kickserv offers Desktop for $50 a month. Jobber connects to QuickBooks Online only, and ServiceM8 and Tradify name QuickBooks Online without mentioning Desktop. Fergus says it syncs with QuickBooks without saying which version, so ask Fergus if you run Desktop.',
   },
   {
     question: 'Do any of these alternatives refund charges when you cancel?',
@@ -165,7 +165,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
+  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, QuickBooks Online sync, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (audience, 14-day trial, Xero and QuickBooks)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service (Tradify Limited, cancellation, refunds)', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
@@ -244,11 +244,11 @@ export default function TradifyAlternativesPage() {
           <ul>
             <li><strong>A growing headcount</strong>: every Tradify user costs the same, so ten users on Pro is 10 &times; $51 = $510 a month.</li>
             <li><strong>Staff who only log hours</strong>: Tradify&rsquo;s pricing page does not say whether any user type is cheaper or free.</li>
-            <li><strong>QuickBooks Desktop</strong>: Tradify says it syncs with Xero and QuickBooks without naming Online or Desktop.</li>
+            <li><strong>QuickBooks Desktop</strong>: Tradify&rsquo;s pricing page lists Xero and QuickBooks Online sync and does not mention Desktop.</li>
             <li><strong>Annual billing</strong>: the pricing page shows monthly prices only, while the terms mention &ldquo;monthly or yearly charges&rdquo;.</li>
           </ul>
           <p>
-            If none of these applies, Tradify&rsquo;s features from Lite, including Xero and QuickBooks sync, and its
+            If none of these applies, Tradify&rsquo;s features from Lite, including Xero and QuickBooks Online sync, and its
             free phone support may suit you; see <Link href="/pricing/tradify" className={A}>Tradify pricing</Link>.
           </p>
         </div>
