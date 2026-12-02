@@ -94,7 +94,7 @@ const rows: { feature: string; workiz: string; qiq: string }[] = [
   { feature: 'Online booking', workiz: 'Every plan: available slots, booking windows, bookings as active jobs or pending leads, full or partial payment, Google Business Profile sync', qiq: 'Website contact form on Pro; InstaSchedule on Elite (help: Elite and Max) after an accepted estimate, held in a Schedule Request tab for approval' },
   { feature: 'Review requests', workiz: 'Reputation Manager inside Genius Marketing, sold separately, no price; how requests are sent not described', qiq: 'Review link and redirect after an invoice is paid on every plan; Google review replies with AI help on every paid plan; automated email and SMS requests on Elite and Max' },
   { feature: 'Recurring billing', workiz: 'Service plans on Ultimate schedule visits and generate invoices at your billing interval; automatic card charging not mentioned', qiq: 'Card on file billing on every plan (window cleaning page); season programs with a recurring invoice (mosquito page)' },
-  { feature: 'Payments and financing', workiz: 'Workiz Pay rates not published; $25 non-refundable fee per chargeback; Wisetack and Sunbit on every plan, 0% to 35.9% APR', qiq: '3.9% + $0.30 per transaction through Whop (new accounts) or Stripe (legacy); ACH rate not stated; financing on every plan (pricing page: Stripe or Whop; help: Affirm, Klarna, Afterpay)' },
+  { feature: 'Payments and financing', workiz: 'Workiz Pay rates not published; $25 non-refundable fee per chargeback; Wisetack and Sunbit on every plan', qiq: '3.9% + $0.30 per transaction through Whop (new accounts) or Stripe (legacy); ACH rate not stated; financing on every plan (pricing page: Stripe or Whop; help: Affirm, Klarna, Afterpay)' },
   { feature: 'QuickBooks and field tools', workiz: 'QuickBooks Online and Desktop on every plan, data one way (invoicing page says two-way); team location and Linxup fleet tracking on every plan; offline job updates', qiq: 'QuickBooks Online from Pro, Desktop not listed; chemical tracking from Pro; route optimization and EmployeeHub GPS on Elite; general offline use not documented' },
 ]
 
@@ -394,8 +394,7 @@ export default function WorkizVsQuoteIQPage() {
             payout, through Whop for new accounts or Stripe for legacy accounts; ACH is listed without a rate, and
             dispute charges may apply without amounts. Workiz Pay rates are not on Workiz’s website; Tap to Pay
             needs no card reader and is free to set up, and the terms charge a non-refundable $25 for each
-            chargeback. For customer financing, Workiz lists Wisetack and Sunbit on every plan, with offers from
-            0% to 35.9% APR based on credit and plans from 3 months to 10 years. QuoteIQ lists financing on every
+            chargeback. For customer financing, Workiz lists Wisetack and Sunbit on every plan. QuoteIQ lists financing on every
             plan and says it is not the lender; its pricing page names Stripe or Whop buy now, pay later methods,
             while its help center names Affirm, Klarna and Afterpay. Neither publishes what the business pays per
             financed job. See our{' '}
