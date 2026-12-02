@@ -212,9 +212,9 @@ const sources = [
   { name: 'ServiceM8 help: automated time tracking', url: 'https://support.servicem8.com/help-center/app/more-on-the-app/how-to-use-automated-time-tracking', checked: '2026-11-26' },
   { name: 'ServiceM8 help: editing timesheets (shift time and job time)', url: 'https://support.servicem8.com/questions/general/edit-timesheets.md', checked: '2026-11-26' },
   { name: 'ServiceM8 pricing (plans, unlimited users on paid plans)', url: 'https://www.servicem8.com/us/pricing', checked: '2026-11-24' },
-  { name: 'Tradify pricing (timesheets on Pro, per-user prices)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (timesheets on Pro, per-user prices)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'GorillaDesk help: time clocking (updated May 18, 2025)', url: 'https://intercom.help/gorilladesk/en/articles/8869964-track-employees-time-in-and-out-with-time-clocking', checked: '2026-11-26' },
-  { name: 'GorillaDesk pricing (per route, free users)', url: 'https://gorilladesk.com/pricing/', checked: '2026-11-25' },
+  { name: 'GorillaDesk pricing (per route, free users)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-02' },
   { name: 'Kickserv pricing (time tracking on Start, GPS check-ins on Run)', url: 'https://www.kickserv.com/pricing', checked: '2026-11-24' },
   { name: 'Kickserv help: mobile app for technicians (Clock In)', url: 'https://help.kickserv.com/article/65-the-mobile-app-for-technicians', checked: '2026-11-24' },
   { name: 'FieldPulse help: employee timesheets', url: 'https://help.fieldpulse.com/using-fieldpulse/work/employee-timesheets.md', checked: '2026-11-26' },
@@ -289,7 +289,7 @@ export default function ContractorTimeTrackingSoftwarePage() {
           <h2 className={H2}>Time tracking compared by vendor and plan</h2>
           <p className={SUB}>
             Documented features and published prices only, not a hands-on test. Prices are per month as each
-            vendor lists them; Tradify prints no currency code. Sources and check dates are at the end of this page.
+            vendor lists them; Tradify lists its prices in USD. Sources and check dates are at the end of this page.
           </p>
           <div className="hidden overflow-x-auto rounded-[18px] border border-slate-200 lg:block dark:border-slate-800">
             <table className="w-full border-collapse text-left text-[13px] leading-[1.5]">

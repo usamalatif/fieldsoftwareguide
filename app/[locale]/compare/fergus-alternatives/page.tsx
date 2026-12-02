@@ -189,7 +189,7 @@ const sources = [
   { name: 'ServiceM8 home (sole traders up to 20 staff, trial)', url: 'https://www.servicem8.com/us', checked: '2026-11-24' },
   { name: 'ServiceM8 help: what does ServiceM8 cost (no contracts)', url: 'https://support.servicem8.com/help-center/tips-trick-more/more/what-does-servicem8-cost', checked: '2026-11-24' },
   { name: 'ServiceM8 Terms of Service (30 days’ notice)', url: 'https://www.servicem8.com/us/terms-of-service', checked: '2026-11-24' },
-  { name: 'Tradify pricing (per-user plans and features)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (per-user plans and features)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades, trial)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify product terms (cancellation, refunds)', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
   { name: 'Jobber pricing (plans, bands, billing options, trial)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-21' },
@@ -280,7 +280,7 @@ export default function FergusAlternativesPage() {
           <h2 className={H2}>Fergus alternatives compared</h2>
           <p className={SUB}>
             Published prices and documented features only, not a hands-on test. Prices are per month in the
-            currency each US page shows (Tradify’s page prints “$” with no currency code). Sources and check dates
+            currency each US page shows (Tradify’s page lists USD). Sources and check dates
             are at the end of this page.
           </p>
           <div className="hidden overflow-x-auto rounded-[18px] border border-slate-200 lg:block dark:border-slate-800">

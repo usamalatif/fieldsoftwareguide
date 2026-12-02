@@ -61,7 +61,7 @@ const rows: { feature: string; sm8: string; tradify: string }[] = [
   { feature: 'Free plan and entry price', sm8: 'Free plan for one user and 30 jobs; Starter $29 a month for 50 jobs', tradify: 'No permanent free plan on the pricing page; Lite $47 per user a month. Terms say a free version may be available for evaluation' },
   { feature: 'Plan ladder', sm8: 'Growing $79 (150 jobs), Premium $149 (500 jobs), Premium Plus $349 (1,500+ jobs, then 20¢ a job)', tradify: 'Pro $51 and Plus $61 per user a month; Custom for large teams, price on request' },
   { feature: 'Going over a limit', sm8: 'Keep working for 7 more days, then prompted to upgrade unless the cycle resets', tradify: 'No limit on the pricing page; terms say use may be subject to limits such as monthly transaction volumes' },
-  { feature: 'Currency and billing', sm8: 'US page in USD; monthly prices only, no annual option listed', tradify: 'Prices shown in $ with no currency code; no annual option on the pricing page, though the terms mention yearly charges' },
+  { feature: 'Currency and billing', sm8: 'US page in USD; monthly prices only, no annual option listed', tradify: 'Prices in USD; no annual option on the pricing page, though the terms mention yearly charges' },
   { feature: 'Free trial', sm8: '14-day trial of paid features, separate from the free plan', tradify: '14-day trial with all features; no credit card required' },
   { feature: 'Cancellation', sm8: 'Help center: no contracts, cancel at any time. Terms: notice at least 30 days before the end of the payment period', tradify: 'Cancel at any time through the cancellation process in the app (terms, section 5.1.2)' },
   { feature: 'Refunds', sm8: 'No refund clause in the terms we read', tradify: 'Monthly or yearly charges are not refunded when you cancel (section 5.1.3)' },
@@ -116,7 +116,7 @@ const sources = [
   { name: 'ServiceM8 help: connect to QuickBooks Online', url: 'https://support.servicem8.com/help-center/servicem8-add-ons/quickbooks/how-do-i-connect-servicem8-to-quickbooks-online', checked: '2026-11-24' },
   { name: 'ServiceM8 help: offline use', url: 'https://support.servicem8.com/questions/mobile/does-servicem8-work-offline-without-mobile-coverage-or-internet', checked: '2026-11-24' },
   { name: 'ServiceM8 Terms of Service (termination, Australian law)', url: 'https://www.servicem8.com/us/terms-of-service', checked: '2026-11-24' },
-  { name: 'Tradify pricing (per-user plans, Custom plan, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (per-user plans, Custom plan, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (audience, 14-day trial, no credit card)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify features (iOS and Android apps, staff locations, costing, timesheets)', url: 'https://www.tradifyhq.com/features', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts, surcharging)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
@@ -172,8 +172,7 @@ export default function ServiceM8VsTradifyPage() {
           <h2 className={H2}>ServiceM8 vs Tradify at a glance</h2>
           <p className={SUB}>
             Documented capabilities and published prices only, not a hands-on test or a score. ServiceM8 prices
-            are from its US page; Tradify’s pricing page prints prices in $ with no currency code, so confirm
-            the currency on your quote. Sources and check dates are at the end of this page.
+            are from its US page; Tradify’s pricing page lists its prices in USD. Sources and check dates are at the end of this page.
           </p>
           <div className="overflow-x-auto rounded-[18px] border border-slate-200 dark:border-slate-800">
             <table className="w-full border-collapse text-left text-[13.5px] leading-[1.5]">

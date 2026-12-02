@@ -105,7 +105,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades served, 14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts, surcharging)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service (Tradify Limited, cancellation, refunds)', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
@@ -167,8 +167,8 @@ export default function TradifyVsFergusPage() {
         <section className="mt-12" id="comparison">
           <h2 className={H2}>Tradify vs Fergus at a glance</h2>
           <p className={SUB}>
-            Documented capabilities and published prices only, not a hands-on test or a score. Neither pricing
-            page prints a currency code: Tradify’s shows a US address and Fergus’s figures are from its US page.
+            Documented capabilities and published prices only, not a hands-on test or a score. Tradify’s
+            pricing page lists its prices in USD; Fergus’s figures are from its US page.
             Sources and check dates are at the end of this page.
           </p>
           <div className="overflow-x-auto rounded-[18px] border border-slate-200 dark:border-slate-800">

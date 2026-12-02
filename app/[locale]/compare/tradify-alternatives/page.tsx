@@ -69,7 +69,7 @@ type Tool = {
 const tools: Tool[] = [
   {
     name: 'Tradify (for reference)',
-    model: 'Per user: Lite $47, Pro $51, Plus $61 a month; Custom on request; no currency code printed',
+    model: 'Per user: Lite $47, Pro $51, Plus $61 a month in USD; Custom on request',
     five: 'Lite $235, Pro $255, Plus $305 (5 × per-user price)',
     accounting: 'Xero and QuickBooks; Online or Desktop not stated',
     cards: '3.1% + $0.30 (Stripe)',
@@ -160,12 +160,12 @@ const faqs = [
   {
     question: 'Is Tradify priced in US dollars?',
     answer:
-      'Tradify’s pricing page shows prices with a $ sign, a US footer address and no currency code, so confirm the currency on your quote. The ServiceM8, Fergus, Jobber, Kickserv and Service Fusion prices on this page come from the vendor pricing pages listed in the sources.',
+      'Yes. Tradify’s pricing page lists its per-user prices in USD. The ServiceM8, Fergus, Jobber, Kickserv and Service Fusion prices on this page come from the vendor pricing pages listed in the sources.',
   },
 ]
 
 const sources = [
-  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (audience, 14-day trial, Xero and QuickBooks)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service (Tradify Limited, cancellation, refunds)', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
@@ -245,7 +245,7 @@ export default function TradifyAlternativesPage() {
             <li><strong>A growing headcount</strong>: every Tradify user costs the same, so ten users on Pro is 10 &times; $51 = $510 a month.</li>
             <li><strong>Staff who only log hours</strong>: Tradify&rsquo;s pricing page does not say whether any user type is cheaper or free.</li>
             <li><strong>QuickBooks Desktop</strong>: Tradify says it syncs with Xero and QuickBooks without naming Online or Desktop.</li>
-            <li><strong>Annual billing or currency</strong>: the pricing page shows monthly prices only and prints no currency code, while the terms mention &ldquo;monthly or yearly charges&rdquo;.</li>
+            <li><strong>Annual billing</strong>: the pricing page shows monthly prices only, while the terms mention &ldquo;monthly or yearly charges&rdquo;.</li>
           </ul>
           <p>
             If none of these applies, Tradify&rsquo;s features from Lite, including Xero and QuickBooks sync, and its
@@ -257,7 +257,7 @@ export default function TradifyAlternativesPage() {
           <h2 className={H2}>Tradify alternatives compared</h2>
           <p className={SUB}>
             Published prices and documented terms only, not a hands-on test. Prices are per month as printed on
-            each vendor&rsquo;s pricing page; Tradify prints $ with no currency code. Five-person totals are
+            each vendor&rsquo;s pricing page; Tradify lists its prices in USD. Five-person totals are
             arithmetic. Sources and check dates are at the end of this page.
           </p>
           <div className="hidden overflow-x-auto rounded-[18px] border border-slate-200 lg:block dark:border-slate-800">
@@ -392,7 +392,7 @@ export default function TradifyAlternativesPage() {
             <li>Count users by role (office, field, hours only, subcontractors) and your jobs a month, so per-user, per-job and flat prices compare fairly.</li>
             <li>Export customers, jobs, quotes and invoices from Tradify before you cancel; its terms page does not say what happens to your data.</li>
             <li>Time the switch to your billing date: Tradify does not refund monthly or yearly charges already billed.</li>
-            <li>Confirm the currency and whether annual billing is available on your Tradify account.</li>
+            <li>Confirm whether annual billing is available on your Tradify account.</li>
             <li>Check which QuickBooks version the new tool supports, and the notice period in its terms.</li>
           </ul>
           <p>
