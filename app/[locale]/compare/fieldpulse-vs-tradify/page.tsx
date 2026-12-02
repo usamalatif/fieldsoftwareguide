@@ -59,7 +59,7 @@ const rows: { feature: string; fp: string; tradify: string }[] = [
   { feature: 'Term and renewal', fp: 'One year unless your order form says otherwise; renews for one-year terms unless you give notice at least 60 days before the end; fees may rise at renewal with 60 days’ notice, no cap stated', tradify: 'No minimum term, renewal or price-change clause on the terms page; monthly prices only on the pricing page' },
   { feature: 'Cancelling and refunds', fp: 'No cancelling mid-term except for an uncured material breach or a business closure; fees non-refundable; month to month allowed at up to 50% over the annual rate, with 30 days’ notice', tradify: 'Cancel any time through the in-app process; monthly or yearly charges already billed are not refunded' },
   { feature: 'Contracting party, law and data', fp: 'Flicent Inc. (Delaware) doing business as FieldPulse; Texas law, individual arbitration; export your data for 60 days after the subscription ends', tradify: 'Tradify Limited (New Zealand); governing law sits in Access Group terms we did not read; data after cancelling not documented' },
-  { feature: 'Accounting', fp: 'QuickBooks Online (two-way); QuickBooks Desktop 2024 or newer on Windows through the Web Connector, set up by support; Xero', tradify: 'Xero and QuickBooks from Lite; invoices, bills and payments sync to QuickBooks; Online or Desktop not specified' },
+  { feature: 'Accounting', fp: 'QuickBooks Online (two-way); QuickBooks Desktop 2024 or newer on Windows through the Web Connector, set up by support; Xero for Australia and New Zealand accounts only', tradify: 'Xero and QuickBooks from Lite; invoices, bills and payments sync to QuickBooks; Online or Desktop not specified' },
   { feature: 'Scheduling, maps and offline', fp: 'Visual calendar with live technician map; map-based route scheduling (you set the stop order); multi-day jobs; offline mode for forms, notes and photos, no payments offline', tradify: 'Scheduling with Google Calendar sync; iOS and Android apps with live staff locations on a map; route optimization and offline use not documented' },
   { feature: 'Phone and AI answering', fp: 'Engage VoIP phone and texting add-on; Operator AI call answering add-on; no prices published', tradify: 'Not documented' },
   { feature: 'Estimates and price book', fp: 'Good, Better, Best estimate options with add-ons; flat-rate Pricebook is a paid add-on', tradify: 'Quoting, pricing and markups on Lite; kit bundles on Plus; supplier price lists import as CSV files' },
@@ -82,7 +82,7 @@ const faqs = [
   {
     question: 'Does FieldPulse or Tradify work with QuickBooks Desktop?',
     answer:
-      'FieldPulse supports QuickBooks Desktop 2024 or newer on Windows through the QuickBooks Web Connector, set up by its support team; Desktop for Mac is not supported. It also syncs two-way with QuickBooks Online and connects to Xero. Tradify says it syncs with Xero and QuickBooks but does not say whether that means Online, Desktop or both, so ask before you rely on Desktop.',
+      'FieldPulse supports QuickBooks Desktop 2024 or newer on Windows through the QuickBooks Web Connector, set up by its support team; Desktop for Mac is not supported. It also syncs two-way with QuickBooks Online and connects to Xero for Australia and New Zealand accounts only. Tradify says it syncs with Xero and QuickBooks but does not say whether that means Online, Desktop or both, so ask before you rely on Desktop.',
   },
   {
     question: 'Which has a phone system or AI call answering?',
@@ -123,6 +123,7 @@ const sources = [
   { name: 'FieldPulse help: QuickBooks Desktop', url: 'https://help.fieldpulse.com/integrations/accounting/quickbooks-desktop/overview.md', checked: '2026-11-24' },
   { name: 'FieldPulse help: integrations index (Xero)', url: 'https://help.fieldpulse.com/_llms/en/home/integrations.txt', checked: '2026-11-24' },
   { name: 'FieldPulse help: offline mode', url: 'https://help.fieldpulse.com/en/articles/4063488-offline-mode', checked: '2026-11-11' },
+  { name: 'FieldPulse help: Xero overview (Australia and New Zealand only)', url: 'https://help.fieldpulse.com/integrations-partners/accounting/xero', checked: '2026-12-02' },
   { name: 'Tradify pricing (plans, per-user prices, features by plan, Instant Website, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades served, team sizes, 14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify features (iOS and Android apps, live staff locations)', url: 'https://www.tradifyhq.com/features', checked: '2026-11-25' },
@@ -267,8 +268,8 @@ export default function FieldPulseVsTradifyPage() {
           <p>
             FieldPulse syncs two-way with QuickBooks Online (you need your own Essentials, Plus or Advanced
             subscription) and supports QuickBooks Desktop 2024 or newer on Windows through the QuickBooks Web
-            Connector. Desktop setup goes through support, and Desktop for Mac is not supported. Xero is also
-            supported. Tradify syncs with Xero and QuickBooks from Lite, and its job costing page says invoices,
+            Connector. Desktop setup goes through support, and Desktop for Mac is not supported. Xero is
+            supported for Australia and New Zealand accounts only. Tradify syncs with Xero and QuickBooks from Lite, and its job costing page says invoices,
             bills and payments created in Tradify sync to QuickBooks, but it does not say whether that means
             Online or Desktop. If you run Desktop, FieldPulse is the documented option; see our{' '}
             <Link href="/quickbooks" className={A}>QuickBooks guide</Link>.

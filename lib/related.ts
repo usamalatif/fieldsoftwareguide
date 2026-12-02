@@ -75,6 +75,7 @@ const guideLabels: Record<string, string> = {
   'ai-field-service-software': 'AI features',
   'technician-commission-software': 'Technician commission',
   'flat-rate-pricing-software': 'Flat-rate price books',
+  'field-service-software-xero': 'Xero sync',
 }
 
 /** Guides grouped by the job a reader is doing; a guide links the others in its group. */
@@ -125,6 +126,7 @@ const guideClusters: { title: string; slugs: string[] }[] = [
       'field-service-software-contract-terms',
       'field-service-software-onboarding-costs',
       'field-service-software-integrations',
+      'field-service-software-xero',
       'field-service-reporting-software',
       'multi-location-field-service-software',
       'subcontractor-management-software',

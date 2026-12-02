@@ -114,7 +114,7 @@ const tools: Tool[] = [
   },
   {
     name: 'FieldPulse',
-    accounting: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows, and two-way Xero',
+    accounting: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows, and two-way Xero for Australia and New Zealand accounts only',
     zapier: 'Yes; plan not stated',
     api: 'Developer API with API keys; plan not stated',
     payments: 'FieldPulse Payments, a premium product',
@@ -192,7 +192,7 @@ const faqs = [
   {
     question: 'Which field service software works with Xero?',
     answer:
-      'Jobber from Connect, ServiceM8 on every plan, ServiceTitan, FieldPulse, Synchroteam and Fergus all list Xero. Commusoft and Tradify also list Xero integrations. Housecall Pro, Workiz, Service Fusion, Kickserv, Markate and GorillaDesk do not document Xero on the pages we read.',
+      'Jobber from Connect, ServiceM8 on every plan, ServiceTitan, Synchroteam and Fergus all list Xero, and FieldPulse offers it to Australia and New Zealand accounts only. Commusoft and Tradify also list Xero integrations. Housecall Pro, Workiz, Service Fusion, Kickserv, Markate and GorillaDesk do not document Xero on the pages we read.',
   },
   {
     question: 'Which field service software works with MYOB or Sage?',
@@ -228,6 +228,7 @@ const sources = [
   { name: 'FieldPulse help: integrations index (Xero, developer API, Zapier, partner and supplier apps)', url: 'https://help.fieldpulse.com/_llms/en/home/integrations.txt', checked: '2026-11-30' },
   { name: 'FieldPulse help: QuickBooks Desktop', url: 'https://help.fieldpulse.com/integrations/accounting/quickbooks-desktop/overview.md', checked: '2026-11-24' },
   { name: 'FieldPulse pricing (premium products, including FieldPulse Payments)', url: 'https://www.fieldpulse.com/pricing', checked: '2026-11-24' },
+  { name: 'FieldPulse help: Xero overview (Australia and New Zealand only)', url: 'https://help.fieldpulse.com/integrations-partners/accounting/xero', checked: '2026-12-02' },
   { name: 'Kickserv integrations (QuickBooks versions, open API, Stripe, Customer Lobby, Podium, Mailchimp, Google)', url: 'https://www.kickserv.com/integrations', checked: '2026-11-30' },
   { name: 'Kickserv pricing (plans, QuickBooks Online on Start)', url: 'https://www.kickserv.com/pricing', checked: '2026-11-24' },
   { name: 'Kickserv help: connect to QuickBooks Desktop ($50 a month or $480 a year)', url: 'https://help.kickserv.com/article/8-connect-to-quickbooks-desktop', checked: '2026-11-24' },
@@ -371,10 +372,12 @@ export default function FieldServiceSoftwareIntegrationsPage() {
           </p>
           <p>
             <strong>Xero</strong> is listed by Jobber (from Connect), ServiceM8 (every plan), ServiceTitan,
-            FieldPulse (two-way), Synchroteam, Fergus, Commusoft and Tradify. Fergus says its Business
+            FieldPulse (two-way, Australia and New Zealand accounts only), Synchroteam, Fergus, Commusoft and Tradify. Fergus says its Business
             Performance Dashboard needs an active Xero connection. <strong>MYOB</strong> appears at ServiceM8
             and Fergus. For <strong>Sage</strong>, ServiceTitan lists Sage Intacct for all customers and
-            Synchroteam a Sage connector.
+            Synchroteam a Sage connector. What each tool sends to Xero and gets back is in our{' '}
+            <Link href="/guides/field-service-software-xero" className={A}>field service software with Xero</Link>{' '}
+            guide.
           </p>
           <p>
             Workiz is the one conflict worth checking: its pricing page lists QuickBooks Online sync on every
