@@ -157,5 +157,5 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/ai-field-service-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
   '/guides/technician-commission-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
   '/guides/flat-rate-pricing-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
-  '/guides/field-service-software-xero': { contentUpdated: '2026-12-02' },
+  '/guides/field-service-software-xero': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
 }
