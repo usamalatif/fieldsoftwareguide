@@ -74,6 +74,7 @@ const guideLabels: Record<string, string> = {
   'contractor-photo-documentation-app': 'Photo documentation',
   'ai-field-service-software': 'AI features',
   'technician-commission-software': 'Technician commission',
+  'flat-rate-pricing-software': 'Flat-rate price books',
 }
 
 /** Guides grouped by the job a reader is doing; a guide links the others in its group. */
@@ -83,6 +84,7 @@ const guideClusters: { title: string; slugs: string[] }[] = [
     slugs: [
       'field-service-invoicing-software',
       'field-service-quoting-software',
+      'flat-rate-pricing-software',
       'recurring-billing-software-for-service-businesses',
       'contractor-financing-software',
       'job-costing-software-for-contractors',

@@ -367,7 +367,9 @@ export default function FieldServiceQuotingSoftwarePage() {
             plumbing, drain cleaning and electrical price books cost $199 a month extra. ServiceTitan
             lists its Pricebook on every package and sells Pricebook Pro, a flat-rate content service
             with one-click good, better and best templates, as an add-on. Workiz has a price book on
-            every plan but flat rate on Ultimate only, and FieldPulse sells its Pricebook as an add-on.
+            every plan but flat rate on Ultimate only, and FieldPulse sells its Pricebook as an add-on. Our{' '}
+            <Link href="/guides/flat-rate-pricing-software" className={A}>flat rate pricing software</Link> guide
+            compares price books, ready-made content and options in more detail.
           </p>
 
           <h2 id="approval">E-signature and deposits</h2>
