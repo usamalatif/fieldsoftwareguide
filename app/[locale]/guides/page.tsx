@@ -65,6 +65,7 @@ const guides = [
   { title: 'Contractor photo documentation (2026)', desc: 'Job photos, markup, before and afters and photo reports by plan, and when a separate app like CompanyCam is worth paying for.', href: '/guides/contractor-photo-documentation-app', tag: 'Photos' },
   { title: 'AI field service software (2026)', desc: 'AI assistants, AI estimates, AI scheduling and review replies: which tools include them, on which plan, and what is priced.', href: '/guides/ai-field-service-software', tag: 'AI' },
   { title: 'Technician commission software (2026)', desc: 'Commission on sales, margin or flat per job: which tools calculate it, when it is earned, splits and payroll, by plan.', href: '/guides/technician-commission-software', tag: 'Commission' },
+  { title: 'Flat rate pricing software (2026)', desc: 'Flat-rate price books by plan, ready-made HVAC and plumbing content, good-better-best options and supplier price updates.', href: '/guides/flat-rate-pricing-software', tag: 'Price book' },
   { title: 'HVAC software guide', desc: 'The highest-demand trade guide — real pricing and top picks.', href: '/by-industry/hvac', tag: 'Popular' },
 ]
 

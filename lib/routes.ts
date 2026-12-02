@@ -168,6 +168,7 @@ export const staticRouteLastmod: Record<string, string> = {
   '/guides/contractor-photo-documentation-app': articleDates['/guides/contractor-photo-documentation-app'].contentUpdated,
   '/guides/ai-field-service-software': articleDates['/guides/ai-field-service-software'].contentUpdated,
   '/guides/technician-commission-software': articleDates['/guides/technician-commission-software'].contentUpdated,
+  '/guides/flat-rate-pricing-software': articleDates['/guides/flat-rate-pricing-software'].contentUpdated,
   '/about': '2026-10-22',
   '/contact': '2026-07-08',
   '/privacy': '2026-07-08',
