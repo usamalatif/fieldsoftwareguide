@@ -112,7 +112,7 @@ const sources = [
   { name: 'Jobber help: Jobber Payments payout window', url: 'https://help.getjobber.com/en/articles/jobber-payments-payout-window/', checked: '2026-11-03' },
   { name: 'Jobber help: bank payments (ACH)', url: 'https://help.getjobber.com/hc/en-us/articles/1500004781762-Bank-Payments-ACH', checked: '2026-11-03' },
   { name: 'Jobber help: Tap to Pay', url: 'https://help.getjobber.com/hc/en-us/articles/34647042014615-Tap-to-Pay', checked: '2026-11-03' },
-  { name: 'Tradify pricing (plans, per-user prices, features by plan, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (plans, per-user prices, features by plan, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades served, team sizes, 14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts, passing on fees)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service (Tradify Limited, cancellation, refunds)', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
@@ -166,8 +166,7 @@ export default function JobberVsTradifyPage() {
           <h2 className={H2}>Jobber vs Tradify at a glance</h2>
           <p className={SUB}>
             Documented capabilities and published prices only, not a hands-on test or a score. Monthly
-            prices; Tradify’s pricing page prints prices in $ with no currency code, so confirm the currency
-            on your quote. Sources and check dates are at the end of this page.
+            prices; Tradify’s pricing page lists its prices in USD. Sources and check dates are at the end of this page.
           </p>
           <div className="overflow-x-auto rounded-[18px] border border-slate-200 dark:border-slate-800">
             <table className="w-full border-collapse text-left text-[13.5px] leading-[1.5]">

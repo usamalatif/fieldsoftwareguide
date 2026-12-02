@@ -117,7 +117,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'GorillaDesk pricing (US plans, routes, free users, yearly billing, trial, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-11-25' },
+  { name: 'GorillaDesk pricing (US plans, routes, free users, yearly billing, trial, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-02' },
   { name: 'GorillaDesk help: plans and pricing', url: 'https://intercom.help/gorilladesk/en/articles/431660-plans-pricing', checked: '2026-11-25' },
   { name: 'GorillaDesk help: Pro plan features and benefits', url: 'https://intercom.help/gorilladesk/en/collections/1383598-pro-plan-features-benefits-v3', checked: '2026-11-25' },
   { name: 'GorillaDesk help: features available on the Growth plan', url: 'https://intercom.help/gorilladesk/en/articles/8569025-features-available-on-the-growth-plan', checked: '2026-11-25' },
@@ -187,7 +187,7 @@ export default function GorillaDeskVsQuoteIQPage() {
           <h2 className={H2}>GorillaDesk vs QuoteIQ, point by point</h2>
           <p className={SUB}>
             Documented capabilities and published prices only, not a hands-on test or a score. Monthly prices
-            as shown on each vendor’s pricing page; GorillaDesk and QuoteIQ show a “$” sign but no currency code. Sources and check
+            as shown on each vendor’s pricing page; GorillaDesk lists its prices in USD; QuoteIQ shows a “$” sign but no currency code. Sources and check
             dates are at the end of this page.
           </p>
           <div className="overflow-x-auto rounded-[18px] border border-slate-200 dark:border-slate-800">

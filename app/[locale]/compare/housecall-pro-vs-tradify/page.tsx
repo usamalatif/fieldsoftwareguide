@@ -116,7 +116,7 @@ const sources = [
   { name: 'Housecall Pro help: import and export jobs and customers', url: 'https://help.housecallpro.com/en/articles/6797101-how-to-import-export-jobs-and-customers', checked: '2026-11-21' },
   { name: 'Housecall Pro HVAC software (separate HVAC package)', url: 'https://www.housecallpro.com/industries/hvac-software/', checked: '2026-11-20' },
   { name: 'Housecall Pro pest control software', url: 'https://www.housecallpro.com/industries/pest-control-software/', checked: '2026-07-08' },
-  { name: 'Tradify pricing (plans, per-user prices, features by plan, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (plans, per-user prices, features by plan, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades served, team sizes, 14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify features (iOS and Android apps, staff locations on a map)', url: 'https://www.tradifyhq.com/features', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts, passing on fees)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
@@ -211,8 +211,7 @@ export default function HousecallProVsTradifyPage() {
           </p>
           <p>
             Tradify charges per user per month, with no cap and no bundle: Lite $47, Pro $51 and Plus $61, plus
-            a Custom plan for large teams priced on request. Its pricing page prints these in $ with no
-            currency code and a US address in the footer, shows monthly prices only and does not say whether
+            a Custom plan for large teams priced on request. Its pricing page lists these in USD, shows monthly prices only and does not say whether
             office and field users cost the same. Its terms, however, mention “monthly or yearly charges”, so
             ask about annual billing in writing. See{' '}
             <Link href="/pricing/tradify" className={A}>Tradify pricing</Link>.

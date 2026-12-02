@@ -203,7 +203,7 @@ const sources = [
   { name: 'Jobber pricing (plans, user bands, extra users, billing options, trial)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-03' },
   { name: 'Jobber help: route optimization (Connect and up)', url: 'https://help.getjobber.com/en/articles/route-optimization-new-schedule/', checked: '2026-11-19' },
   { name: 'Jobber help: use the Jobber app offline', url: 'https://help.getjobber.com/en/articles/use-the-jobber-app-offline/', checked: '2026-11-19' },
-  { name: 'Tradify pricing (plans, per-user prices, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (plans, per-user prices, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades, 14-day trial, no card)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
@@ -291,7 +291,7 @@ export default function SynchroteamAlternativesPage() {
           <h2 className={H2}>Synchroteam alternatives compared</h2>
           <p className={SUB}>
             Published prices and documented features only, not a hands-on test. Prices are in dollars per month;
-            Tradify&rsquo;s pricing page prints no currency code. Sources and check dates are at the end of this
+            Tradify&rsquo;s pricing page lists USD. Sources and check dates are at the end of this
             page.
           </p>
           <div className="hidden overflow-x-auto rounded-[18px] border border-slate-200 lg:block dark:border-slate-800">

@@ -123,7 +123,7 @@ const sources = [
   { name: 'FieldPulse help: QuickBooks Desktop', url: 'https://help.fieldpulse.com/integrations/accounting/quickbooks-desktop/overview.md', checked: '2026-11-24' },
   { name: 'FieldPulse help: integrations index (Xero)', url: 'https://help.fieldpulse.com/_llms/en/home/integrations.txt', checked: '2026-11-24' },
   { name: 'FieldPulse help: offline mode', url: 'https://help.fieldpulse.com/en/articles/4063488-offline-mode', checked: '2026-11-11' },
-  { name: 'Tradify pricing (plans, per-user prices, features by plan, Instant Website, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (plans, per-user prices, features by plan, Instant Website, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades served, team sizes, 14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify features (iOS and Android apps, live staff locations)', url: 'https://www.tradifyhq.com/features', checked: '2026-11-25' },
   { name: 'Tradify job costing (supplier price lists, QuickBooks sync, annual plans mention)', url: 'https://www.tradifyhq.com/features/job-costing-software', checked: '2026-11-26' },
@@ -180,8 +180,7 @@ export default function FieldPulseVsTradifyPage() {
           <h2 className={H2}>FieldPulse vs Tradify at a glance</h2>
           <p className={SUB}>
             Documented capabilities and published prices only, not a hands-on test or a score. Tradify’s
-            pricing page shows prices in $ with no currency code and a US address, so confirm the currency on
-            your quote. Sources and check dates are at the end of this page.
+            pricing page lists its prices in USD. Sources and check dates are at the end of this page.
           </p>
           <div className="overflow-x-auto rounded-[18px] border border-slate-200 dark:border-slate-800">
             <table className="w-full border-collapse text-left text-[13.5px] leading-[1.5]">

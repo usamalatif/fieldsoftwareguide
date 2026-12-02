@@ -268,7 +268,7 @@ const sources = [
   { name: 'ServiceM8 help: card processing fees and payout speed', url: 'https://support.servicem8.com/help-center/servicem8-add-ons/servicem8-pay/servicem8-pay-card-processing-fees-payout-speed', checked: '2026-11-24' },
   { name: 'ServiceM8 help: connect to QuickBooks Online', url: 'https://support.servicem8.com/help-center/servicem8-add-ons/quickbooks/how-do-i-connect-servicem8-to-quickbooks-online', checked: '2026-11-24' },
   { name: 'ServiceM8 Terms of Service (30 days’ notice)', url: 'https://www.servicem8.com/us/terms-of-service', checked: '2026-11-24' },
-  { name: 'GorillaDesk pricing (US plans, routes, users, trial, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-11-25' },
+  { name: 'GorillaDesk pricing (US plans, routes, users, trial, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-02' },
   { name: 'GorillaDesk help: plans and pricing', url: 'https://intercom.help/gorilladesk/en/articles/431660-plans-pricing', checked: '2026-11-25' },
   { name: 'GorillaDesk help: Pro plan features and benefits', url: 'https://intercom.help/gorilladesk/en/collections/1383598-pro-plan-features-benefits-v3', checked: '2026-11-25' },
   { name: 'GorillaDesk help: Stripe FAQs', url: 'https://intercom.help/gorilladesk/en/articles/431652-stripe-faqs', checked: '2026-11-25' },
@@ -346,7 +346,7 @@ export default function MarkateAlternativesPage() {
           <h2 className={H2}>Markate alternatives compared</h2>
           <p className={SUB}>
             Published prices and documented features only, not a hands-on test or a score. Markate states its
-            prices in US dollars; QuoteIQ and GorillaDesk print prices with no currency code. Figures are shown as
+            prices in US dollars, as does GorillaDesk; QuoteIQ prints prices with no currency code. Figures are shown as
             each vendor prints them. Sources and check dates are at the end of this page.
           </p>
           <div className="hidden overflow-x-auto rounded-[18px] border border-slate-200 lg:block dark:border-slate-800">

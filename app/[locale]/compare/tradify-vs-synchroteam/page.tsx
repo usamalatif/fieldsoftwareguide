@@ -59,7 +59,7 @@ const crumbs = [
 
 const rows: { feature: string; tradify: string; synchro: string }[] = [
   { feature: 'Who you pay for', tradify: 'Every user, per month; the pages we read do not say how users are counted or whether any user type is free', synchro: 'Every user login (Administrator, Manager, Mobile Worker); the first administrator is free with one paid mobile worker; a mobile worker license covers one device' },
-  { feature: 'Plans and prices', tradify: 'Lite $47, Pro $51, Plus $61 per user a month; Custom for large teams on request. Prices in $ with no currency code', synchro: 'Standard $39 and Premium $64 per user a month billed annually, or $49 and $79 paid monthly, in US dollars' },
+  { feature: 'Plans and prices', tradify: 'Lite $47, Pro $51, Plus $61 per user a month; Custom for large teams on request. Prices in USD', synchro: 'Standard $39 and Premium $64 per user a month billed annually, or $49 and $79 paid monthly, in US dollars' },
   { feature: 'Billing options', tradify: 'Monthly prices only on the pricing page; the terms mention yearly charges and a feature page mentions annual plans', synchro: 'Annual or monthly; the FAQ also calls it month to month and says each month is collected upfront' },
   { feature: 'Adding and removing users', tradify: 'Not documented on the pages we could read', synchro: 'Added users are prorated and charged straight away; removed licenses lower the bill from the next cycle' },
   { feature: 'What the higher plans add', tradify: 'Pro: branding, inquiry form and inbox, recurring jobs, progress invoicing, costing, timesheets, subcontractor scheduling. Plus: purchase orders, service reminders, job tasks, bulk invoicing, SmartTools', synchro: 'Premium adds one thing, Route Optimization; Standard has every other feature' },
@@ -77,7 +77,7 @@ const faqs = [
   {
     question: 'Is Synchroteam cheaper than Tradify?',
     answer:
-      'On published prices, usually, because Synchroteam’s first administrator login is free and Standard starts lower. Counting every person as a user, a five-person team (one office admin, four field staff) pays $235 a month on Tradify Lite, against $196 on Synchroteam Standard paid monthly or $156 billed annually. Synchroteam Premium paid monthly ($316) costs more than Tradify Plus ($305) for that team. This is arithmetic only; Tradify prints no currency code and does not say how it counts users.',
+      'On published prices, usually, because Synchroteam’s first administrator login is free and Standard starts lower. Counting every person as a user, a five-person team (one office admin, four field staff) pays $235 a month on Tradify Lite, against $196 on Synchroteam Standard paid monthly or $156 billed annually. Synchroteam Premium paid monthly ($316) costs more than Tradify Plus ($305) for that team. This is arithmetic only; Tradify does not say how it counts users.',
   },
   {
     question: 'Do office staff need a paid login?',
@@ -107,7 +107,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'Tradify pricing (plans, per-user prices, plan features, Instant Website, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (plans, per-user prices, plan features, Instant Website, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify features (iOS and Android apps, live staff locations)', url: 'https://www.tradifyhq.com/features', checked: '2026-11-25' },
   { name: 'Tradify job tracking software (interactive map, job tasks, recurring jobs)', url: 'https://www.tradifyhq.com/features/job-tracking-software', checked: '2026-11-30' },
@@ -170,9 +170,8 @@ export default function TradifyVsSynchroteamPage() {
         <section className="mt-12" id="comparison">
           <h2 className={H2}>Tradify vs Synchroteam at a glance</h2>
           <p className={SUB}>
-            Documented capabilities and published prices only, not a hands-on test or a score. Tradify’s
-            pricing page prints prices in $ with no currency code (its footer shows a US address), so confirm
-            the currency on your quote; Synchroteam’s prices are in US dollars. Sources and check dates are at
+            Documented capabilities and published prices only, not a hands-on test or a score. Both
+            pricing pages list prices in US dollars. Sources and check dates are at
             the end of this page.
           </p>
           <div className="overflow-x-auto rounded-[18px] border border-slate-200 dark:border-slate-800">

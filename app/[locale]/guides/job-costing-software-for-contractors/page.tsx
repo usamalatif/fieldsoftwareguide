@@ -203,7 +203,7 @@ const sources = [
   { name: 'Housecall Pro pricing (job costing on Basic)', url: 'https://www.housecallpro.com/pricing/', checked: '2026-11-19' },
   { name: 'Housecall Pro help: using job costing', url: 'https://help.housecallpro.com/en/articles/6536636-using-job-costing', checked: '2026-11-23' },
   { name: 'Housecall Pro help: job costing reports', url: 'https://help.housecallpro.com/en/articles/6596631-job-costing-reports', checked: '2026-10-27' },
-  { name: 'Tradify pricing (costing and bill tracking on Pro; SmartRead for Bills and purchase orders on Plus)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (costing and bill tracking on Pro; SmartRead for Bills and purchase orders on Plus)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify job costing software', url: 'https://www.tradifyhq.com/features/job-costing-software', checked: '2026-11-26' },
   { name: 'Fergus US pricing (plans, purchase orders, supplier integrations, reporting)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
   { name: 'Fergus help: cost report', url: 'https://help.fergus.com/en/articles/11511783-cost-report', checked: '2026-11-26' },
@@ -285,7 +285,7 @@ export default function JobCostingSoftwareForContractorsPage() {
           <h2 className={H2}>Job costing compared by vendor and plan</h2>
           <p className={SUB}>
             Documented features and published prices only, not a hands-on test. Prices are per month as each
-            vendor lists them; Tradify prints no currency code. Sources and check dates are at the end of this page.
+            vendor lists them; Tradify lists its prices in USD. Sources and check dates are at the end of this page.
           </p>
           <div className="hidden overflow-x-auto rounded-[18px] border border-slate-200 lg:block dark:border-slate-800">
             <table className="w-full border-collapse text-left text-[13px] leading-[1.5]">

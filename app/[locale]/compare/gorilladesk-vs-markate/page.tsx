@@ -65,7 +65,7 @@ const crumbs = [
 const rows: { feature: string; gd: string; mk: string }[] = [
   { feature: 'Who it says it is for', gd: 'Pest control companies with 1 to 20+ technicians, not 50+ technician commercial-only operations; templates for lawn care, landscaping, mosquito, termite, cleaning and pool', mk: 'Home service professionals: cleaning trades, pressure washing, handyman, electrical, painting, landscaping, tree, snow and more; pest control and pool are not in its trade list; no team size stated' },
   { feature: 'What you pay for', gd: 'Routes: one technician’s schedule; admin, manager, sales and crew users are free, and a crew riding together can share a route', mk: 'One base price per account plus $5.00 a month per active employee; inactive employees are not charged' },
-  { feature: 'Entry price', gd: 'First route: Basic $49, Pro $99, Growth $149 a month (no currency code printed)', mk: '$49.95 a month, or $45.95 a month billed yearly as $551.40 (USD); the page does not say how many users the base covers' },
+  { feature: 'Entry price', gd: 'First route: Basic $49, Pro $99, Growth $149 a month (USD)', mk: '$49.95 a month, or $45.95 a month billed yearly as $551.40 (USD); the page does not say how many users the base covers' },
   { feature: 'Adding people', gd: 'Extra routes: Basic $50 for routes 2 to 3 and $30 from route 4; Pro $50 each; Growth $100 for route 2, $50 for routes 3 to 4; five or more routes on Growth: ask GorillaDesk', mk: '$5.00 a month for each additional active employee, on monthly or yearly billing' },
   { feature: 'Online booking', gd: 'On Pro: customers pick a service, day and time slot and can be asked to pay by card; bookings stay Pending until confirmed', mk: '$10 a month add-on: time slots, inquiries, optional deposit; confirmed once the deposit is paid; Reserve with Google once business details match' },
   { feature: 'Customer portal and reviews', gd: 'Customer Portal and Review Engine on Pro, no separate price', mk: 'Fully Branded Customer Portal $10 a month; Automated Ask for Review $10 a month; NiceJob integration $10 a month' },
@@ -113,7 +113,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'GorillaDesk pricing (US plans, routes, free users, add-ons, trial, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-11-25' },
+  { name: 'GorillaDesk pricing (US plans, routes, free users, add-ons, trial, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-02' },
   { name: 'GorillaDesk help: plans and pricing', url: 'https://intercom.help/gorilladesk/en/articles/431660-plans-pricing', checked: '2026-11-25' },
   { name: 'GorillaDesk help: Pro plan features and benefits', url: 'https://intercom.help/gorilladesk/en/collections/1383598-pro-plan-features-benefits-v3', checked: '2026-11-25' },
   { name: 'GorillaDesk help: features available on the Growth plan', url: 'https://intercom.help/gorilladesk/en/articles/8569025-features-available-on-the-growth-plan', checked: '2026-11-25' },
@@ -186,7 +186,7 @@ export default function GorillaDeskVsMarkatePage() {
           <h2 className={H2}>GorillaDesk vs Markate at a glance</h2>
           <p className={SUB}>
             Documented capabilities and published prices only, not a hands-on test or a score. Markate prices
-            are in US dollars; GorillaDesk’s pricing page prints no currency code. Sources and check dates are
+            are in US dollars, and GorillaDesk’s pricing page also lists USD. Sources and check dates are
             at the end of this page.
           </p>
           <div className="overflow-x-auto rounded-[18px] border border-slate-200 dark:border-slate-800">

@@ -88,7 +88,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (audience, 14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts, surcharging)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
@@ -143,9 +143,8 @@ export default function TradifyPricingPage() {
         <section className="mt-12">
           <h2 className={H2}>Tradify plans and prices</h2>
           <p className={SUB}>
-            Per-user monthly prices in dollars from Tradify&rsquo;s pricing page on November 25, 2026. The page
-            shows a US address and no region selector, and prints no currency code, so confirm the currency on
-            your quote. Team totals are the per-user price multiplied by headcount.
+            Per-user monthly prices in US dollars from Tradify&rsquo;s pricing page, rechecked December 2, 2026.
+            Team totals are the per-user price multiplied by headcount.
           </p>
           <div className={TABLE_WRAP}>
             <table className="tnum w-full min-w-[720px] border-collapse text-left">
