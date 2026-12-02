@@ -164,7 +164,7 @@ const costs: { tool: string; small: string; larger: string }[] = [
   },
   {
     tool: 'QuoteIQ',
-    small: 'Elite (10 users): $299.99; Beginner + 1 extra user, $124.99, has no route optimization',
+    small: 'Elite (10 users): $299.99; Essentials + 2 extra users, $79.99, has no route optimization',
     larger: 'Elite (10 users): $299.99',
   },
   {
