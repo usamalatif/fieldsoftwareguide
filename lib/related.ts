@@ -73,6 +73,7 @@ const guideLabels: Record<string, string> = {
   'work-order-management-software': 'Work order management',
   'contractor-photo-documentation-app': 'Photo documentation',
   'ai-field-service-software': 'AI features',
+  'technician-commission-software': 'Technician commission',
 }
 
 /** Guides grouped by the job a reader is doing; a guide links the others in its group. */
@@ -97,6 +98,7 @@ const guideClusters: { title: string; slugs: string[] }[] = [
       'field-service-mobile-app',
       'offline-field-service-app',
       'contractor-time-tracking-software',
+      'technician-commission-software',
       'field-service-forms-and-checklists',
       'work-order-management-software',
       'contractor-photo-documentation-app',

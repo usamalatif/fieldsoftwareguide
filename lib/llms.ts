@@ -187,6 +187,7 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Contractor Phone System](${site.url}/guides/contractor-phone-system): VoIP calling built into field service software: numbers, call recording, call tracking and add-on prices
 - [Contractor Photo Documentation](${site.url}/guides/contractor-photo-documentation-app): job photos, markup, before and afters and photo reports by plan, and when CompanyCam is worth adding
 - [AI Field Service Software](${site.url}/guides/ai-field-service-software): AI assistants, AI estimates, AI scheduling and review replies by vendor, with the plan or price of each
+- [Technician Commission Software](${site.url}/guides/technician-commission-software): how ten field service tools set technician commission (sales, margin or flat), when it is earned, splits and payroll hand-off, by plan
 - [Free FSM Software](${site.url}/free): what is actually free, verified on vendor sites
 - [QuickBooks Compatibility](${site.url}/quickbooks): which FSM tools sync with QuickBooks Online vs Desktop
 - [Field Service Software Pricing](${site.url}/pricing): published prices, 1 to 15 user costs, billing terms, add-ons and payment fees for six FSM platforms; which tools are quote-only

@@ -64,6 +64,7 @@ const guides = [
   { title: 'Contractor phone system (2026)', desc: 'VoIP calling inside field service software: business numbers, call recording, call tracking and what each add-on costs.', href: '/guides/contractor-phone-system', tag: 'Phone' },
   { title: 'Contractor photo documentation (2026)', desc: 'Job photos, markup, before and afters and photo reports by plan, and when a separate app like CompanyCam is worth paying for.', href: '/guides/contractor-photo-documentation-app', tag: 'Photos' },
   { title: 'AI field service software (2026)', desc: 'AI assistants, AI estimates, AI scheduling and review replies: which tools include them, on which plan, and what is priced.', href: '/guides/ai-field-service-software', tag: 'AI' },
+  { title: 'Technician commission software (2026)', desc: 'Commission on sales, margin or flat per job: which tools calculate it, when it is earned, splits and payroll, by plan.', href: '/guides/technician-commission-software', tag: 'Commission' },
   { title: 'HVAC software guide', desc: 'The highest-demand trade guide — real pricing and top picks.', href: '/by-industry/hvac', tag: 'Popular' },
 ]
 
