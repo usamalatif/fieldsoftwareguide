@@ -390,8 +390,8 @@ export default function ServiceFusionPricingPage() {
         <div className="prose-body mt-12">
           <p>
             For customers who need to spread a large job, Service Fusion offers homeowner financing
-            powered by Acorn Finance: $1,000 to $100,000 in most states from more than 30 lenders, with
-            2 to 15 year terms and, it says, $0 dealer fees. Availability varies by state and lender.
+            powered by Acorn Finance, which works with more than 30 lenders and, it says, charges $0 dealer
+            fees. Rates, terms and availability come from the lender and vary by state.
           </p>
 
           <h2>Contract, renewal and cancellation</h2>

@@ -70,7 +70,7 @@ const rows: { feature: string; workiz: string; sf: string }[] = [
   { feature: 'Customer portal and texting', workiz: 'Online booking, client portal and 2-way texting on every plan; 5, 10 or 30 automations by plan', sf: 'Text message alerts from Starter; customer web portal included on Pro, add-on on Starter and Plus (price not published)' },
   { feature: 'Maintenance work and stock', workiz: 'Service plans, flat rate, sales proposals, equipment tracking, inventory and purchase orders on Ultimate only', sf: 'Service agreement tracking with member pricing; inventory and job costing on Plus and Pro; recurring invoicing on Pro; flat rate through Profit Rhino; equipment records not documented in our sources' },
   { feature: 'Card and bank fees', workiz: 'Card and ACH rates not published; $25 non-refundable fee per chargeback; Tap to Pay free to set up', sf: '2.90% + $0.30 per card; extra 1% card not present; ACH 1% capped at $15; $0.75 batch fee per day with transactions; $30 chargeback' },
-  { feature: 'Customer financing', workiz: 'Wisetack and Sunbit: 0% to 35.9% APR, 3 months to 10 years; business cost not published', sf: 'Acorn Finance: $1,000 to $100,000 in most states, 2 to 15 year terms; says $0 dealer fees' },
+  { feature: 'Customer financing', workiz: 'Wisetack and Sunbit; business cost not published', sf: 'Acorn Finance; says $0 dealer fees' },
   { feature: 'QuickBooks', workiz: 'On every plan; Online and Desktop; QuickBooks page says data flows one way (invoicing page says two-way)', sf: 'Online and Desktop on every plan from Starter; Desktop tool runs on Windows only' },
   { feature: 'Offline and API', workiz: 'View and update job details offline, synced later; open API on Ultimate', sf: 'Since June 2026: view schedules and jobs, edit notes, photos, tasks and checklists; no new jobs, status changes or payments; Open API on Pro' },
 ]
@@ -322,9 +322,8 @@ export default function WorkizVsServiceFusionPage() {
             card is not present, ACH at 1% capped at $15, a $0.75 batch fee for each day with transactions and
             a $30 chargeback. Workiz does not publish its card or ACH rates; its terms set a non-refundable $25
             fee for each chargeback, and Tap to Pay needs no card reader and is free to set up. For customer
-            financing, Workiz offers Wisetack and Sunbit (0% to 35.9% APR, 3 months to 10 years) and Service
-            Fusion offers Acorn Finance ($1,000 to $100,000, 2 to 15 year terms, which it says carries $0
-            dealer fees).
+            financing, Workiz offers Wisetack and Sunbit, and Service Fusion offers Acorn Finance, which it
+            says carries $0 dealer fees. Rates and terms come from the lender.
           </p>
           <p>
             Both list QuickBooks Online and Desktop on every plan. Service Fusion’s Desktop tool works only on

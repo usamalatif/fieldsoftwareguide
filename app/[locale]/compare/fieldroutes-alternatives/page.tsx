@@ -195,14 +195,14 @@ const costs: { team: string; gd: string; qiq: string; jobber: string; hcp: strin
   {
     team: '1 truck, 2-person crew, 1 office user (3 logins)',
     gd: 'Pro, 1 route: $99',
-    qiq: 'Beginner + 1 extra user: $124.99; Elite (route optimization): $299.99',
+    qiq: 'Essentials + 2 extra users: $79.99 (no satellite measuring, inspection forms or route optimization); Elite (route optimization): $299.99',
     jobber: 'Connect, 5 users: $149',
     hcp: 'Essentials: $149; MAX (route optimization): $299',
   },
   {
     team: '3 technicians on their own routes, 1 office user (4 logins)',
     gd: 'Basic: $149; Pro: $199',
-    qiq: 'Pro, 4 users: $199.99; Elite: $299.99',
+    qiq: 'Essentials + 3 extra users: $104.99 (no satellite measuring, inspection forms or route optimization); Pro, 4 users: $199.99; Elite (route optimization): $299.99',
     jobber: 'Connect, 5 users: $149',
     hcp: 'Essentials: $149; MAX: $299',
   },

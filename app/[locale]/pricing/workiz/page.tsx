@@ -241,9 +241,8 @@ export default function WorkizPricingPage() {
             payout fee schedule in writing.
           </p>
           <p>
-            For customers, Workiz offers financing through Wisetack and Sunbit, with offers from 0% to 35.9%
-            APR based on credit and plans from 3 months to 10 years. Workiz does not publish what the business
-            pays per financed job.
+            For customers, Workiz offers financing through Wisetack and Sunbit. Rates and terms come from the
+            lender. Workiz does not publish what the business pays per financed job.
           </p>
 
           <h2>QuickBooks</h2>

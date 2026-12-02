@@ -402,8 +402,8 @@ export default function FieldServiceQuotingSoftwarePage() {
             integrates Service Finance into online estimates. Jobber’s help center says Wisetack costs
             the business a flat 3.9% of each financed amount, on residential quotes from $500 to
             $65,000 in the US, and is on every plan except Lite. Housecall Pro lists the same $500 to
-            $65,000 range with terms up to 120 months. Workiz says offers range from 0% to 35.9% APR
-            depending on credit.
+            $65,000 range. Workiz does not publish what financing costs the business. Rates and terms come
+            from the lender, so check them in the lender&rsquo;s offer.
           </p>
 
           <h2 id="pest-proposals">Pest control proposals</h2>

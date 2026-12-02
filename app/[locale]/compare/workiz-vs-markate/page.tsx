@@ -82,7 +82,7 @@ const rows: { feature: string; workiz: string; markate: string }[] = [
   { feature: 'Online booking', workiz: 'Every plan: available slots, booking windows, bookings as active jobs or pending leads, full or partial payment, Google Business Profile sync', markate: '$10 a month add-on: time slots or inquiries, optional deposit, Reserve with Google, Facebook Book Now button' },
   { feature: 'Client portal and reviews', workiz: 'Client portal on every plan; Reputation Manager inside Genius Marketing, sold separately, no price', markate: 'Fully Branded Customer Portal $10 a month; Automated Ask for Review $10 a month' },
   { feature: 'Payment fees', workiz: 'Workiz Pay card and ACH rates not published; $25 non-refundable fee per chargeback; Tap to Pay free to set up', markate: 'Not published; Square or PayPal rates apply (help article); Square ACH 1% with a $1 minimum as of March 2024' },
-  { feature: 'Customer financing', workiz: 'Wisetack and Sunbit on every plan; offers from 0% to 35.9% APR, 3 months to 10 years; business cost not published', markate: 'Listed in the base price; partner not named on the pricing page; terms list Wisetack; business cost not published' },
+  { feature: 'Customer financing', workiz: 'Wisetack and Sunbit on every plan; business cost not published', markate: 'Listed in the base price; partner not named on the pricing page; terms list Wisetack; business cost not published' },
   { feature: 'QuickBooks', workiz: 'Every plan; Online and Desktop, data one way (invoicing page says two-way)', markate: 'QuickBooks integration in the base price; the page does not say Online or Desktop' },
   { feature: 'Field and maintenance tools', workiz: 'Team location and Linxup fleet tracking on every plan; offline job updates sync later; service plans and equipment tracking on Ultimate', markate: 'Time and location tracking; offline app use with no detail; recurring work orders and invoices, job checklists and photos in the base price' },
 ]
@@ -116,7 +116,7 @@ const faqs = [
   {
     question: 'Can customers finance a job with Workiz or Markate?',
     answer:
-      'Workiz lists consumer financing through Wisetack and Sunbit on every plan, with offers from 0% to 35.9% APR based on credit, and its client portal accepts financing as a payment method. Markate lists customer financing in its base price without naming a partner on the pricing page; its terms list Wisetack. Neither publishes what the business pays per financed job.',
+      'Workiz lists consumer financing through Wisetack and Sunbit on every plan, and its client portal accepts financing as a payment method. Markate lists customer financing in its base price without naming a partner on the pricing page; its terms list Wisetack. Neither publishes what the business pays per financed job.',
   },
   {
     question: 'Do they work with QuickBooks Desktop?',
@@ -330,8 +330,7 @@ export default function WorkizVsMarkatePage() {
             Markate charges no processing fee of its own. Ask for current rates in writing before you compare.
           </p>
           <p>
-            For larger jobs, Workiz lists consumer financing through Wisetack and Sunbit on every plan, with
-            offers from 0% to 35.9% APR based on credit and plans from 3 months to 10 years. Markate lists
+            For larger jobs, Workiz lists consumer financing through Wisetack and Sunbit on every plan. Markate lists
             customer financing in its base price without naming a partner on its pricing page; its terms list
             Wisetack among its payment tools. Neither says what the business pays per financed job or when funds
             arrive. See our{' '}
