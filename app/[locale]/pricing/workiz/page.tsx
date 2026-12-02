@@ -185,7 +185,7 @@ export default function WorkizPricingPage() {
             </table>
           </div>
           <p className="mt-3 text-[13px] text-slate-500 dark:text-slate-400">
-            Workiz labels Ultimate &ldquo;Most popular&rdquo;. Because so many trade features sit on it, a
+            Many trade features sit on Ultimate, so a
             Standard quote may not cover what an HVAC or appliance repair shop needs.
           </p>
         </section>

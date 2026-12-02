@@ -14,8 +14,8 @@ import type { Industry } from '@/lib/industries'
  * risk history; QuickBooks Online and Desktop listed (tier not stated). ArborNote Essential $240 and
  * Enterprise $350 a month with 1 user (+$130/+$150 per user), crew app $75 per crew leader; GPS tree
  * inventory, PHC module, crew and equipment scheduling, QuickBooks Online and Desktop; multi-year
- * maintenance plans on Enterprise. Arborgold: annual contract required, Starter listed at $129 or $149
- * a month (page does not label which is annual); tree inventory mapping on Enterprise. Multi-day jobs
+ * maintenance plans on Enterprise. Arborgold removed 2026-12-02 (dropped vendor: two unlabelled price
+ * sets on its pricing page). Multi-day jobs
  * not confirmed for any tree tool; ArboStar PHC and SingleOps tree inventory tier from snippets, not used.
  * Promotions (SingleOps, ArboStar struck-through prices) ignored.
  */
@@ -46,14 +46,14 @@ export const treeCare: Industry = {
   priceRange: {
     min: 29,
     max: null,
-    note: 'Generalist FSM: Jobber from $29/mo (Core, 1 user) and Housecall Pro from $59/mo (Basic, 1 user), billed annually. Arborist tools: ArboStar $149 or $249 a month at the yearly rate; SingleOps $200, $350 or $500 a month billed annually; ArborNote $240 or $350 a month for 1 user; Arborgold from $129 or $149 a month on an annual contract.',
+    note: 'Generalist FSM: Jobber from $29/mo (Core, 1 user) and Housecall Pro from $59/mo (Basic, 1 user), billed annually. Arborist tools: ArboStar $149 or $249 a month at the yearly rate; SingleOps $200, $350 or $500 a month billed annually; ArborNote $240 or $350 a month for 1 user.',
     source: { name: 'Jobber pricing', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-21' },
     structured: true,
   },
 
   search: { monthlyVolume: null, kd: null, cpc: null },
 
-  reviewedCount: 10,
+  reviewedCount: 9,
 
   providers: [
     {
@@ -111,7 +111,6 @@ export const treeCare: Industry = {
     { size: 'Small tree service that wants tree mapping', pick: 'ArboStar Starter ($149/mo, yearly rate)', why: 'Tree inventory, map-based site plans with photos, an offline crew app and QuickBooks sync, with 1 office licence and 1 crew login.' },
     { size: 'Company with several crews', pick: 'SingleOps Plus ($350/mo billed annually)', why: 'Crew users are free; Plus adds job site mapping, map-based scheduling and options-based proposals.' },
     { size: 'Arborist firm with plant health care', pick: 'ArborNote Essential ($240/mo, 1 user)', why: 'GPS tree inventories, a PHC module, crew and equipment scheduling and QuickBooks Online and Desktop.' },
-    { size: 'Tree and landscape company with an annual budget', pick: 'Arborgold (from $129 or $149/mo, annual contract)', why: 'Route optimization and crew time tracking from Starter; plant and tree inventory mapping on Enterprise.' },
   ],
 
   extraSections: [
@@ -120,7 +119,7 @@ export const treeCare: Industry = {
       heading: 'Tree maps, plant health care and equipment: what to test',
       paragraphs: [
         'Build an estimate on a real property. ArboStar annotates each tree and hazard on an interactive map with notes and photos, SingleOps stores species, health and risk history for each tree, and ArborNote creates proposals with GPS maps, photos and optional services. The general field service tools we checked do not map trees, so if you sell from tree inventories, start with an arborist tool.',
-        'Then check plant health care and equipment. ArborNote has a PHC module for proposals, equipment scheduling and billing, and multi-year maintenance plans on Enterprise. Arborgold adds chemical tracking on Professional. ArboStar includes fleet and equipment management on Enterprise. No tool we checked documents multi-day job scheduling on its own pages, so test a two-day removal in the demo. Compare published plans in our [field service software pricing](/pricing) guide.',
+        'Then check plant health care and equipment. ArborNote has a PHC module for proposals, equipment scheduling and billing, and multi-year maintenance plans on Enterprise. ArboStar includes fleet and equipment management on Enterprise. No tool we checked documents multi-day job scheduling on its own pages, so test a two-day removal in the demo. Compare published plans in our [field service software pricing](/pricing) guide.',
       ],
     },
   ],
@@ -129,7 +128,7 @@ export const treeCare: Industry = {
     'Estimating from memory. Map each tree with photos so crews know exactly which trees to work on.',
     'Double-booking the bucket truck. Choose a tool that schedules equipment as well as crews.',
     'Losing plant health care revenue. Set up recurring treatment programs so clients come back each season.',
-    'Missing annual contracts. Arborgold requires a 12-month minimum with 60 days’ notice to cancel.',
+    'Signing an annual contract unread. Check the minimum term and the notice needed to cancel before you sign.',
   ],
 
   faqs: [
@@ -146,17 +145,17 @@ export const treeCare: Industry = {
     {
       question: 'Which tree software maps trees on a property?',
       answer:
-        'ArboStar annotates trees and hazards on an interactive map, SingleOps stores tree profiles with species, health and risk history, and ArborNote offers unlimited GPS mapping and inventories. Arborgold includes tree inventory mapping on Enterprise.',
+        'ArboStar annotates trees and hazards on an interactive map, SingleOps stores tree profiles with species, health and risk history, and ArborNote offers unlimited GPS mapping and inventories.',
     },
     {
       question: 'Which tree software handles plant health care?',
       answer:
-        'ArborNote’s PHC module supports proposals, equipment scheduling and billing for plant health care, and Enterprise adds multi-year maintenance plans. SingleOps markets to plant health care and arborist operations, and Arborgold adds chemical tracking on Professional.',
+        'ArborNote’s PHC module supports proposals, equipment scheduling and billing for plant health care, and Enterprise adds multi-year maintenance plans. SingleOps markets to plant health care and arborist operations.',
     },
     {
       question: 'Can tree software schedule equipment like bucket trucks?',
       answer:
-        'ArborNote schedules equipment to prevent double-booking, ArboStar includes fleet and equipment management on Enterprise, and Arborgold tracks equipment maintenance on Enterprise. Workiz tracks equipment on Ultimate.',
+        'ArborNote schedules equipment to prevent double-booking, ArboStar includes fleet and equipment management on Enterprise. Workiz tracks equipment on Ultimate.',
     },
     {
       question: 'Which tree care software works with QuickBooks?',
@@ -165,7 +164,7 @@ export const treeCare: Industry = {
     },
   ],
 
-  lastUpdated: '2026-11-23',
+  lastUpdated: '2026-12-02',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing (plans, quotes, routes, QuickBooks)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-21' },
@@ -181,6 +180,5 @@ export const treeCare: Industry = {
     { name: 'Granum tree care and PHC', url: 'https://granum.com/who-we-serve/tree-care-phc/', checked: '2026-11-23' },
     { name: 'ArborNote pricing', url: 'https://www.arbornote.com/pricing', checked: '2026-11-23' },
     { name: 'ArborNote product', url: 'https://www.arbornote.com/product/', checked: '2026-11-23' },
-    { name: 'Arborgold pricing', url: 'https://www.arborgold.com/pricing', checked: '2026-11-23' },
   ],
 }

@@ -51,7 +51,7 @@ const crumbs = [
 
 const plans: { plan: string; price: string; support: string; adds: string; highlight?: boolean }[] = [
   { plan: 'Essentials', price: 'From $31', support: 'Email and chat', adds: 'Quoting and estimating, price books, job cards, timesheets, calendar, materials, recurring jobs, mobile app, invoicing, payments, Xero, QuickBooks and MYOB; supplier integrations run manually' },
-  { plan: 'Professional (Pro)', price: 'From $44', support: 'Phone, email and chat', adds: 'Checklists, forms, files and photos, tiered pricing, purchase orders, hazards and SWMS, business, staff and financial reporting; supplier integrations run automatically', highlight: true },
+  { plan: 'Professional (Pro)', price: 'From $44', support: 'Phone, email and chat', adds: 'Checklists, forms, files and photos, tiered pricing, purchase orders, hazards and SWMS, business, staff and financial reporting; supplier integrations run automatically' },
   { plan: 'Enterprise', price: 'Not published', support: 'Not published', adds: 'Custom plan for businesses with more than 10 staff; contact sales' },
 ]
 
@@ -188,7 +188,7 @@ export default function FergusPricingPage() {
             </table>
           </div>
           <p className="mt-3 text-[13px] text-slate-500 dark:text-slate-400">
-            Professional is highlighted because Fergus labels it &ldquo;most popular&rdquo;. Its comparison table
+            Fergus&rsquo;s comparison table
             uses icons rather than text, so confirm any single feature in a demo. Fergus&rsquo;s help center calls
             the entry plan Basic rather than Essentials, and its global pricing page shows different prices, so
             make sure you are on the page for your country.
