@@ -191,7 +191,7 @@ const faqs = [
   {
     question: 'Can dispatch software match technicians by EPA 608 certification?',
     answer:
-      'EPA requires technicians who maintain, service, repair or dispose of equipment that could release refrigerants to be Section 608 certified, with separate certification types by equipment. Dispatch tools match by skill rather than by an EPA field: ServiceTitan Dispatch Pro uses technician skill, and FieldEdge assigns by skill set and organizes boards by specialty. Ask in the demo whether you can tag techs by certification type and filter the board by it.',
+      'EPA’s Section 608 pages say technicians who maintain, service, repair or dispose of equipment that could release refrigerants must be certified, with separate certification types by equipment. Dispatch tools match by skill rather than by an EPA field: ServiceTitan Dispatch Pro uses technician skill, and FieldEdge assigns by skill set and organizes boards by specialty. Ask in the demo whether you can tag techs by certification type and filter the board by it.',
   },
   {
     question: 'How do I handle emergency no-heat or no-cool calls?',
@@ -308,9 +308,9 @@ export default function HvacDispatchSoftwarePage() {
               themselves from the agreement and land in the slower weeks, not be booked by hand.
             </li>
             <li>
-              <strong>Certified technicians.</strong> EPA requires technicians who maintain, service,
-              repair or dispose of equipment that could release refrigerants to be Section 608
-              certified, by equipment type (Type I, II, III or Universal). Dispatchers need to know who
+              <strong>Certified technicians.</strong> EPA&rsquo;s Section 608 pages say technicians who maintain,
+              service, repair or dispose of equipment that could release refrigerants must be certified,
+              by equipment type (Type I, II, III or Universal). Dispatchers need to know who
               can take which job.
             </li>
             <li>

@@ -49,7 +49,7 @@ const crumbs = [
 
 const suites: { suite: string; commercial: string; fire: string }[] = [
   {
-    suite: 'Select (marked most popular)',
+    suite: 'Select',
     commercial:
       'Unlimited office users, technician mobile app, dispatch board and map scheduler, service and job tracking, equipment history, deficiency capture, online quotes, live support, certification program, QuickBooks integration',
     fire: 'The same list as Commercial Select',

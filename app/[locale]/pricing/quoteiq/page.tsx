@@ -91,7 +91,6 @@ const plans: {
     credits: '3,000',
     storage: '250 GB',
     adds: 'QuickBooks Online, job costing, email and text automation, in-app calling and texting, client portal, e-signatures (QuoteIQ Sign), website contact form, chemical tracking',
-    highlight: true,
   },
   {
     plan: 'Elite',
@@ -252,7 +251,7 @@ export default function QuoteIQPricingPage() {
             </table>
           </div>
           <p className="mt-3 text-[13px] text-slate-500 dark:text-slate-400">
-            Pro is highlighted because QuoteIQ labels it &ldquo;Most Popular&rdquo; and it is the first plan with
+            Pro is the first plan with
             QuickBooks Online and job costing. The help center says these prices apply to new subscriptions from
             October 2026 and that existing subscribers keep their price while they stay on the same plan. It also
             says Max subscribers from before October 2026 keep 200 users; new Max subscriptions include 20.
@@ -400,7 +399,7 @@ export default function QuoteIQPricingPage() {
             <li><strong>Liability</strong> (Section 23): limited to what you paid QuoteIQ in the prior 12 months.</li>
           </ul>
           <p>
-            Sales tax is added where the law requires it. Export your customers, jobs and invoices before you
+            Sales tax may be added to these prices. Export your customers, jobs and invoices before you
             cancel, because the 30-day read-only window is short.
           </p>
 
