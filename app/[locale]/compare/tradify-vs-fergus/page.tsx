@@ -63,7 +63,7 @@ const rows: { feature: string; tradify: string; fergus: string }[] = [
   { feature: 'Free trial', tradify: '14 days with all features, no credit card required', fergus: '14 days of the Essentials plan, no credit card required' },
   { feature: 'Setup, training and support', tradify: 'Free one-on-one training and phone support (home page); no setup fee listed', fergus: 'Setup from $0 with a free 1-hour onboarding; Essentials gets email and chat support only, Professional adds phone' },
   { feature: 'Card payment fees', tradify: 'Stripe: 3.1% + $0.30 per successful charge; first payout 7 days after payment, then 2 days', fergus: 'US page: 2.95% + $0.30 per transaction; Fergus Pay runs on Stripe (1.95% + $0.30 is stated for Australia); US payout time not published' },
-  { feature: 'Accounting sync', tradify: 'Xero and QuickBooks from Lite; Online or Desktop not specified', fergus: 'Xero, QuickBooks and MYOB from Essentials' },
+  { feature: 'Accounting sync', tradify: 'Xero and QuickBooks Online from Lite; Desktop not mentioned', fergus: 'Xero, QuickBooks and MYOB from Essentials' },
   { feature: 'Paid add-ons', tradify: 'Instant Website $12 a month; SmartTools on Plus only', fergus: 'Certificates $30 (1 to 9 staff) or $80 (10+ staff); SMS $15 for 100 texts' },
   { feature: 'Purchase orders and costing', tradify: 'Costing and bill tracking from Pro; purchase orders on Plus', fergus: 'Purchase orders and business, staff and financial reporting on Professional' },
   { feature: 'Cancellation and refunds', tradify: 'Cancel any time through the in-app process; monthly or yearly charges are not refunded', fergus: 'Cancel in Settings; takes effect at the end of that month, final invoice on the 1st; no refunds of fees on termination' },
@@ -100,12 +100,12 @@ const faqs = [
   {
     question: 'Which works with MYOB or QuickBooks?',
     answer:
-      'Both sync with Xero and QuickBooks. Fergus also lists MYOB. Neither vendor’s pages we read say whether QuickBooks means Online, Desktop or both, so confirm before you switch if you run QuickBooks Desktop.',
+      'Both sync with Xero and QuickBooks. Fergus also lists MYOB. Tradify’s pricing page names QuickBooks Online and does not mention Desktop, and Fergus does not say which QuickBooks it supports, so confirm before you switch if you run QuickBooks Desktop.',
   },
 ]
 
 const sources = [
-  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
+  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, QuickBooks Online sync, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades served, 14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts, surcharging)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service (Tradify Limited, cancellation, refunds)', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
@@ -197,7 +197,7 @@ export default function TradifyVsFergusPage() {
           <h2 id="pricing">Plans: three flat tiers vs two tiers and a custom plan</h2>
           <p>
             Tradify publishes three per-user prices. Lite at $47 covers jobs, scheduling with Google Calendar
-            sync, quoting, invoicing, online payments and Xero or QuickBooks sync. Pro at $51 adds custom
+            sync, quoting, invoicing, online payments and Xero or QuickBooks Online sync. Pro at $51 adds custom
             branding, recurring jobs, progress invoicing, costing and bill tracking, timesheets and
             subcontractor scheduling. Plus at $61 adds purchase orders, service reminders, bulk invoicing, kit
             bundles and the SmartTools. A Custom plan for large teams is priced on request. Every plan is in our{' '}
@@ -279,7 +279,7 @@ export default function TradifyVsFergusPage() {
             <Link href="/by-industry/plumbing" className={A}>plumbing software</Link> and{' '}
             <Link href="/by-industry/electrical" className={A}>electrical software</Link> guides. If you run
             QuickBooks Desktop, check our <Link href="/quickbooks" className={A}>QuickBooks guide</Link>, since
-            neither vendor says which QuickBooks it supports.
+            Tradify names only QuickBooks Online and Fergus does not say which QuickBooks it supports.
           </p>
 
           <h2 id="which-to-choose">Which should you choose?</h2>
@@ -288,7 +288,7 @@ export default function TradifyVsFergusPage() {
             <li><strong>Subcontractors who work a few days a month:</strong> Fergus, with contractor users billed $2.50 a day they work.</li>
             <li><strong>A small all-office or all-field team that wants one simple price:</strong> Tradify, at a flat $47 to $61 per user.</li>
             <li><strong>Phone support on the entry plan:</strong> Tradify says it offers free phone support; Fergus adds phone support on Professional.</li>
-            <li><strong>MYOB:</strong> Fergus lists it; the Tradify pages we read name only Xero and QuickBooks.</li>
+            <li><strong>MYOB:</strong> Fergus lists it; the Tradify pages we read name only Xero and QuickBooks Online.</li>
             <li><strong>Purchase orders:</strong> Tradify puts them on Plus ($61 per user) and Fergus on Professional (from $44), so compare those two plans.</li>
           </ul>
           <p>

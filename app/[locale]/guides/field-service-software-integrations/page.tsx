@@ -249,7 +249,7 @@ const sources = [
   { name: 'GorillaDesk pricing (QuickBooks Online, Zapier and subscription billing on Pro)', url: 'https://gorilladesk.com/pricing/', checked: '2026-11-25' },
   { name: 'GorillaDesk help: Stripe vs Square', url: 'https://intercom.help/gorilladesk/en/articles/5342695-stripe-vs-square', checked: '2026-11-25' },
   { name: 'Commusoft integrations (QuickBooks Online, Xero, Stripe, GoCardless)', url: 'https://www.commusoft.com/en-us/integrations/', checked: '2026-11-24' },
-  { name: 'Tradify pricing (Xero and QuickBooks sync on Lite)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (Xero and QuickBooks Online sync on every plan)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'ServiceTrade integrations (accounting and ERP, fees may apply)', url: 'https://servicetrade.com/integrations/', checked: '2026-11-25' },
   { name: 'ServiceTrade pricing (API access on Fire Premium)', url: 'https://servicetrade.com/pricing/', checked: '2026-11-25' },
   { name: 'FieldEdge pricing (QuickBooks Online and Desktop on every plan)', url: 'https://fieldedge.com/pricing/', checked: '2026-11-24' },
@@ -382,8 +382,9 @@ export default function FieldServiceSoftwareIntegrationsPage() {
           <p>
             Workiz is the one conflict worth checking: its pricing page lists QuickBooks Online sync on every
             plan, while its QuickBooks page says it also integrates with Desktop and that data flows one way,
-            from Workiz to QuickBooks. Fergus and Tradify say &ldquo;QuickBooks&rdquo; without naming the
-            edition, and Markate lists &ldquo;a QuickBooks integration&rdquo; the same way.
+            from Workiz to QuickBooks. Fergus says &ldquo;QuickBooks&rdquo; without naming the edition, and
+            Markate lists &ldquo;a QuickBooks integration&rdquo; the same way. Tradify&rsquo;s pricing page names
+            QuickBooks Online on every plan and does not mention Desktop.
           </p>
 
           <h2 id="zapier">Zapier</h2>

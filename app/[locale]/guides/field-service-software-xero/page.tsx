@@ -175,7 +175,7 @@ const sources = [
   { name: 'ServiceM8 US pricing (plans in USD)', url: 'https://www.servicem8.com/us/pricing', checked: '2026-12-02' },
   { name: 'ServiceM8 pricing (QuickBooks Online and Xero on Free)', url: 'https://www.servicem8.com/us/pricing', checked: '2026-11-24' },
   { name: 'Tradify and Xero add-on (two-way sync, no extra charge)', url: 'https://www.tradifyhq.com/xero-and-tradify-addon', checked: '2026-12-02' },
-  { name: 'Tradify pricing (Xero and QuickBooks sync on Lite)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
+  { name: 'Tradify pricing (Xero and QuickBooks Online sync on every plan)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Fergus help: Xero integration', url: 'https://help.fergus.com/en/articles/10593481-xero-integration', checked: '2026-12-02' },
   { name: 'Fergus help: business reporting (dashboard needs a Xero connection)', url: 'https://help.fergus.com/en/articles/10120857-business-reporting', checked: '2026-11-30' },
   { name: 'Fergus US pricing (accounting on Essentials)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },

@@ -93,7 +93,7 @@ const tools: Tool[] = [
     model: 'Per user, stated on the pricing page',
     crew: 'Subcontractor scheduling and timesheets from Pro; how subcontractors are billed is not documented',
     purchasing: 'Purchase orders and SmartRead for Bills on Plus; costing and bill tracking from Pro',
-    accounting: 'Xero and QuickBooks; edition not specified',
+    accounting: 'Xero and QuickBooks Online; Desktop not mentioned',
     terms: 'Cancel any time in the app; no annual option shown; 14-day trial, no card',
   },
   {
@@ -189,7 +189,7 @@ const sources = [
   { name: 'ServiceM8 home (sole traders up to 20 staff, trial)', url: 'https://www.servicem8.com/us', checked: '2026-11-24' },
   { name: 'ServiceM8 help: what does ServiceM8 cost (no contracts)', url: 'https://support.servicem8.com/help-center/tips-trick-more/more/what-does-servicem8-cost', checked: '2026-11-24' },
   { name: 'ServiceM8 Terms of Service (30 days’ notice)', url: 'https://www.servicem8.com/us/terms-of-service', checked: '2026-11-24' },
-  { name: 'Tradify pricing (per-user plans and features)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
+  { name: 'Tradify pricing (per-user plans and features, QuickBooks Online sync)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (trades, trial)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify product terms (cancellation, refunds)', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
   { name: 'Jobber pricing (plans, bands, billing options, trial)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-21' },

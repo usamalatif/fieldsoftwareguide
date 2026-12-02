@@ -116,7 +116,7 @@ const tools: Tool[] = [
     model: 'Per user per month',
     terms: 'Cancel any time; monthly or yearly charges not refunded; Tradify Limited (New Zealand)',
     cards: 'Stripe 3.1% + $0.30',
-    quickbooks: 'Xero and QuickBooks sync from Lite',
+    quickbooks: 'Xero and QuickBooks Online sync from Lite',
     trial: '14 days, no card',
   },
   {
@@ -195,7 +195,7 @@ const faqs = [
   {
     question: 'Which alternatives work with QuickBooks?',
     answer:
-      'All six list QuickBooks sync (Tradify says QuickBooks without naming Online or Desktop). Kickserv includes it from Start and adds QuickBooks Desktop for $50 a month, and Housecall Pro’s plan data lists Desktop on Essentials. Jobber starts QuickBooks Online on Connect and GorillaDesk on Pro. QuoteIQ starts QuickBooks Online on Pro ($199.99).',
+      'All six list QuickBooks sync, and Tradify names QuickBooks Online on every plan. Kickserv includes it from Start and adds QuickBooks Desktop for $50 a month, and Housecall Pro’s plan data lists Desktop on Essentials. Jobber starts QuickBooks Online on Connect and GorillaDesk on Pro. QuoteIQ starts QuickBooks Online on Pro ($199.99).',
   },
 ]
 
@@ -222,7 +222,7 @@ const sources = [
   { name: 'ServiceM8 help: card processing fees and payout speed', url: 'https://support.servicem8.com/help-center/servicem8-add-ons/servicem8-pay/servicem8-pay-card-processing-fees-payout-speed', checked: '2026-11-24' },
   { name: 'ServiceM8 help: connect to QuickBooks Online', url: 'https://support.servicem8.com/help-center/servicem8-add-ons/quickbooks/how-do-i-connect-servicem8-to-quickbooks-online', checked: '2026-11-24' },
   { name: 'ServiceM8 Terms of Service', url: 'https://www.servicem8.com/us/terms-of-service', checked: '2026-11-24' },
-  { name: 'Tradify pricing (plans, per-user prices, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
+  { name: 'Tradify pricing (plans, per-user prices, QuickBooks Online sync, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (14-day trial, no credit card)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
@@ -434,7 +434,7 @@ export default function QuoteIQAlternativesPage() {
           <p>
             <strong>What differs:</strong> a straight price per user (Lite $47, Pro $51, Plus $61), which is
             simple for one or two people and grows with headcount. Card payments run through Stripe at 3.1% plus
-            $0.30, Xero and QuickBooks sync are on Lite, and you can cancel at any time.{' '}
+            $0.30, Xero and QuickBooks Online sync are on Lite, and you can cancel at any time.{' '}
             <strong>Watch for:</strong> monthly or yearly charges are not refunded, the contracting party is
             Tradify Limited in New Zealand, and the pricing page shows no annual option. See{' '}
             <Link href="/pricing/tradify" className={A}>Tradify pricing</Link> and{' '}

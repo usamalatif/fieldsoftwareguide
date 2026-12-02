@@ -48,7 +48,7 @@ const crumbs = [
 ]
 
 const plans: { plan: string; price: string; three: string; five: string; adds: string; highlight?: boolean }[] = [
-  { plan: 'Lite', price: '$47', three: '$141', five: '$235', adds: 'Job management, scheduling with Google Calendar sync, quoting and invoicing, pricing and markups, online payments, email tracking, Xero and QuickBooks sync' },
+  { plan: 'Lite', price: '$47', three: '$141', five: '$235', adds: 'Job management, scheduling with Google Calendar sync, quoting and invoicing, pricing and markups, online payments, email tracking, Xero and QuickBooks Online sync' },
   { plan: 'Pro', price: '$51', three: '$153', five: '$255', adds: 'Custom branding, inquiry form and email inbox, recurring jobs, progress invoicing, costing and bill tracking, timesheets, subcontractor scheduling', highlight: true },
   { plan: 'Plus', price: '$61', three: '$183', five: '$305', adds: 'SmartTools (SmartRead for Bills, SmartWrite), service reminders, job tasks, purchase orders, bulk invoicing, kit bundles, staff activity history, job service reports' },
   { plan: 'Custom', price: 'On request', three: 'Not published', five: 'Not published', adds: 'Everything in Plus, for large teams with specific needs' },
@@ -88,7 +88,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
+  { name: 'Tradify pricing (plans, per-user prices, Instant Website add-on, QuickBooks Online sync, trial)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify home (audience, 14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts, surcharging)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
@@ -229,9 +229,9 @@ export default function TradifyPricingPage() {
           <p>
             Tradify describes itself as job management software for electricians, plumbers, gas engineers, HVAC
             techs, property maintenance services and other trades, from sole traders to larger teams. It syncs
-            with Xero and QuickBooks; the pages we read do not say whether that means QuickBooks Online,
-            QuickBooks Desktop or both, so check our <Link href="/quickbooks">QuickBooks guide</Link> and confirm
-            with Tradify if you run Desktop.
+            with Xero and QuickBooks Online on every plan, and its pricing page does not mention QuickBooks
+            Desktop, so check our <Link href="/quickbooks">QuickBooks guide</Link> and confirm with Tradify if
+            you run Desktop.
           </p>
 
           <h2>Tradify vs ServiceM8 and Kickserv on price</h2>
