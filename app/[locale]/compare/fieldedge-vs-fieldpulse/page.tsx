@@ -55,7 +55,7 @@ const rows: { feature: string; fe: string; fp: string }[] = [
   { feature: 'Agreements and equipment', fe: 'Basic agreements on Select, multiple per customer on Premier and Elite; equipment records with warranty dates and work history', fp: 'Maintenance agreements with recurring billing and renewal reminders; asset records with warranty info, history and barcode scanning' },
   { feature: 'Offline', fe: 'Offline mode for the Mobile 2.0 app listed as in development on its roadmap', fp: 'Switches to offline mode; forms, notes and photos editable; no payments offline' },
   { feature: 'Payments and financing', fe: 'FieldEdge Payments (Xplor Pay); rates by volume, not published; next-day funding', fp: 'FieldPulse Payments; fees not published, plus a monthly cost; Wisetack or Acorn Finance' },
-  { feature: 'QuickBooks', fe: 'QuickBooks Online and Desktop on every plan', fp: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows (set up by support), and Xero' },
+  { feature: 'QuickBooks', fe: 'QuickBooks Online and Desktop on every plan', fp: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows (set up by support), and Xero (Australia and New Zealand only)' },
   { feature: 'Projects and purchasing', fe: 'Warehouse inventory on Elite for QuickBooks Desktop Enterprise with Advanced Inventory', fp: 'Projects with staged invoices; purchase orders with automatic re-order levels' },
 ]
 
@@ -83,7 +83,7 @@ const faqs = [
   {
     question: 'Do both work with QuickBooks Desktop?',
     answer:
-      'Yes. FieldEdge includes QuickBooks Online and Desktop on every plan. FieldPulse supports Desktop 2024 or newer on Windows through the QuickBooks Web Connector, set up by its support team, plus QuickBooks Online and Xero.',
+      'Yes. FieldEdge includes QuickBooks Online and Desktop on every plan. FieldPulse supports Desktop 2024 or newer on Windows through the QuickBooks Web Connector, set up by its support team, plus QuickBooks Online, and Xero for Australia and New Zealand accounts only.',
   },
   {
     question: 'Which is better for commercial or project work?',
@@ -117,6 +117,7 @@ const sources = [
   { name: 'FieldPulse help: offline mode', url: 'https://help.fieldpulse.com/en/articles/4063488-offline-mode', checked: '2026-11-11' },
   { name: 'FieldPulse help: projects', url: 'https://help.fieldpulse.com/jobs/projects/overview.md', checked: '2026-11-24' },
   { name: 'FieldPulse help: purchase orders', url: 'https://help.fieldpulse.com/inventory-materials/purchase-orders/overview.md', checked: '2026-11-24' },
+  { name: 'FieldPulse help: Xero overview (Australia and New Zealand only)', url: 'https://help.fieldpulse.com/integrations-partners/accounting/xero', checked: '2026-12-02' },
 ]
 
 const H2 = 'text-[26px] font-extrabold tracking-[-0.02em] text-slate-900 dark:text-white'
@@ -255,7 +256,7 @@ export default function FieldEdgeVsFieldPulsePage() {
           <p>
             FieldEdge includes QuickBooks Online and Desktop on every plan and adds warehouse inventory on
             Elite for QuickBooks Desktop Enterprise with Advanced Inventory. FieldPulse syncs two-way with
-            QuickBooks Online, supports Desktop 2024 or newer on Windows (set up by support) and Xero, and
+            QuickBooks Online, supports Desktop 2024 or newer on Windows (set up by support) and Xero (Australia and New Zealand only), and
             documents projects with staged invoices and purchase orders. See our{' '}
             <Link href="/quickbooks" className={A}>QuickBooks guide</Link>.
           </p>

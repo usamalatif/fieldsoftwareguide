@@ -66,6 +66,7 @@ const guides = [
   { title: 'AI field service software (2026)', desc: 'AI assistants, AI estimates, AI scheduling and review replies: which tools include them, on which plan, and what is priced.', href: '/guides/ai-field-service-software', tag: 'AI' },
   { title: 'Technician commission software (2026)', desc: 'Commission on sales, margin or flat per job: which tools calculate it, when it is earned, splits and payroll, by plan.', href: '/guides/technician-commission-software', tag: 'Commission' },
   { title: 'Flat rate pricing software (2026)', desc: 'Flat-rate price books by plan, ready-made HVAC and plumbing content, good-better-best options and supplier price updates.', href: '/guides/flat-rate-pricing-software', tag: 'Price book' },
+  { title: 'Field service software with Xero (2026)', desc: 'What each tool sends to Xero and gets back: invoices, payments, contacts, items and supplier bills, by plan.', href: '/guides/field-service-software-xero', tag: 'Xero' },
   { title: 'HVAC software guide', desc: 'The highest-demand trade guide — real pricing and top picks.', href: '/by-industry/hvac', tag: 'Popular' },
 ]
 

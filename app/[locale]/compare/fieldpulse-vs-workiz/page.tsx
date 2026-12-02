@@ -53,7 +53,7 @@ const rows: { feature: string; fp: string; workiz: string }[] = [
   { feature: 'Phone system', fp: 'Engage VoIP add-on: calls, texts, recording, routing and number porting; Operator AI answering add-on', workiz: 'Phone system with recorded, summarized calls; Genius Phone and Genius Answering listed as sold separately' },
   { feature: 'Estimates and flat rate', fp: 'Good, Better, Best options with add-ons; flat-rate Pricebook is a paid add-on', workiz: 'Unlimited estimates and deposits on every plan; flat rate and sales proposals on Ultimate' },
   { feature: 'Payments and financing', fp: 'FieldPulse Payments (fees not published, plus a monthly cost); Wisetack or Acorn Finance', workiz: 'Fees not published; Wisetack and Sunbit on every plan' },
-  { feature: 'QuickBooks', fp: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows (set up by support), and Xero', workiz: 'QuickBooks Online on every plan; its QuickBooks page says Desktop is supported and data flows one way' },
+  { feature: 'QuickBooks', fp: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows (set up by support), and Xero (Australia and New Zealand only)', workiz: 'QuickBooks Online on every plan; its QuickBooks page says Desktop is supported and data flows one way' },
   { feature: 'Agreements and equipment', fp: 'Maintenance agreements with recurring billing and renewal reminders; asset records with warranty info, history and barcode scanning; plan not stated', workiz: 'Service plans and equipment tracking on Ultimate only' },
   { feature: 'Offline', fp: 'Switches to offline mode; forms, notes and photos editable; no payments offline', workiz: 'Job details and updates offline, synced later' },
   { feature: 'Projects and purchasing', fp: 'Projects with staged invoices; purchase orders with automatic re-order levels', workiz: 'Not compared here' },
@@ -110,6 +110,7 @@ const sources = [
   { name: 'FieldPulse help: offline mode', url: 'https://help.fieldpulse.com/en/articles/4063488-offline-mode', checked: '2026-11-11' },
   { name: 'FieldPulse help: projects', url: 'https://help.fieldpulse.com/jobs/projects/overview.md', checked: '2026-11-24' },
   { name: 'FieldPulse help: purchase orders', url: 'https://help.fieldpulse.com/inventory-materials/purchase-orders/overview.md', checked: '2026-11-24' },
+  { name: 'FieldPulse help: Xero overview (Australia and New Zealand only)', url: 'https://help.fieldpulse.com/integrations-partners/accounting/xero', checked: '2026-12-02' },
   { name: 'Workiz pricing plans (features by plan, trial, phone FAQ)', url: 'https://www.workiz.com/pricing-plans/', checked: '2026-11-21' },
   { name: 'Workiz Terms of Service v1.9 (last updated November 2, 2026)', url: 'https://www.workiz.com/terms-and-conditions/', checked: '2026-11-21' },
   { name: 'Workiz phone system', url: 'https://www.workiz.com/features/phone-system/', checked: '2026-11-21' },
@@ -258,7 +259,7 @@ export default function FieldPulseVsWorkizPage() {
             Both document offline work: FieldPulse lets technicians edit forms, notes and photos offline
             (payments need a connection), and Workiz says job details and updates work offline and sync
             later. FieldPulse syncs two-way with QuickBooks Online and supports Desktop 2024 or newer on
-            Windows through the Web Connector, set up by its support team, plus Xero. Workiz includes
+            Windows through the Web Connector, set up by its support team, plus Xero for Australia and New Zealand accounts only. Workiz includes
             QuickBooks Online on every plan, and its QuickBooks page says it supports Desktop with data
             flowing one way. See our <Link href="/quickbooks" className={A}>QuickBooks guide</Link>.
           </p>

@@ -55,7 +55,7 @@ const rows: { feature: string; st: string; fp: string }[] = [
   { feature: 'Estimates and pricebook', st: 'Good, Better, Best estimates; pricebook in Core', fp: 'Good, Better, Best estimate options; flat-rate Pricebook is a paid add-on' },
   { feature: 'Memberships and equipment', st: 'Customizable memberships in Core; Installed Equipment records', fp: 'Maintenance agreements with recurring billing and renewal reminders; asset records with warranty info, history and barcode scanning' },
   { feature: 'Offline mobile', st: 'Most job work offline (status, time, signatures, notes, photos, estimates); some actions need a connection', fp: 'Switches to offline mode; forms, notes and photos editable; no payments offline' },
-  { feature: 'Accounting', st: 'QuickBooks Online and Desktop (Pro, Premier, Enterprise), Sage Intacct and Xero', fp: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows (set up by support), and Xero' },
+  { feature: 'Accounting', st: 'QuickBooks Online and Desktop (Pro, Premier, Enterprise), Sage Intacct and Xero', fp: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows (set up by support), and Xero (Australia and New Zealand only)' },
   { feature: 'Payroll and commissions', st: 'In Core', fp: 'Not compared here' },
 ]
 
@@ -88,7 +88,7 @@ const faqs = [
   {
     question: 'Do both work with QuickBooks Desktop?',
     answer:
-      'Yes. ServiceTitan integrates with QuickBooks Desktop Pro, Premier and Enterprise as well as Online, Sage Intacct and Xero. FieldPulse supports Desktop 2024 or newer on Windows through the QuickBooks Web Connector, set up by its support team, plus QuickBooks Online and Xero.',
+      'Yes. ServiceTitan integrates with QuickBooks Desktop Pro, Premier and Enterprise as well as Online, Sage Intacct and Xero. FieldPulse supports Desktop 2024 or newer on Windows through the QuickBooks Web Connector, set up by its support team, plus QuickBooks Online, and Xero for Australia and New Zealand accounts only.',
   },
 ]
 
@@ -118,6 +118,7 @@ const sources = [
   { name: 'FieldPulse help: QuickBooks Online', url: 'https://help.fieldpulse.com/integrations/accounting/quickbooks-online/overview.md', checked: '2026-11-24' },
   { name: 'FieldPulse help: QuickBooks Desktop', url: 'https://help.fieldpulse.com/integrations/accounting/quickbooks-desktop/overview.md', checked: '2026-11-24' },
   { name: 'FieldPulse help: purchase orders', url: 'https://help.fieldpulse.com/inventory-materials/purchase-orders/overview.md', checked: '2026-11-24' },
+  { name: 'FieldPulse help: Xero overview (Australia and New Zealand only)', url: 'https://help.fieldpulse.com/integrations-partners/accounting/xero', checked: '2026-12-02' },
 ]
 
 const H2 = 'text-[26px] font-extrabold tracking-[-0.02em] text-slate-900 dark:text-white'
@@ -253,7 +254,7 @@ export default function ServiceTitanVsFieldPulsePage() {
             estimates offline; purchase orders, financing, contracts, inventory availability and dynamic
             pricing need a connection. FieldPulse lets technicians edit forms, notes and photos offline, and
             payments need a connection. ServiceTitan integrates with QuickBooks Online and Desktop, Sage
-            Intacct and Xero; FieldPulse with QuickBooks Online, Desktop 2024 or newer on Windows, and Xero.
+            Intacct and Xero; FieldPulse with QuickBooks Online, Desktop 2024 or newer on Windows, and Xero (Australia and New Zealand only).
             See our <Link href="/quickbooks" className={A}>QuickBooks guide</Link>.
           </p>
 

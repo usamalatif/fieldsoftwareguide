@@ -55,7 +55,7 @@ const rows: { feature: string; hcp: string; fp: string }[] = [
   { feature: 'Estimates and flat rate', hcp: 'Estimates from Basic; flat-rate pricing from Essentials; sales proposal tool on MAX', fp: 'Good, Better, Best estimate options with add-ons; flat-rate Pricebook is a paid add-on' },
   { feature: 'Payment fees', hcp: '2.59% in person, 2.99% online invoice, 3.49% keyed or card on file; ACH 1%', fp: 'Not published; FieldPulse Payments has card and ACH fees plus a monthly cost' },
   { feature: 'Financing', hcp: 'Wisetack', fp: 'Wisetack or Acorn Finance (one at a time)' },
-  { feature: 'QuickBooks', hcp: 'Plan data lists QuickBooks Online and Desktop on Essentials', fp: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows (set up by support), and Xero' },
+  { feature: 'QuickBooks', hcp: 'Plan data lists QuickBooks Online and Desktop on Essentials', fp: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows (set up by support), and Xero (Australia and New Zealand only)' },
   { feature: 'Service plans and equipment', hcp: 'Recurring Service Plans on MAX; customer equipment tracking listed on Essentials', fp: 'Maintenance agreements with recurring billing and renewal reminders; asset records with warranty info, history and barcode scanning' },
   { feature: 'Offline', hcp: 'View only: jobs for today and the next 2 days, up to 10 a day; changes, payments and job completion need a connection', fp: 'Switches to offline mode; forms, notes and photos editable; no payments offline' },
   { feature: 'Projects and purchasing', hcp: 'Not compared here', fp: 'Projects with staged invoices; purchase orders with automatic re-order levels' },
@@ -85,7 +85,7 @@ const faqs = [
   {
     question: 'Do both work with QuickBooks Desktop?',
     answer:
-      'Yes. Housecall Pro’s plan data lists QuickBooks Online and Desktop on Essentials. FieldPulse supports QuickBooks Desktop 2024 or newer on Windows through the QuickBooks Web Connector, set up by its support team, plus two-way QuickBooks Online sync and Xero.',
+      'Yes. Housecall Pro’s plan data lists QuickBooks Online and Desktop on Essentials. FieldPulse supports QuickBooks Desktop 2024 or newer on Windows through the QuickBooks Web Connector, set up by its support team, plus two-way QuickBooks Online sync and Xero for Australia and New Zealand accounts only.',
   },
   {
     question: 'Can FieldPulse move my data from Housecall Pro?',
@@ -117,6 +117,7 @@ const sources = [
   { name: 'FieldPulse help: offline mode', url: 'https://help.fieldpulse.com/en/articles/4063488-offline-mode', checked: '2026-11-11' },
   { name: 'FieldPulse help: projects', url: 'https://help.fieldpulse.com/jobs/projects/overview.md', checked: '2026-11-24' },
   { name: 'FieldPulse help: purchase orders', url: 'https://help.fieldpulse.com/inventory-materials/purchase-orders/overview.md', checked: '2026-11-24' },
+  { name: 'FieldPulse help: Xero overview (Australia and New Zealand only)', url: 'https://help.fieldpulse.com/integrations-partners/accounting/xero', checked: '2026-12-02' },
 ]
 
 const H2 = 'text-[26px] font-extrabold tracking-[-0.02em] text-slate-900 dark:text-white'
@@ -252,7 +253,7 @@ export default function HousecallProVsFieldPulsePage() {
             history and barcode scanning, maintenance agreements with recurring billing and renewal
             reminders, projects with staged invoices and purchase orders, without stating which plan
             includes them. It syncs two-way with QuickBooks Online and supports Desktop 2024 or newer on
-            Windows (set up by support) and Xero. See our{' '}
+            Windows (set up by support) and Xero (Australia and New Zealand only). See our{' '}
             <Link href="/guides/hvac-maintenance-agreement-software" className={A}>maintenance agreement</Link>{' '}
             and <Link href="/quickbooks" className={A}>QuickBooks</Link> guides.
           </p>

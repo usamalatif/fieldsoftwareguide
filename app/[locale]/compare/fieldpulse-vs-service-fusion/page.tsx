@@ -61,7 +61,7 @@ const rows: { feature: string; fp: string; sf: string }[] = [
   { feature: 'Term and renewal', fp: 'One year unless your order form says otherwise; renews for one-year terms unless you give notice at least 60 days before the end', sf: 'Pricing page says month to month, no contract requirements; Subscription Agreement renews the ordered term for the same length unless 30 days’ written notice' },
   { feature: 'Leaving early, refunds and price changes', fp: 'No cancelling mid-term except for an uncured material breach or a business closure; fees non-refundable; fees may rise at renewal with 60 days’ notice, no cap stated; month to month at up to 50% over the annual rate', sf: 'No early termination fee mentioned, but unpaid amounts fall due; fees non-refundable; fees can change upon notice' },
   { feature: 'Contracting party, law and data', fp: 'Flicent Inc. (Delaware) doing business as FieldPulse; Texas law, individual arbitration; export your data for 60 days after the subscription ends', sf: 'FSM Technologies, LLC doing business as Service Fusion; Texas law, federal courts in Dallas County; data export is a paid professional service and data may be deleted after termination' },
-  { feature: 'QuickBooks', fp: 'QuickBooks Online (two-way); QuickBooks Desktop 2024 or newer on Windows through the Web Connector, set up by support, no Mac; Xero; no separate fee stated', sf: 'QuickBooks Online and Desktop on every plan from Starter; Desktop tool is Windows only and needs a small program installed' },
+  { feature: 'QuickBooks', fp: 'QuickBooks Online (two-way); QuickBooks Desktop 2024 or newer on Windows through the Web Connector, set up by support, no Mac; Xero for Australia and New Zealand accounts only; no separate fee stated', sf: 'QuickBooks Online and Desktop on every plan from Starter; Desktop tool is Windows only and needs a small program installed' },
   { feature: 'Maintenance agreements and recurring billing', fp: 'Maintenance agreements: visits created and scheduled automatically, billing on its own cadence, renewal reminders by email or text; plan not stated', sf: 'Service agreement tracking with member pricing; recurring invoicing included on Pro, an add-on on Starter and Plus (price not published)' },
   { feature: 'Equipment records', fp: 'Asset records with warranty info, history and barcode scanning; agreements link to the equipment they cover', sf: 'Not documented in the sources we checked' },
   { feature: 'Scheduling, routing and GPS', fp: 'Visual calendar with live technician map; map-based route scheduling (you set the stop order); Fleet Tracking add-on with FieldPulse hardware', sf: 'Drag-and-drop dispatch grid and GPS map; routing named but route optimization not described; GPS fleet tracking add-on on every plan' },
@@ -89,7 +89,7 @@ const faqs = [
   {
     question: 'Which works with QuickBooks Desktop?',
     answer:
-      'Both, on Windows only. Service Fusion includes QuickBooks Online and Desktop on every plan from Starter, with a small program installed on your computer. FieldPulse supports QuickBooks Desktop 2024 or newer through the QuickBooks Web Connector, set up through its support team, and states no separate fee. FieldPulse also lists Xero; Service Fusion does not document it.',
+      'Both, on Windows only. Service Fusion includes QuickBooks Online and Desktop on every plan from Starter, with a small program installed on your computer. FieldPulse supports QuickBooks Desktop 2024 or newer through the QuickBooks Web Connector, set up through its support team, and states no separate fee. FieldPulse also lists Xero for Australia and New Zealand accounts only; Service Fusion does not document it.',
   },
   {
     question: 'Which is better for maintenance agreements?',
@@ -120,6 +120,7 @@ const sources = [
   { name: 'FieldPulse help: QuickBooks Online', url: 'https://help.fieldpulse.com/integrations/accounting/quickbooks-online/overview.md', checked: '2026-11-24' },
   { name: 'FieldPulse help: QuickBooks Desktop', url: 'https://help.fieldpulse.com/integrations/accounting/quickbooks-desktop/overview.md', checked: '2026-11-24' },
   { name: 'FieldPulse help: integrations index (Xero)', url: 'https://help.fieldpulse.com/_llms/en/home/integrations.txt', checked: '2026-11-24' },
+  { name: 'FieldPulse help: Xero overview (Australia and New Zealand only)', url: 'https://help.fieldpulse.com/integrations-partners/accounting/xero', checked: '2026-12-02' },
   { name: 'Service Fusion pricing (plans, unlimited users, add-ons, month-to-month FAQ, GPS fleet tracking)', url: 'https://www.servicefusion.com/pricing', checked: '2026-11-24' },
   { name: 'Service Fusion Subscription Agreement (last modified March 23, 2026; renewal, refunds, export, Texas law in section 23)', url: 'https://www.servicefusion.com/subscription-agreement', checked: '2026-11-26' },
   { name: 'Service Fusion help: subscription and billing overview (30-day notice)', url: 'https://servicefusion.zendesk.com/hc/en-us/articles/360029403592-Service-Fusion-Subscription-and-Billing-Account-Overview', checked: '2026-11-24' },
@@ -265,7 +266,7 @@ export default function FieldPulseVsServiceFusionPage() {
             program installed. FieldPulse syncs two ways with QuickBooks Online (you need your own Essentials,
             Plus or Advanced subscription) and supports QuickBooks Desktop 2024 or newer on Windows through the
             QuickBooks Web Connector, set up through support; Desktop for Mac is not supported, and it states no
-            separate fee. FieldPulse also lists Xero, which Service Fusion does not document. Check your
+            separate fee. FieldPulse also lists Xero, for Australia and New Zealand accounts only, which Service Fusion does not document. Check your
             Desktop version before a FieldPulse demo. More in our{' '}
             <Link href="/quickbooks" className={A}>QuickBooks guide</Link>.
           </p>

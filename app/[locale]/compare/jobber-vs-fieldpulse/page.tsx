@@ -55,7 +55,7 @@ const rows: { feature: string; jobber: string; fp: string }[] = [
   { feature: 'Quotes and price book', jobber: 'Quotes on every plan; optional line items from Grow; automated follow-ups from Connect', fp: 'Good, Better, Best estimate options with add-ons; flat-rate Pricebook is a paid add-on' },
   { feature: 'Payment fees', jobber: '2.9% + 30¢ online, 2.7% + 30¢ Tap to Pay, ACH 1%', fp: 'Not published; FieldPulse Payments has card and ACH fees plus a monthly cost' },
   { feature: 'Financing', jobber: 'Wisetack; flat 3.9% cost to you per financed amount', fp: 'Wisetack or Acorn Finance (one at a time)' },
-  { feature: 'QuickBooks', jobber: 'QuickBooks Online and Xero from Connect; no Desktop', fp: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows (set up by support), and Xero' },
+  { feature: 'QuickBooks', jobber: 'QuickBooks Online and Xero from Connect; no Desktop', fp: 'QuickBooks Online (two-way), Desktop 2024 or newer on Windows (set up by support), and Xero (Australia and New Zealand only)' },
   { feature: 'Agreements and equipment', jobber: 'Recurring jobs with automatic payments; no membership module or equipment records documented', fp: 'Maintenance agreements with recurring billing and renewal reminders; asset records with warranty info, history and barcode scanning' },
   { feature: 'Offline', jobber: 'Timers, notes, checklists and visit completion work offline; no invoicing offline', fp: 'Switches to offline mode; forms, notes and photos editable; no payments offline' },
   { feature: 'Projects and purchasing', jobber: 'Not documented', fp: 'Projects with staged invoices; purchase orders with automatic re-order levels' },
@@ -119,6 +119,7 @@ const sources = [
   { name: 'FieldPulse help: offline mode', url: 'https://help.fieldpulse.com/en/articles/4063488-offline-mode', checked: '2026-11-11' },
   { name: 'FieldPulse help: projects', url: 'https://help.fieldpulse.com/jobs/projects/overview.md', checked: '2026-11-24' },
   { name: 'FieldPulse help: purchase orders', url: 'https://help.fieldpulse.com/inventory-materials/purchase-orders/overview.md', checked: '2026-11-24' },
+  { name: 'FieldPulse help: Xero overview (Australia and New Zealand only)', url: 'https://help.fieldpulse.com/integrations-partners/accounting/xero', checked: '2026-12-02' },
 ]
 
 const H2 = 'text-[26px] font-extrabold tracking-[-0.02em] text-slate-900 dark:text-white'
@@ -265,7 +266,7 @@ export default function JobberVsFieldPulsePage() {
           <p>
             FieldPulse syncs customers, items, estimates, invoices and payments two-way with QuickBooks
             Online, and supports QuickBooks Desktop 2024 or newer on Windows through the Web Connector,
-            which its support team sets up; Desktop for Mac is not supported. It also supports Xero. Jobber
+            which its support team sets up; Desktop for Mac is not supported. It also supports Xero for Australia and New Zealand accounts only. Jobber
             syncs with QuickBooks Online and Xero from Connect and does not support Desktop. Offline, Jobber
             keeps timers, notes, checklists and visit completion working; FieldPulse lets technicians edit
             forms, notes and photos. Jobber does no invoicing offline, and FieldPulse takes no payments
