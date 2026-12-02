@@ -70,7 +70,7 @@ const rows: { feature: string; gd: string; mk: string }[] = [
   { feature: 'Online booking', gd: 'On Pro: customers pick a service, day and time slot and can be asked to pay by card; bookings stay Pending until confirmed', mk: '$10 a month add-on: time slots, inquiries, optional deposit; confirmed once the deposit is paid; Reserve with Google once business details match' },
   { feature: 'Customer portal and reviews', gd: 'Customer Portal and Review Engine on Pro, no separate price', mk: 'Fully Branded Customer Portal $10 a month; Automated Ask for Review $10 a month; NiceJob integration $10 a month' },
   { feature: 'Routing and scheduling', gd: 'Route optimization on Pro; Drive Time route optimization, Best Available Time and Job Magnet on Growth', mk: 'Drag and drop scheduling and dispatch, recurring work orders and invoices; route optimization not listed on its pricing page' },
-  { feature: 'Accounting and integrations', gd: 'QuickBooks Online and Zapier on Pro; Stripe or Square subscription billing on Pro; API not documented in our sources', mk: 'A QuickBooks integration in the base price (edition not stated); Zapier $10 a month; API and developer access $50 a month' },
+  { feature: 'Accounting and integrations', gd: 'QuickBooks Online and Zapier on Pro; Stripe or Square subscription billing on Pro; open API access on Pro', mk: 'A QuickBooks integration in the base price (edition not stated); Zapier $10 a month; API and developer access $50 a month' },
   { feature: 'Field records', gd: 'Material tracking on Basic; paid Material Usage add-on (price not stated) records EPA numbers, quantity, method, target pests and area; time clocking and device tracking listed on Pro; offline use not documented', mk: 'Job checklists and photos, e-signature, job costing, time and location tracking and offline app use in the base price; chemical tracking not documented' },
   { feature: 'Texting, phones and AI answering', gd: 'Texting: $5 a month number plus credits from $50 for 1,000; VoIP $65, $95 or $275 a month; AI agent 10¢ a call plus 13¢ a minute (local)', mk: 'Business phone number, your own number or call forwarding $10 a month each; Kate-AI Receptionist $1 a call; SMS drip 10¢ a text' },
   { feature: 'Card and bank payments', gd: 'Through Stripe (2.9% + 30¢; 2.7% + 5¢ with the card reader) or Square (2.9% + 30¢ online; 2.6% + 15¢ in person); ACH not documented', mk: 'Card rates not published; Square and PayPal (help center), terms also name Stripe, Authorize.Net and Wisetack; Square ACH 1%, $1 minimum (March 2024); financing in the base price' },
@@ -113,7 +113,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'GorillaDesk pricing (US plans, routes, free users, add-ons, trial, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-02' },
+  { name: 'GorillaDesk pricing (US plans, routes, free users, add-ons, Zapier and open API on Pro, trial, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-03' },
   { name: 'GorillaDesk help: plans and pricing', url: 'https://intercom.help/gorilladesk/en/articles/431660-plans-pricing', checked: '2026-11-25' },
   { name: 'GorillaDesk help: Pro plan features and benefits', url: 'https://intercom.help/gorilladesk/en/collections/1383598-pro-plan-features-benefits-v3', checked: '2026-11-25' },
   { name: 'GorillaDesk help: features available on the Growth plan', url: 'https://intercom.help/gorilladesk/en/articles/8569025-features-available-on-the-growth-plan', checked: '2026-11-25' },
@@ -307,7 +307,7 @@ export default function GorillaDeskVsMarkatePage() {
 
           <h2 id="accounting">Accounting, texting and phones</h2>
           <p>
-            GorillaDesk syncs with QuickBooks Online and connects to Zapier from Pro. Markate lists a QuickBooks
+            GorillaDesk syncs with QuickBooks Online and lists Zapier and open API access on Pro. Markate lists a QuickBooks
             integration in its base price without naming the edition, and sells Zapier for $10 a month and API
             access for $50. Neither documents Xero on the pages we read. If you need QuickBooks Desktop, see our{' '}
             <Link href="/quickbooks" className={A}>QuickBooks guide</Link>.

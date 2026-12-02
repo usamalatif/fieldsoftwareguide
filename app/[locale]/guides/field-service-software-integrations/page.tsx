@@ -23,7 +23,10 @@ import { articleDates } from '@/content/articles'
  * 2026-11-30) plus six new fetches on 2026-11-30: FieldPulse help integrations index, Kickserv
  * integrations page, Housecall Pro help article on Zapier, ServiceM8 add-ons directory, Service
  * Fusion help article on Zapier and Workiz pricing plans. Jobber, ServiceTitan and the Housecall Pro
- * marketing site were not refetched; their facts reuse the site's verified pages.
+ * marketing site were not refetched; their facts reuse the site's verified pages. Rechecked
+ * 2026-12-03: GorillaDesk pricing lists "Open API Access" on Pro; Fergus's official information
+ * page (last updated April 2026) says it provides a public REST API; Commusoft's integrations page
+ * lists a Zapier integration and a Private Application framework.
  *
  * Conflicts: Workiz's pricing page (2026-11-30) lists "QuickBooks online sync" only, while its
  * QuickBooks page (2026-11-24) says Online and Desktop, one way; both stated. Housecall Pro's Zapier
@@ -156,7 +159,7 @@ const tools: Tool[] = [
     name: 'Fergus',
     accounting: 'Xero, QuickBooks (edition not stated) and MYOB from Essentials (from $31)',
     zapier: 'Yes; plan not stated',
-    api: 'Not documented on the pages we read',
+    api: 'Public REST API; plan not stated',
     payments: 'Fergus Pay, on Stripe',
     extra: 'Supplier integrations run manually on Essentials, automatically on Professional (from $44)',
   },
@@ -164,9 +167,9 @@ const tools: Tool[] = [
     name: 'GorillaDesk',
     accounting: 'QuickBooks Online from Pro ($99); Desktop and Xero not documented',
     zapier: 'From Pro',
-    api: 'Not documented on the pages we read',
+    api: 'Open API access on Pro ($99), to push in new customers, leads and jobs',
     payments: 'Stripe or Square; subscription billing from Pro',
-    extra: 'No integration fee listed; Basic ($49) has no QuickBooks or Zapier',
+    extra: 'No integration fee listed; Basic ($49) has no QuickBooks, Zapier or API',
   },
 ]
 
@@ -187,7 +190,7 @@ const faqs = [
   {
     question: 'Which field service software has an open API without the top plan?',
     answer:
-      'Synchroteam lists a free API on both of its plans, and ServiceM8 includes the API from Starter ($29 a month). Markate sells API and developer access for $50 a month on top of any plan. Jobber (Plus), Housecall Pro (MAX), Workiz (Ultimate) and Service Fusion (Pro) keep their API on the top plan. Kickserv and FieldPulse document an API without naming a plan.',
+      'Synchroteam lists a free API on both of its plans, and ServiceM8 includes the API from Starter ($29 a month). Markate sells API and developer access for $50 a month on top of any plan. Jobber (Plus), Housecall Pro (MAX), Workiz (Ultimate) and Service Fusion (Pro) keep their API on the top plan. GorillaDesk lists open API access on Pro ($99 a month) for pushing in new customers, leads and jobs. Kickserv, FieldPulse and Fergus document an API without naming a plan.',
   },
   {
     question: 'Which field service software works with Xero?',
@@ -243,12 +246,12 @@ const sources = [
   { name: 'Synchroteam feature list (Xero, QuickBooks Online and Sage connectors)', url: 'https://www.synchroteam.com/product-tour-feature-list.php', checked: '2026-11-28' },
   { name: 'Synchroteam payment processing (Stripe)', url: 'https://www.synchroteam.com/extension-payment-processing.php', checked: '2026-11-28' },
   { name: 'Fergus US pricing (accounting on Essentials, supplier integrations by plan)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
-  { name: 'Fergus official information (Xero, QuickBooks, MYOB, Groundplan, Zapier)', url: 'https://fergus.com/llm-info/', checked: '2026-11-25' },
+  { name: 'Fergus official information (Xero, QuickBooks, MYOB, Groundplan, Zapier, public REST API)', url: 'https://fergus.com/llm-info/', checked: '2026-12-03' },
   { name: 'Fergus help: business reporting (dashboard needs a Xero connection)', url: 'https://help.fergus.com/en/articles/10120857-business-reporting', checked: '2026-11-30' },
   { name: 'Fergus Pay', url: 'https://fergus.com/features/fergus-pay/', checked: '2026-11-25' },
-  { name: 'GorillaDesk pricing (QuickBooks Online, Zapier and subscription billing on Pro)', url: 'https://gorilladesk.com/pricing/', checked: '2026-11-25' },
+  { name: 'GorillaDesk pricing (QuickBooks Online, Zapier, open API access and subscription billing on Pro)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-03' },
   { name: 'GorillaDesk help: Stripe vs Square', url: 'https://intercom.help/gorilladesk/en/articles/5342695-stripe-vs-square', checked: '2026-11-25' },
-  { name: 'Commusoft integrations (QuickBooks Online, Xero, Stripe, GoCardless)', url: 'https://www.commusoft.com/en-us/integrations/', checked: '2026-11-24' },
+  { name: 'Commusoft integrations (QuickBooks Online, Xero, Stripe, GoCardless, Zapier, Private Application)', url: 'https://www.commusoft.com/en-us/integrations/', checked: '2026-12-03' },
   { name: 'Tradify pricing (Xero and QuickBooks Online sync on every plan)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'ServiceTrade integrations (accounting and ERP, fees may apply)', url: 'https://servicetrade.com/integrations/', checked: '2026-11-25' },
   { name: 'ServiceTrade pricing (API access on Fire Premium)', url: 'https://servicetrade.com/pricing/', checked: '2026-11-25' },
@@ -296,7 +299,8 @@ export default function FieldServiceSoftwareIntegrationsPage() {
             API access are often held back for upper plans: <strong>Jobber</strong> puts Zapier on Connect and
             its API on Plus, <strong>Housecall Pro</strong> its open API on MAX, <strong>Workiz</strong> both on
             Ultimate and <strong>Service Fusion</strong> both on Pro. <strong>Synchroteam</strong> includes its
-            API on both plans and <strong>ServiceM8</strong> from Starter ($29). Two tools charge for
+            API on both plans, <strong>ServiceM8</strong> from Starter ($29) and <strong>GorillaDesk</strong> on
+            Pro ($99), alongside Zapier. Two tools charge for
             integrations outright: <strong>Markate</strong> ($10 a month for Zapier, $50 for API access) and{' '}
             <strong>Kickserv</strong> ($50 a month for QuickBooks Desktop).
           </p>
@@ -411,11 +415,13 @@ export default function FieldServiceSoftwareIntegrationsPage() {
             An API lets a developer read and write your data directly, for example to feed a custom
             dashboard or connect software that has no ready-made integration. Four tools keep it on the top
             plan: Jobber (Plus, $399 a month billed annually for 5 users), Housecall Pro (MAX, $299 billed
-            annually), Workiz (Ultimate) and Service Fusion (Pro, $552 billed annually). Three make it easier to
+            annually), Workiz (Ultimate) and Service Fusion (Pro, $552 billed annually). Four make it easier to
             reach: Synchroteam lists a free API and cloud connectors on both plans, ServiceM8 includes the API
-            from Starter, and Markate sells Connect API and Developer Access for $50 a month on any plan.
-            Kickserv says it has an open API &ldquo;so you can build your own integrations&rdquo;, and
-            FieldPulse documents API keys and rate limits, but neither names a plan.
+            from Starter, GorillaDesk lists open API access on Pro ($99 a month) for pushing in new customers,
+            leads and jobs, and Markate sells Connect API and Developer Access for $50 a month on any plan.
+            Kickserv says it has an open API &ldquo;so you can build your own integrations&rdquo;, FieldPulse
+            documents API keys and rate limits, and Fergus says it provides a public REST API, but none of the
+            three names a plan.
           </p>
           <p>
             Among quote-only tools, FieldRoutes lists a Premium API on both plans, FieldEdge offers customer API
@@ -443,7 +449,7 @@ export default function FieldServiceSoftwareIntegrationsPage() {
             <li><strong>Markate</strong> charges $10 a month each for CompanyCam, NiceJob and Responsibid integrations.</li>
             <li><strong>Fergus</strong> integrates with Groundplan for estimating and takeoff; its supplier integrations run manually on Essentials and automatically on Professional.</li>
             <li><strong>ServiceTrade</strong> lists Sage, NetSuite, Acumatica, Viewpoint Vista, Trimble Spectrum, Foundation and Microsoft Dynamics 365, and says setup, subscription, implementation or third-party fees may apply.</li>
-            <li><strong>Commusoft</strong> lists QuickBooks Online, Xero, Stripe and GoCardless.</li>
+            <li><strong>Commusoft</strong> lists QuickBooks Online, Xero, Stripe, GoCardless and a Zapier integration, plus a Private Application framework for custom integrations; it names no plan for them.</li>
           </ul>
 
           <h2 id="cost">What integrations add to the bill</h2>
@@ -460,8 +466,8 @@ export default function FieldServiceSoftwareIntegrationsPage() {
             <li><strong>List the systems you must connect</strong> (accounting, payroll, marketing, suppliers) and check each against the plan you would actually buy, not the vendor&rsquo;s full integration list.</li>
             <li><strong>QuickBooks Desktop or Mac</strong>: confirm the edition first in our <Link href="/quickbooks" className={A}>QuickBooks guide</Link>.</li>
             <li><strong>Xero, MYOB or Sage</strong>: shortlist tools that name them, such as ServiceM8, Fergus, Synchroteam or ServiceTitan.</li>
-            <li><strong>API on a budget</strong>: Synchroteam and ServiceM8 include it below the top plan; Markate sells it as an add-on.</li>
-            <li><strong>Plan not stated</strong>: for FieldPulse, Fergus, Kickserv and ServiceM8&rsquo;s Zapier listing, ask which plan includes the integration and get it in writing.</li>
+            <li><strong>API on a budget</strong>: Synchroteam, ServiceM8 and GorillaDesk include it below the top plan; Markate sells it as an add-on.</li>
+            <li><strong>Plan not stated</strong>: for FieldPulse, Fergus, Kickserv, Commusoft and ServiceM8&rsquo;s Zapier listing, ask which plan includes the integration and get it in writing.</li>
           </ul>
           <p>
             Related guides: <Link href="/guides/field-service-crm-software" className={A}>field service CRM software</Link>{' '}
@@ -478,8 +484,8 @@ export default function FieldServiceSoftwareIntegrationsPage() {
         <div className="mx-auto max-w-[820px]">
           <CalloutBox tone="verdict" title="Bottom line">
             Check integrations against the plan, not the logo wall. Zapier and API access often need an upper
-            plan (Jobber, Housecall Pro, Workiz, Service Fusion), Synchroteam and ServiceM8 include an API
-            lower down, and Markate and Kickserv charge separately for some connections. Where a vendor names
+            plan (Jobber, Housecall Pro, Workiz, Service Fusion), Synchroteam, ServiceM8 and GorillaDesk
+            include an API lower down, and Markate and Kickserv charge separately for some connections. Where a vendor names
             no plan, ask before you sign.
           </CalloutBox>
           <RelatedPages path={PATH} />
