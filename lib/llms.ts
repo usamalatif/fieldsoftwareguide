@@ -61,8 +61,10 @@ Every price we publish comes from the vendor's own current pricing page with the
 
 - [FSM Software by Industry](${site.url}/by-industry): guides for ${industryNames}
 - [Compare All Tools](${site.url}/compare): the major FSM platforms compared with published pricing
+- [All Guides](${site.url}/guides): every FieldSoftwareGuide guide, grouped by topic
 - [Jobber vs Housecall Pro](${site.url}/compare/jobber-vs-housecall-pro): verified head-to-head comparison
 - [Housecall Pro vs ServiceTitan](${site.url}/compare/housecall-pro-vs-servicetitan): published vs quote-only pricing, contracts, onboarding, dispatch and offline use, from vendor documents
+- [ServiceTitan vs Jobber](${site.url}/compare/servicetitan-vs-jobber): quote-only vs published team pricing, contract terms, dispatch, offline mobile use and reporting, from each vendor's own documents
 - [FieldPulse Alternatives](${site.url}/compare/fieldpulse-alternatives): FieldPulse alternatives compared on published pricing and fit
 - [ServiceTitan Alternatives](${site.url}/compare/servicetitan-alternatives): alternatives compared on published prices, ServiceTitan's Terms of Use (early termination fee, data export) and accounting
 - [Jobber Alternatives](${site.url}/compare/jobber-alternatives): alternatives priced by user, job and route, QuickBooks Desktop support, and exporting from Jobber
@@ -151,6 +153,8 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Field Service Invoicing Software](${site.url}/guides/field-service-invoicing-software): card and ACH processing fees, reminders, progress billing and QuickBooks sync by plan
 - [Field Service Quoting Software](${site.url}/guides/field-service-quoting-software): quote options, e-signature, deposits, follow-ups and financing by plan
 - [HVAC Maintenance Agreement Software](${site.url}/guides/hvac-maintenance-agreement-software): memberships, visit scheduling, autopay, failed-card handling and renewals compared
+- [HVAC Dispatch Software](${site.url}/guides/hvac-dispatch-software): 7 HVAC dispatch and scheduling tools compared on which plan includes route optimization, GPS, online booking and maintenance visits
+- [Commercial HVAC Software](${site.url}/guides/commercial-hvac-software): 7 commercial HVAC service tools compared on multi-site accounts, PM agreements, deficiency quotes, progress billing, ServiceChannel and contract terms
 - [Open Source Field Service Software](${site.url}/guides/open-source-field-service-software): open source FSM options checked against license files; Odoo's own Field Service is not in its open source edition
 - [Refrigerant Tracking Software](${site.url}/guides/refrigerant-tracking-software): seven refrigerant compliance tools compared, with EPA leak repair rules checked against eCFR
 - [Field Service Scheduling Software](${site.url}/guides/field-service-scheduling-software): ten tools compared by plan on dispatch boards, online booking, recurring and multi-day jobs, on-my-way texts and technician GPS
