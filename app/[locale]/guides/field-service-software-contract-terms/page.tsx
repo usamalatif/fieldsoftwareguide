@@ -37,6 +37,11 @@ import { articleDates } from '@/content/articles'
  * could read; any search snippet, review site or third-party summary of contract terms; reasons
  * customers leave any vendor. This page summarizes published terms and is not legal advice. Nothing
  * tested hands-on.
+ *
+ * Rechecked 2026-12-03 against the vendors' own pages (Jobber, Housecall Pro and ServiceTitan not
+ * refetched): all unchanged except Fergus's refund wording. Its terms say no refunds on termination
+ * "otherwise", but Fergus may refund fees paid in advance in limited cases, including when you end the
+ * agreement because Fergus did not remedy a material breach within 20 days.
  */
 
 const PATH = '/guides/field-service-software-contract-terms'
@@ -193,7 +198,7 @@ const monthly: Tool[] = [
     term: 'No fixed term; billed monthly in arrears',
     notice: 'Cancel in Settings; takes effect at the end of that month',
     increase: 'Advance notice; no amount stated',
-    refunds: 'No fees refunded on termination',
+    refunds: 'None on termination, except Fergus may refund fees paid in advance in limited cases, such as its unremedied breach',
     data: 'Account locks; Fergus may remove all your material, so keep your own copy',
     law: 'New Zealand law for customers outside Australia and the UK (Fergus Software Limited)',
   },
@@ -232,7 +237,7 @@ const faqs = [
   {
     question: 'Can I get a refund if I cancel field service software?',
     answer:
-      'Rarely. ServiceTitan, FieldPulse, ServiceTrade, Workiz, Service Fusion, Kickserv, Fergus and Tradify all say fees are non-refundable, and Jobber’s annual prepaid billing is non-refundable. ServiceM8 and Commusoft have no refund clause, which is not the same as a promise to refund.',
+      'Rarely. ServiceTitan, FieldPulse, ServiceTrade, Workiz, Service Fusion, Kickserv and Tradify all say fees are non-refundable, Fergus refunds nothing on termination except in limited cases, and Jobber’s annual prepaid billing is non-refundable. ServiceM8 and Commusoft have no refund clause, which is not the same as a promise to refund.',
   },
   {
     question: 'Which field service software caps price increases?',
@@ -275,7 +280,7 @@ const sources = [
   { name: 'ServiceM8 help: what does ServiceM8 cost (no contracts, cancel at any time)', url: 'https://support.servicem8.com/help-center/tips-trick-more/more/what-does-servicem8-cost', checked: '2026-11-24' },
   { name: 'ServiceM8 Terms of Service (notice, data, Australian law)', url: 'https://www.servicem8.com/us/terms-of-service', checked: '2026-11-24' },
   { name: 'Fergus US pricing (no lock-in contracts)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
-  { name: 'Fergus Terms of Service (refunds, material, New Zealand law)', url: 'https://fergus.com/terms-of-service/', checked: '2026-11-25' },
+  { name: 'Fergus Terms of Service (refunds and their exceptions, material, New Zealand law)', url: 'https://fergus.com/terms-of-service/', checked: '2026-12-03' },
   { name: 'Fergus help: cancelling your account', url: 'https://help.fergus.com/en/articles/5068313-cancelling-your-account', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service (sections 5.1.2 and 5.1.3)', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
 ]
@@ -356,7 +361,7 @@ export default function FieldServiceSoftwareContractTermsPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Most field service software contracts <strong>renew automatically</strong> and{' '}
             <strong>do not refund fees</strong>. The longest notice periods are 60 days, at{' '}
@@ -445,7 +450,8 @@ export default function FieldServiceSoftwareContractTermsPage() {
           <h2 id="refunds">Refunds</h2>
           <p>
             Expect none. ServiceTitan, FieldPulse, ServiceTrade, Workiz, Service Fusion and Kickserv call fees
-            non-refundable, Fergus refunds no fees on termination, Tradify does not refund monthly or yearly charges
+            non-refundable, Fergus refunds no fees on termination except in limited cases (such as you ending the
+            agreement because Fergus did not fix a material breach), Tradify does not refund monthly or yearly charges
             when you cancel, and Jobber&rsquo;s annual prepaid billing is non-refundable. ServiceM8&rsquo;s terms and
             Commusoft&rsquo;s terms have no refund clause, and we found none in the Xplor terms FieldEdge links.
             Housecall Pro&rsquo;s refund terms are not in our sources.

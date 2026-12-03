@@ -64,7 +64,7 @@ const rows: { feature: string; gd: string; pp: string }[] = [
   { feature: 'Published prices', gd: 'Basic $49, Pro $99, Growth $149 a month for the first route, in US dollars', pp: 'None. Small Business, Professional and Enterprise packages list features only; “speak with a consultant” for pricing' },
   { feature: 'Adding or cutting capacity', gd: 'Extra routes from $30 to $100 each by plan; upgrades apply at once, downgrades at the end of the billing cycle', pp: 'Users can be added mid-term at your existing pricing, prorated; quantities cannot be decreased during the term' },
   { feature: 'Who it’s built for', gd: 'Pest control companies with 1 to 20+ technicians, not a 50+ technician commercial-only system; templates for lawn care, mosquito, termite and other trades', pp: 'Residential and commercial pest control businesses with growing teams, including multi-location companies and franchisors' },
-  { feature: 'Trial and setup', gd: '14-day free trial, no credit card; no setup fees; free data migration and onboarding', pp: 'No free trial on the pages we read; a demo with a specialist. One-time initial fees and training set in the Order Form, amounts not published' },
+  { feature: 'Trial and setup', gd: '14-day free trial, no credit card; no setup fees; free data migration; free training noted for Basic', pp: 'No free trial on the pages we read; a demo with a specialist. One-time initial fees and training set in the Order Form, amounts not published' },
   { feature: 'Contract length', gd: '“No setup fees, no contracts, no annual lock-in”; monthly, or yearly with one month free billed up front', pp: 'Whatever the Order Form says; 12 months if it is silent' },
   { feature: 'Renewal and price increases', gd: 'Terms set no term length, renewal rule or price-change notice', pp: 'Auto-renews; cancel by email to cancel@workwave.com at least 30 days before the term ends, counted only once acknowledged; renewal up to 5% higher unless 60 days’ notice of different pricing; promotional prices renew at list' },
   { feature: 'Refunds and leaving early', gd: 'Monthly plans cancel at any time without penalty; access to the end of the paid period; payments already made not refunded', pp: 'Fees non-cancelable and non-refundable; early termination fees if you decrease services mid-term' },
@@ -110,7 +110,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'GorillaDesk pricing (US plans, routes, add-ons, trial, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-11-25' },
+  { name: 'GorillaDesk pricing (US plans, routes, add-ons, trial, free data migration, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-03' },
   { name: 'GorillaDesk help: plans and pricing', url: 'https://intercom.help/gorilladesk/en/articles/431660-plans-pricing', checked: '2026-11-25' },
   { name: 'GorillaDesk help: features available on the Growth plan', url: 'https://intercom.help/gorilladesk/en/articles/8569025-features-available-on-the-growth-plan', checked: '2026-11-25' },
   { name: 'GorillaDesk help: Pro plan features and benefits', url: 'https://intercom.help/gorilladesk/en/collections/1383598-pro-plan-features-benefits-v3', checked: '2026-11-25' },
@@ -162,7 +162,7 @@ export default function GorillaDeskVsPestPacPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             <strong>GorillaDesk</strong> publishes its prices: $49, $99 or $149 a month for the first route (one
             technician’s schedule) in US dollars, free office users, a 14-day trial, no setup fees and no

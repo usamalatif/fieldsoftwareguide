@@ -122,7 +122,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'GorillaDesk pricing (US plans, routes, add-ons, trial, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-11-25' },
+  { name: 'GorillaDesk pricing (US plans, routes, add-ons, trial, free data migration, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-03' },
   { name: 'GorillaDesk help: plans and pricing', url: 'https://intercom.help/gorilladesk/en/articles/431660-plans-pricing', checked: '2026-11-25' },
   { name: 'GorillaDesk help: features available on the Growth plan', url: 'https://intercom.help/gorilladesk/en/articles/8569025-features-available-on-the-growth-plan', checked: '2026-11-25' },
   { name: 'GorillaDesk help: Pro plan features and benefits', url: 'https://intercom.help/gorilladesk/en/collections/1383598-pro-plan-features-benefits-v3', checked: '2026-11-25' },
@@ -280,7 +280,7 @@ export default function GorillaDeskPricingPage() {
           <ul>
             <li><strong>Text messaging</strong>: $5 a month for a local number that forwards to your main line, plus credits for outgoing texts: $50 for 1,000, $100 for 2,500 or $200 for 8,000. Credits never expire and incoming texts are free.</li>
             <li><strong>Custom documents</strong>: no additional cost, per the pricing page.</li>
-            <li><strong>Data migration and onboarding</strong>: free. GorillaDesk imports contact details, service and billing addresses, notes and starting balances, but not full past service or billing history.</li>
+            <li><strong>Data migration</strong>: free, and the Basic plan FAQ notes free training. GorillaDesk imports contact details, service and billing addresses, notes and starting balances, but not full past service or billing history.</li>
           </ul>
         </div>
 

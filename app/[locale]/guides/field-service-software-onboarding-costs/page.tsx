@@ -160,7 +160,7 @@ const tools: Tool[] = [
     href: '/pricing/gorilladesk',
     subscription: 'First route $49 (Basic), $99 (Pro) or $149 (Growth) a month on its US pricing page',
     setup: '“No setup fees”',
-    onboarding: 'Free',
+    onboarding: 'Not named; its FAQ notes free training on Basic',
     migration: 'Free: contacts, service and billing addresses, notes and starting balances; not full past service or billing history',
     hardware: 'Card readers through Stripe or Square; GorillaDesk lists no reader price',
   },
@@ -211,7 +211,7 @@ const faqs = [
   {
     question: 'Which field service tools include free data migration?',
     answer:
-      'GorillaDesk lists data migration and onboarding as free, though it imports contacts, addresses, notes and starting balances rather than full past service or billing history. Markate lists data migration as included, and Synchroteam lists one-click data import on both plans. FieldEdge says its onboarding team transfers your data but does not state a fee. QuoteIQ sells a Done For You data import for $299.99 as an option.',
+      'GorillaDesk lists data migration as free, though it imports contacts, addresses, notes and starting balances rather than full past service or billing history. Markate lists data migration as included, and Synchroteam lists one-click data import on both plans. FieldEdge says its onboarding team transfers your data but does not state a fee. QuoteIQ sells a Done For You data import for $299.99 as an option.',
   },
   {
     question: 'Is training included with field service software?',
@@ -251,7 +251,7 @@ const sources = [
   { name: 'QuoteIQ pricing (plans, no setup fee listed)', url: 'https://myquoteiq.com/pricing/', checked: '2026-11-28' },
   { name: 'QuoteIQ help: QuoteIQ Pricing Plans 2026 (Done For You setup)', url: 'https://intercom.help/quoteiq/en/articles/16152075-quoteiq-pricing-plans-2026', checked: '2026-11-28' },
   { name: 'Markate pricing (data migration included, add-on setup charges)', url: 'https://www.markate.com/pricing', checked: '2026-11-29' },
-  { name: 'GorillaDesk pricing (no setup fees, free migration and onboarding)', url: 'https://gorilladesk.com/pricing/', checked: '2026-11-25' },
+  { name: 'GorillaDesk pricing (no setup fees, free data migration, free training on Basic)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-03' },
   { name: 'GorillaDesk help: Stripe vs Square', url: 'https://intercom.help/gorilladesk/en/articles/5342695-stripe-vs-square', checked: '2026-11-25' },
   { name: 'Synchroteam pricing (free setup and training, data import)', url: 'https://www.synchroteam.com/pricing.php', checked: '2026-11-28' },
   { name: 'Synchroteam payment processing (no activation charge)', url: 'https://www.synchroteam.com/extension-payment-processing.php', checked: '2026-11-28' },
@@ -303,10 +303,10 @@ export default function OnboardingCostsPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Tools with published monthly prices mostly list <strong>no setup fee</strong>: GorillaDesk (free
-            migration and onboarding), Synchroteam (free setup and training), Fergus (a free 1-hour onboarding
+            data migration, and free training on Basic), Synchroteam (free setup and training), Fergus (a free 1-hour onboarding
             session) and Markate (data migration included). QuoteIQ sells optional Done For You setup for
             $299.99 or $999.99. Quote-only tools put one-time costs in the order form, and none publishes the
             amount: <strong>ServiceTitan</strong> invoices onboarding and training separately,{' '}
@@ -460,8 +460,8 @@ export default function OnboardingCostsPage() {
 
           <h3>GorillaDesk</h3>
           <p>
-            GorillaDesk&rsquo;s pricing page says &ldquo;No setup fees&rdquo; and lists data migration and
-            onboarding as free. The import covers contact details, service and billing addresses, notes and
+            GorillaDesk&rsquo;s pricing page says &ldquo;No setup fees&rdquo; and lists data migration as
+            free; its FAQ also notes free training on the Basic plan. The import covers contact details, service and billing addresses, notes and
             starting balances, not full past service or billing history, so export old job records separately if
             you need them. See <Link href="/pricing/gorilladesk" className={A}>GorillaDesk pricing</Link>.
           </p>
