@@ -225,7 +225,7 @@ export function relatedFor(path: string): RelatedGroup[] {
 const tradeGroups: { slugs: string[]; guides: string[] }[] = [
   {
     // Heating, cooling and mechanical service
-    slugs: ['hvac', 'refrigeration', 'air-duct-cleaning', 'chimney-sweep', 'generator', 'water-treatment', 'plumbing', 'septic', 'appliance-repair'],
+    slugs: ['hvac', 'refrigeration', 'air-duct-cleaning', 'chimney-sweep', 'generator', 'water-treatment', 'plumbing', 'septic', 'appliance-repair', 'gas-service'],
     guides: ['hvac-maintenance-agreement-software', 'customer-equipment-tracking-software', 'hvac-dispatch-software', 'field-service-forms-and-checklists'],
   },
   {

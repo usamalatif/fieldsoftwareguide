@@ -21,8 +21,9 @@ export const fireProtection: Industry = {
   name: 'Fire Protection',
   icon: '🧯',
   category: 'Specialized',
+  metaTitle: 'Best Fire Protection Service Management Software (2026)',
   metaDescription:
-    'Compare fire protection software for NFPA 10, 25 and 72 inspections, deficiency quotes, compliance portals and multi-site accounts. Verified vendor features.',
+    'Fire protection service management software compared for NFPA 10, 25 and 72 inspections, deficiency quotes, compliance portals and multi-site accounts.',
   datePublished: '2026-11-21',
 
   answer:
@@ -163,7 +164,7 @@ export const fireProtection: Industry = {
     },
   ],
 
-  lastUpdated: '2026-11-21',
+  lastUpdated: '2026-12-03',
   dataVerified: true,
   sources: [
     { name: 'ServiceTitan fire and life safety software', url: 'https://www.servicetitan.com/industries/fire-life-safety-software', checked: '2026-11-21' },

@@ -17,14 +17,17 @@ import type { Industry } from '@/lib/industries'
  * separately, one-time setup $250 to $2,500, QuickBooks/Xero add-on $50/mo, serial-number tracking.
  * No FSM vendor page names RMR, monitoring contracts, zone records or site surveys. ServiceTrade
  * security URL 404, left out.
+ *
+ * Retitled 2026-12-03 from GSC queries (export Sep 2 to Dec 1): "alarm company software", "alarm company management software", "security alarm company software" at positions 10 to 32.
  */
 export const securityAlarm: Industry = {
   slug: 'security-alarm',
   name: 'Security and Alarm',
   icon: '🚨',
   category: 'Specialized',
+  metaTitle: 'Best Alarm Company Software for Security Businesses (2026)',
   metaDescription:
-    'Compare security and alarm software for proposals, service agreements, inspections, device records, inventory and QuickBooks. Verified vendor features.',
+    'Compare alarm company software for proposals, service agreements, inspections, device records, inventory and QuickBooks. Verified vendor features.',
   datePublished: '2026-11-21',
 
   answer:
@@ -183,7 +186,7 @@ export const securityAlarm: Industry = {
     },
   ],
 
-  lastUpdated: '2026-11-21',
+  lastUpdated: '2026-12-03',
   dataVerified: true,
   sources: [
     { name: 'ServiceTitan alarm business software', url: 'https://www.servicetitan.com/industries/alarm-business-software', checked: '2026-11-21' },

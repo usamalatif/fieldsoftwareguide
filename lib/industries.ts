@@ -109,6 +109,8 @@ export interface Industry {
   sources?: FieldSource[]
   /** Page-specific meta description (falls back to the shared template). Keep <=160 chars. */
   metaDescription?: string
+  /** Page-specific <title> and Article headline (falls back to the shared template). Keep <=70 chars. */
+  metaTitle?: string
   /** Original publish date for Article schema; omit when unknown (falls back to lastUpdated). */
   datePublished?: string
   /** "Which software should you choose?" rows, by business size. Sourced claims only. */
@@ -172,6 +174,7 @@ import { concrete } from '@/content/industries/concrete'
 import { propertyMaintenance } from '@/content/industries/property-maintenance'
 import { holidayLighting } from '@/content/industries/holiday-lighting'
 import { sealcoating } from '@/content/industries/sealcoating'
+import { gasService } from '@/content/industries/gas-service'
 
 export const industries: Industry[] = [
   hvac,
@@ -221,6 +224,7 @@ export const industries: Industry[] = [
   propertyMaintenance,
   holidayLighting,
   sealcoating,
+  gasService,
 ]
 
 const bySlug = new Map(industries.map((i) => [i.slug, i]))
