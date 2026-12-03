@@ -24,8 +24,9 @@ export const treeCare: Industry = {
   name: 'Tree Care',
   icon: '🌳',
   category: 'Field Services',
+  metaTitle: 'Best Tree Care Management Software for Arborists (2026)',
   metaDescription:
-    'Compare tree care software for tree inventory maps, arborist estimates, plant health care, crew and equipment scheduling and QuickBooks. Verified prices.',
+    'Compare tree care management software for tree inventory maps, arborist estimates, plant health care, crew and equipment scheduling and QuickBooks.',
   datePublished: '2026-11-23',
 
   answer:
@@ -164,7 +165,7 @@ export const treeCare: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-02',
+  lastUpdated: '2026-12-03',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing (plans, quotes, routes, QuickBooks)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-21' },

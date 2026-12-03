@@ -30,7 +30,7 @@ const { firstPublished, contentUpdated } = articleDates[PATH]
 
 const TITLE = 'Field Service Quoting Software: Plans, Prices and Features Compared'
 const DESCRIPTION =
-  'Which plan unlocks quote options, deposits, e-signature, follow-ups and financing in Jobber, Housecall Pro, ServiceTitan, Workiz and more, from vendor sites.'
+  'Service quoting software compared: which plan unlocks quote options, deposits, e-signature, follow-ups and financing in Jobber, Housecall Pro and more.'
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -142,6 +142,11 @@ const gating: { feature: string; where: string }[] = [
 
 const faqs = [
   {
+    question: 'What is service quoting software?',
+    answer:
+      'Service quoting software builds a priced quote for a service job, often in front of the customer, sends it for approval and e-signature from the customer’s phone, and turns it into a job once approved. Most field service tools include it; the plan decides whether you get good-better-best options, deposits, follow-ups and financing.',
+  },
+  {
     question: 'What is the difference between a quote, an estimate and a proposal?',
     answer:
       'Field service tools use the words loosely. Jobber calls them quotes, Housecall Pro and ServiceTitan call them estimates, and a proposal is usually a dressed-up estimate with photos, reviews and several priced options side by side, such as Housecall Pro’s sales proposal tool or FieldPulse Dynamic Proposals.',
@@ -241,7 +246,7 @@ export default function FieldServiceQuotingSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Every tool here builds quotes on a phone and lets customers approve them online. The
             differences are in which plan adds the features that win bigger jobs.{' '}

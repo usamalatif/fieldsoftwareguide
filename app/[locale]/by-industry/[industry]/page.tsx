@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
   if (!ind) return {}
   const loc = (isLocale(locale) ? locale : defaultLocale) as Locale
   return buildMetadata({
-    title: `Best Field Service Management Software for ${ind.name} (2026)`,
+    title: ind.metaTitle ?? `Best Field Service Management Software for ${ind.name} (2026)`,
     description:
       ind.metaDescription ??
       `The best FSM software for ${ind.name} companies in 2026: real pricing, key features, and top tools compared for ${ind.name} businesses of every size.`,
@@ -69,7 +69,7 @@ export default async function IndustryPage({ params }: { params: Promise<Params>
   return (
     <>
       <ArticleJsonLd
-        headline={`Best Field Service Management Software for ${ind.name} (2026)`}
+        headline={ind.metaTitle ?? `Best Field Service Management Software for ${ind.name} (2026)`}
         description={`Real pricing, key features, and the top FSM software for ${ind.name} companies.`}
         slug={`by-industry/${ind.slug}`}
         datePublished={ind.slug === 'equipment-rental' ? undefined : (ind.datePublished ?? ind.lastUpdated)}
