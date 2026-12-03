@@ -76,6 +76,7 @@ const guideLabels: Record<string, string> = {
   'technician-commission-software': 'Technician commission',
   'flat-rate-pricing-software': 'Flat-rate price books',
   'field-service-software-xero': 'Xero sync',
+  'what-is-field-service-management-software': 'What is FSM software',
 }
 
 /** Guides grouped by the job a reader is doing; a guide links the others in its group. */
@@ -122,6 +123,7 @@ const guideClusters: { title: string; slugs: string[] }[] = [
   {
     title: 'Choosing and setting up software',
     slugs: [
+      'what-is-field-service-management-software',
       'field-service-software-free-trial',
       'field-service-software-contract-terms',
       'field-service-software-onboarding-costs',
