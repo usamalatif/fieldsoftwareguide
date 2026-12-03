@@ -105,7 +105,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'GorillaDesk pricing (US plans, routes, add-ons, trial, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-11-25' },
+  { name: 'GorillaDesk pricing (US plans, routes, add-ons, trial, free data migration, FAQ)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-03' },
   { name: 'GorillaDesk help: plans and pricing', url: 'https://intercom.help/gorilladesk/en/articles/431660-plans-pricing', checked: '2026-11-25' },
   { name: 'GorillaDesk help: features available on the Growth plan', url: 'https://intercom.help/gorilladesk/en/articles/8569025-features-available-on-the-growth-plan', checked: '2026-11-25' },
   { name: 'GorillaDesk help: Pro plan features and benefits', url: 'https://intercom.help/gorilladesk/en/collections/1383598-pro-plan-features-benefits-v3', checked: '2026-11-25' },
@@ -156,7 +156,7 @@ export default function GorillaDeskVsFieldRoutesPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             <strong>GorillaDesk</strong> publishes its prices and charges per route (one technician’s
             schedule): $49, $99 or $149 a month for the first route, with free office users, a 14-day trial
@@ -270,8 +270,8 @@ export default function GorillaDeskVsFieldRoutesPage() {
             plus outgoing credit packs of $50 for 1,000, $100 for 2,500 or $200 for 8,000 that never expire;
             incoming texts are free. It sells VoIP phone plans at $65, $95 and $275 a month, with calls billed
             from credit and AI agent calls at 10¢ a call plus 13¢ a minute (local). One help article lists VoIP
-            Basic at $65 “per user” and another at $65 with one number, so ask which applies. Data migration and
-            onboarding are free. FieldRoutes documents no phone system in our sources.
+            Basic at $65 “per user” and another at $65 with one number, so ask which applies. Data migration is
+            free, and its Basic plan FAQ notes free training. FieldRoutes documents no phone system in our sources.
           </p>
 
           <h2 id="features">Routing, payments, accounting and pest records</h2>

@@ -293,7 +293,7 @@ export default function FieldServiceSoftwareIntegrationsPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Most tools connect to QuickBooks Online, but the plan matters more than the logo list. Zapier and
             API access are often held back for upper plans: <strong>Jobber</strong> puts Zapier on Connect and
