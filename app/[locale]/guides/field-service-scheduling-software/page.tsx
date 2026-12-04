@@ -13,6 +13,9 @@ import { articleDates } from '@/content/articles'
  * /guides/field-service-scheduling-software: targets "field service scheduling software",
  * "field service scheduling and dispatch software" and "service dispatch software".
  *
+ * 2026-12-05: retitled to "Scheduling and Dispatch" and added a dispatch FAQ for "dispatch software"
+ * (DataForSEO US 1,300/mo, KD 11) instead of a separate dispatch page, which would compete with this one.
+ *
  * GSC (2026-08-16 to 2026-11-15, site level, no page on this topic yet): free field service
  * scheduling software 48 impressions; field service scheduling software free 26; service dispatch
  * software pricing 42. HVAC-specific dispatch stays on /guides/hvac-dispatch-software and routing
@@ -28,9 +31,9 @@ const PATH = '/guides/field-service-scheduling-software'
 // firstPublished stays unset until the first production publish, then never changes.
 const { firstPublished, contentUpdated } = articleDates[PATH]
 
-const TITLE = 'Field Service Scheduling Software (2026): 10 Tools Compared'
+const TITLE = 'Field Service Scheduling and Dispatch Software (2026): 10 Tools'
 const DESCRIPTION =
-  'Compare field service scheduling and dispatch software by plan: drag-and-drop boards, online booking, recurring jobs, on-my-way texts and technician GPS.'
+  'Compare field service scheduling and dispatch software by plan: dispatch boards, online booking, recurring jobs, on-my-way texts and technician GPS.'
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -166,6 +169,11 @@ const faqs = [
       'It is the calendar and dispatch board of a field service management tool. It assigns jobs to technicians, moves them when plans change, books customers online, repeats recurring visits, texts customers when a tech is on the way, and shows where your team is.',
   },
   {
+    question: 'What is dispatch software, and is it different from scheduling software?',
+    answer:
+      'Dispatch software is the part of scheduling software that assigns each job to a technician and moves jobs when the day changes, usually on a drag-and-drop board or map. In field service tools the two are one feature set. Some vendors put more dispatch tools on higher plans: FieldEdge has Advanced Dispatching on Premier and Elite, Kickserv adds dispatch mapping on Run and Scale, and Service Fusion sells batch assign as an add-on.',
+  },
+  {
     question: 'Is there free field service scheduling software?',
     answer:
       'ServiceM8 has a $0 plan for one user and 30 jobs a month that includes scheduling, online booking, recurring jobs, on-my-way texts and auto routing. Most other tools start with a paid plan or a free trial. Our free field service software guide covers the other options.',
@@ -249,7 +257,7 @@ export default function FieldServiceSchedulingSoftwarePage() {
         <div className="mx-auto max-w-[1100px] px-5 py-16 md:px-10 md:py-20">
           <Breadcrumb items={crumbs} />
           <h1 className="mt-4 max-w-[860px] text-[34px] font-extrabold leading-[1.08] tracking-[-0.03em] text-white md:text-[46px]">
-            Field service scheduling software: <span className="text-orange-400">10 tools compared by plan</span>
+            Field service scheduling and dispatch software: <span className="text-orange-400">10 tools compared by plan</span>
           </h1>
           <p className="mt-5 max-w-[660px] text-[17px] leading-[1.6] text-slate-300 md:text-[19px]">
             Which plan includes the dispatch board, online booking, recurring jobs, on-my-way texts and
@@ -259,7 +267,7 @@ export default function FieldServiceSchedulingSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Every field service tool here has a drag-and-drop schedule. The differences are which plan
             adds online booking, recurring and multi-day jobs, on-my-way texts and technician GPS.{' '}
