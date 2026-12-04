@@ -157,6 +157,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/ai-field-service-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
   '/guides/technician-commission-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
   '/guides/flat-rate-pricing-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
+  '/guides/landscape-design-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/field-service-software-xero': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
   '/guides/what-is-field-service-management-software': { firstPublished: '2026-12-03', contentUpdated: '2026-12-03' },
 }
