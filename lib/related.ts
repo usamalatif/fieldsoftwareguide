@@ -75,6 +75,7 @@ const guideLabels: Record<string, string> = {
   'ai-field-service-software': 'AI features',
   'technician-commission-software': 'Technician commission',
   'flat-rate-pricing-software': 'Flat-rate price books',
+  'landscape-design-software': 'Landscape design software',
   'field-service-software-xero': 'Xero sync',
   'what-is-field-service-management-software': 'What is FSM software',
 }
@@ -239,7 +240,7 @@ const tradeGroups: { slugs: string[]; guides: string[] }[] = [
   {
     // Lawn, outdoor and seasonal routes
     slugs: ['landscaping', 'tree-care', 'irrigation', 'snow-removal', 'pool-service', 'pest-control', 'mosquito-control', 'gutter', 'holiday-lighting'],
-    guides: ['route-optimization-software', 'recurring-billing-software-for-service-businesses', 'online-booking-software-for-contractors', 'pesticide-application-record-software'],
+    guides: ['route-optimization-software', 'recurring-billing-software-for-service-businesses', 'online-booking-software-for-contractors', 'pesticide-application-record-software', 'landscape-design-software'],
   },
   {
     // Cleaning crews
