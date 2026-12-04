@@ -159,4 +159,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/flat-rate-pricing-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
   '/guides/field-service-software-xero': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
   '/guides/what-is-field-service-management-software': { firstPublished: '2026-12-03', contentUpdated: '2026-12-03' },
+  '/reviews/jobber': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
+  '/reviews/housecall-pro': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
+  '/reviews/servicetitan': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
 }
