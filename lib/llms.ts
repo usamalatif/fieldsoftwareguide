@@ -191,6 +191,9 @@ Every price we publish comes from the vendor's own current pricing page with the
 - [Flat Rate Pricing Software](${site.url}/guides/flat-rate-pricing-software): which tools include a flat-rate price book and on which plan, ready-made HVAC, plumbing and electrical content (Profit Rhino, Pricebook Pro, Price Book Pro), options and supplier price updates
 - [What Is Field Service Management Software](${site.url}/guides/what-is-field-service-management-software): what FSM software does from request to payment, core features, who uses it, FSM vs CRM and ERP, pricing models and published starting prices
 - [Field Service Software with Xero](${site.url}/guides/field-service-software-xero): what eight field service tools send to Xero and get back (invoices, payments, contacts, items, supplier bills), by plan; FieldPulse Xero is Australia and New Zealand only
+- [Jobber Review](${site.url}/reviews/jobber): Jobber plans, prices from $29 a month, add-ons, payment fees, billing terms, pros and cons, from Jobber's own pages
+- [Housecall Pro Review](${site.url}/reviews/housecall-pro): Housecall Pro plans from $59 a month, user limits, add-ons, payment fees, QuickBooks, pros and cons
+- [ServiceTitan Review](${site.url}/reviews/servicetitan): ServiceTitan packages (no published prices), contracts, onboarding, integrations, pros and cons
 - [Free FSM Software](${site.url}/free): what is actually free, verified on vendor sites
 - [QuickBooks Compatibility](${site.url}/quickbooks): which FSM tools sync with QuickBooks Online vs Desktop
 - [Field Service Software Pricing](${site.url}/pricing): published prices, 1 to 15 user costs, billing terms, add-ons and payment fees for six FSM platforms; which tools are quote-only

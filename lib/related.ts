@@ -183,6 +183,7 @@ function vendorBasics(vendor: string, skip: string): RelatedLink[] {
   const links: RelatedLink[] = [
     { href: `/pricing/${vendor}`, label: `${name(vendor)} pricing` },
     { href: `/compare/${vendor}-alternatives`, label: `${name(vendor)} alternatives` },
+    { href: `/reviews/${vendor}`, label: `${name(vendor)} review` },
   ]
   return links.filter((l) => l.href !== skip && isLive(l.href))
 }
@@ -201,7 +202,7 @@ export function relatedFor(path: string): RelatedGroup[] {
       .filter((g) => g.links.length > 0)
   }
 
-  if (section === 'pricing' && slug in vendorNames) {
+  if ((section === 'pricing' || section === 'reviews') && slug in vendorNames) {
     const links = [...vendorBasics(slug, path), ...headToHeads(slug, '')]
     return links.length ? [{ title: `${name(slug)} comparisons`, links }] : []
   }
