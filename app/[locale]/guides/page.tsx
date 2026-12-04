@@ -69,6 +69,12 @@ const guides = [
   { title: 'Field service software with Xero (2026)', desc: 'What each tool sends to Xero and gets back: invoices, payments, contacts, items and supplier bills, by plan.', href: '/guides/field-service-software-xero', tag: 'Xero' },
   { title: 'What is field service management software?', desc: 'How FSM software runs a job from request to payment, core features, who uses it, pricing models and published prices.', href: '/guides/what-is-field-service-management-software', tag: 'Basics' },
   { title: 'Landscape design software (2026)', desc: 'Realtime Landscaping, DynaScape, VizTerra, SketchUp and more: prices, platforms, estimating features and free options.', href: '/guides/landscape-design-software', tag: 'Landscaping' },
+  { title: 'HVAC load calculation software (2026)', desc: 'Manual J and commercial load tools: ACCA approved list, prices and platforms.', href: '/guides/hvac-load-calculation-software', tag: 'HVAC' },
+  { title: 'HVAC design software (2026)', desc: 'Duct design, equipment selection and drawings, with prices.', href: '/guides/hvac-design-software', tag: 'HVAC' },
+  { title: 'Electrical estimating software (2026)', desc: 'Takeoff, databases, labor units and price feeds for electrical bids.', href: '/guides/electrical-estimating-software', tag: 'Estimating' },
+  { title: 'Plumbing estimating software (2026)', desc: 'Bid takeoff tools and service price books for plumbers.', href: '/guides/plumbing-estimating-software', tag: 'Estimating' },
+  { title: 'Contractor accounting software (2026)', desc: 'QuickBooks, Foundation, Premier, Xero and FreshBooks for job costing and WIP.', href: '/guides/contractor-accounting-software', tag: 'Accounting' },
+  { title: 'Intuit Field Service Management', desc: 'What Intuit’s Corrigo-powered add-on does and how it connects to QuickBooks.', href: '/guides/intuit-field-service-management', tag: 'QuickBooks' },
   { title: 'HVAC software guide', desc: 'The highest-demand trade guide — real pricing and top picks.', href: '/by-industry/hvac', tag: 'Popular' },
 ]
 
