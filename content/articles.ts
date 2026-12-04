@@ -158,6 +158,8 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/technician-commission-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
   '/guides/flat-rate-pricing-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
   '/guides/landscape-design-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
+  '/guides/how-to-start-a-lawn-care-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
+  '/guides/field-service-technician': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/compare/buildops-vs-servicetitan': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/compare/jobber-vs-quickbooks': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/pricing/salesforce-field-service': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },

@@ -78,6 +78,8 @@ const guideLabels: Record<string, string> = {
   'technician-commission-software': 'Technician commission',
   'flat-rate-pricing-software': 'Flat-rate price books',
   'landscape-design-software': 'Landscape design software',
+  'how-to-start-a-lawn-care-business': 'Starting a lawn care business',
+  'field-service-technician': 'Field service technicians',
   'hvac-load-calculation-software': 'HVAC load calculation',
   'hvac-design-software': 'HVAC design software',
   'electrical-estimating-software': 'Electrical estimating',
@@ -118,6 +120,7 @@ const guideClusters: { title: string; slugs: string[] }[] = [
       'field-service-forms-and-checklists',
       'work-order-management-software',
       'contractor-photo-documentation-app',
+      'field-service-technician',
     ],
   },
   {
@@ -254,7 +257,7 @@ const tradeGroups: { slugs: string[]; guides: string[] }[] = [
   {
     // Lawn, outdoor and seasonal routes
     slugs: ['landscaping', 'tree-care', 'irrigation', 'snow-removal', 'pool-service', 'pest-control', 'mosquito-control', 'gutter', 'holiday-lighting'],
-    guides: ['route-optimization-software', 'recurring-billing-software-for-service-businesses', 'online-booking-software-for-contractors', 'pesticide-application-record-software', 'landscape-design-software'],
+    guides: ['route-optimization-software', 'recurring-billing-software-for-service-businesses', 'online-booking-software-for-contractors', 'pesticide-application-record-software', 'landscape-design-software', 'how-to-start-a-lawn-care-business'],
   },
   {
     // Cleaning crews
