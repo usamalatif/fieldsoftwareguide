@@ -171,6 +171,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/jobber-vs-quickbooks': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/pricing/salesforce-field-service': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/pricing/dynamics-365-field-service': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
+  '/guides/hvac-load-calculation': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/hvac-load-calculation-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/hvac-design-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/electrical-estimating-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },

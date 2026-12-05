@@ -4,8 +4,9 @@ import { articleDates } from '@/content/articles'
 
 /**
  * /guides/hvac-load-calculation-software: targets "hvac load calculation software" (DataForSEO US
- * 880/mo, KD 14 to 17), "hvac load calculation" (3,600, KD 17), "manual j load calculation" (480) and
- * "free hvac load calculation" (260); keyword research 2026-12-05.
+ * 880/mo, KD 14 to 17) and "free hvac load calculation" (260); keyword research 2026-12-05. The
+ * informational head term "hvac load calculation" (3,600, KD 17) and "manual j load calculation"
+ * (480) belong to /guides/hvac-load-calculation, which explains the method and links here for tools.
  *
  * Scope: Manual J and commercial load calculation. Duct design, equipment selection and drawings are
  * on /guides/hvac-design-software. Sources: ACCA's technical manuals and approved software pages and

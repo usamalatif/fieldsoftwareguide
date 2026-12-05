@@ -10,6 +10,10 @@ import { articleDates } from '@/content/articles'
  * "Field service technician" is a job title, not a BLS occupation, so pay and outlook come from the
  * BLS Occupational Outlook Handbook pages for the closest trades (2025 median pay, 2025 to 2035
  * projections), read 2026-12-05. The software section links into the site's own guides.
+ *
+ * 2026-12-05 (same day): retitled for salary queries, "field service technician salary" and "field
+ * service engineer salary" and variants (880/mo each, KD 0 to 2), with a salary section and FAQ built
+ * only from the BLS figures above. No new sources.
  */
 
 const PATH = '/guides/field-service-technician'
@@ -17,21 +21,21 @@ const { firstPublished, contentUpdated } = articleDates[PATH]
 
 const g: GuideData = {
   path: PATH,
-  title: 'What Is a Field Service Technician? Duties, Pay and Tools (2026)',
+  title: 'What Is a Field Service Technician? Salary, Duties and Tools (2026)',
   description:
-    'What a field service technician does, BLS median pay for HVAC, electrical, plumbing and repair trades, training, licenses and the apps technicians use daily.',
+    'Field service technician salary by trade from BLS 2025 median pay, plus what the job involves, training, licenses and the apps technicians use daily.',
   crumbs: [
     { name: 'Home', href: '/' },
     { name: 'Guides', href: '/guides' },
     { name: 'Field service technician', href: PATH },
   ],
   h1Lead: 'What is a field service technician?',
-  h1Tail: 'duties, pay, training and the software they use',
+  h1Tail: 'salary, duties, training and the software they use',
   heroLine:
     'What the job involves, what the closest trades earn and need, from the US Bureau of Labor Statistics, checked December 5, 2026, and how software shapes a technician’s day.',
   answer:
     'A field service technician installs, maintains and repairs equipment at the customer’s home or business instead of in a shop: heating and cooling systems, wiring, plumbing, appliances or other equipment. It is a job title rather than a single government occupation, so pay depends on the trade. In BLS figures for 2025, median pay was $61,010 a year for HVAC mechanics and installers, $63,190 for electricians, $63,800 for plumbers, $49,590 for general maintenance and repair workers and $74,490 for electrical and electronics installers and repairers. Many technicians get their jobs, customer history and payments through a field service mobile app.',
-  tableHeading: 'Pay, training and outlook for field service trades',
+  tableHeading: 'Salary, training and outlook for field service trades',
   tableNote:
     'From the BLS Occupational Outlook Handbook, checked December 5, 2026: median pay for 2025 and projected employment change for 2025 to 2035. Half of workers in each occupation earn more than the median and half earn less.',
   columns: [
@@ -54,6 +58,14 @@ const g: GuideData = {
       heading: 'What a field service technician does',
       paragraphs: [
         'The work happens at the customer’s site. The BLS descriptions of the closest trades list the core of the job: inspecting and testing systems and equipment, diagnosing problems with testing devices, repairing or replacing worn or defective parts, installing new systems, and recommending maintenance. Plumbers, BLS notes, also prepare cost estimates for clients, and general maintenance workers keep detailed records of their work. Most technicians also talk with the customer, explain the repair and its price, and collect payment before they leave.',
+      ],
+    },
+    {
+      id: 'salary',
+      heading: 'Field service technician salary',
+      paragraphs: [
+        'BLS does not publish pay for “field service technician” or “field service engineer” as an occupation, so the closest trades are the best guide. In 2025, median pay was $29.33 an hour ($61,010 a year) for HVAC mechanics and installers, $30.38 ($63,190) for electricians, $30.67 ($63,800) for plumbers, $23.84 ($49,590) for general maintenance and repair workers and $35.81 ($74,490) for electrical and electronics installers and repairers. Half of the workers in each occupation earn more than the median and half earn less.',
+        'A specific job’s pay also depends on the employer, the location and the technician’s experience, and some service companies pay commission on sales or extra for on-call work. Job ads titled “field service engineer” often cover complex technical or industrial equipment; for that kind of work, the electrical and electronics installers and repairers figure is the closest BLS comparison.',
       ],
     },
     {
@@ -101,6 +113,7 @@ const g: GuideData = {
   faqs: [
     { question: 'What does a field service technician do?', answer: 'A field service technician installs, maintains and repairs equipment at the customer’s site: inspecting and testing systems, diagnosing problems, replacing parts, recommending maintenance, explaining the work to the customer and recording it, usually in a mobile app.' },
     { question: 'How much does a field service technician make?', answer: 'It depends on the trade. BLS median pay for 2025 was $61,010 a year for HVAC mechanics and installers, $63,190 for electricians, $63,800 for plumbers, $49,590 for general maintenance and repair workers and $74,490 for electrical and electronics installers and repairers.' },
+    { question: 'What is the salary of a field service engineer?', answer: 'BLS does not track field service engineer as a separate occupation. Many field service engineer jobs involve complex technical or industrial equipment, and the closest BLS occupation, electrical and electronics installers and repairers, had a 2025 median pay of $74,490 a year ($35.81 an hour). Check the pay range in the job ad, since it varies by employer and location.' },
     { question: 'Do field service technicians need a license?', answer: 'It depends on the trade and the state. BLS says most states require electricians to be licensed, most states and some localities require plumbers to be licensed, and EPA requires nearly all HVAC technicians to be certified in refrigerant handling.' },
     { question: 'Is a field service engineer the same as a field service technician?', answer: 'The duties often overlap: both install and repair equipment on site. “Engineer” is more common in job ads for complex technical or industrial equipment. Check the duties and training in the job description rather than the title.' },
     { question: 'What apps do field service technicians use?', answer: 'Many use their company’s field service management app, which shows the day’s jobs, customer and equipment history, checklists, photos, quotes and payments. Our field service mobile app guide compares them.' },
