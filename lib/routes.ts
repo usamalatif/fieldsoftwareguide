@@ -183,6 +183,7 @@ export const staticRouteLastmod: Record<string, string> = {
   '/compare/jobber-vs-quickbooks': articleDates['/compare/jobber-vs-quickbooks'].contentUpdated,
   '/pricing/salesforce-field-service': articleDates['/pricing/salesforce-field-service'].contentUpdated,
   '/pricing/dynamics-365-field-service': articleDates['/pricing/dynamics-365-field-service'].contentUpdated,
+  '/guides/hvac-load-calculation': articleDates['/guides/hvac-load-calculation'].contentUpdated,
   '/guides/hvac-load-calculation-software': articleDates['/guides/hvac-load-calculation-software'].contentUpdated,
   '/guides/hvac-design-software': articleDates['/guides/hvac-design-software'].contentUpdated,
   '/guides/electrical-estimating-software': articleDates['/guides/electrical-estimating-software'].contentUpdated,
