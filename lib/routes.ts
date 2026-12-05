@@ -170,6 +170,8 @@ export const staticRouteLastmod: Record<string, string> = {
   '/guides/technician-commission-software': articleDates['/guides/technician-commission-software'].contentUpdated,
   '/guides/flat-rate-pricing-software': articleDates['/guides/flat-rate-pricing-software'].contentUpdated,
   '/guides/landscape-design-software': articleDates['/guides/landscape-design-software'].contentUpdated,
+  '/guides/how-to-start-a-lawn-care-business': articleDates['/guides/how-to-start-a-lawn-care-business'].contentUpdated,
+  '/guides/field-service-technician': articleDates['/guides/field-service-technician'].contentUpdated,
   '/compare/buildops-vs-servicetitan': articleDates['/compare/buildops-vs-servicetitan'].contentUpdated,
   '/compare/jobber-vs-quickbooks': articleDates['/compare/jobber-vs-quickbooks'].contentUpdated,
   '/pricing/salesforce-field-service': articleDates['/pricing/salesforce-field-service'].contentUpdated,
