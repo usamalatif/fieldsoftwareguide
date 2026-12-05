@@ -42,7 +42,7 @@ export function ArticleJsonLd({
         ...(datePublished ? { datePublished } : {}),
         ...(dateModified || datePublished ? { dateModified: dateModified ?? datePublished } : {}),
         author: authorName
-          ? { '@type': 'Person', name: authorName, url: authorUrl }
+          ? { '@type': 'Person', '@id': `${authorUrl}#person`, name: authorName, url: authorUrl }
           : { '@type': 'Organization', name: site.publisher, url: site.url },
         publisher: {
           '@type': 'Organization',
