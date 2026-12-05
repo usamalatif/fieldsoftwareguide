@@ -19,7 +19,8 @@ import { articleDates } from '@/content/articles'
  * promotions that ended 2026-12-04 are not used; where a vendor showed only a promotional price
  * (PRO Landscape+), no price is given. Not included because their pages could not be read: iScape
  * (TLS error), Land F/X (403), Home Designer (product page 404; edition scope unverified).
- * Nothing installed or tested.
+ * Nothing installed or tested. DynaScape prices are from its pricing page (regular prices); its home
+ * page showed different monthly figures on 2026-12-05, so the page tells readers to confirm.
  */
 
 const PATH = '/guides/landscape-design-software'
@@ -59,8 +60,8 @@ const tools: Tool[] = [
   },
   {
     name: 'DynaScape',
-    price: 'Creator $119, Design $158, Manage360 $219 a month',
-    model: 'Monthly subscription',
+    price: 'Creator $96 a month; Design $127 a month or $1,599 a year; Manage360 from $176 a month or $2,497 a year, plus onboarding',
+    model: 'Subscription, monthly or annual (Creator monthly only)',
     platforms: 'Creator is cloud based; desktop requirements not stated',
     design: 'Creator for sketching and design, Design for to-scale CAD drawings; Manage360 adds estimates, proposals, takeoffs, job costing, crew scheduling and QuickBooks',
     forWhom: 'Landscape architects, designers and contractors from solo to larger teams',
@@ -111,7 +112,7 @@ const faqs = [
   {
     question: 'What is the best landscape design software for contractors?',
     answer:
-      'It depends on how you sell work. For a one-time cost with photo imaging and a material list, Realtime Landscaping Architect is $599. For CAD drawings tied to estimates and QuickBooks, DynaScape pairs Design ($158 a month) with Manage360 ($219). For hardscape and deck 3D presentations, VizTerra is $97 a month or $84 on an annual membership.',
+      'It depends on how you sell work. For a one-time cost with photo imaging and a material list, Realtime Landscaping Architect is $599. For CAD drawings tied to estimates and QuickBooks, DynaScape pairs Design ($127 a month on its pricing page) with Manage360 (from $176 a month plus an onboarding fee). For hardscape and deck 3D presentations, VizTerra is $97 a month or $84 on an annual membership.',
   },
   {
     question: 'Is there free landscape design software?',
@@ -143,7 +144,8 @@ const faqs = [
 const sources = [
   { name: 'Realtime Landscaping (Idea Spectrum): editions and prices', url: 'https://www.ideaspectrum.com/', checked: '2026-12-05' },
   { name: 'Realtime Landscaping Architect: features and requirements', url: 'https://www.ideaspectrum.com/realtime-landscaping-architect/', checked: '2026-12-05' },
-  { name: 'DynaScape: products and monthly prices', url: 'https://www.dynascape.com/', checked: '2026-12-05' },
+  { name: 'DynaScape: products', url: 'https://www.dynascape.com/', checked: '2026-12-05' },
+  { name: 'DynaScape pricing', url: 'https://www.dynascape.com/pricing/', checked: '2026-12-05' },
   { name: 'Structure Studios: VizTerra, Pool Studio and Vip3D prices', url: 'https://www.structurestudios.com/', checked: '2026-12-05' },
   { name: 'SketchUp plans and pricing (USD)', url: 'https://sketchup.trimble.com/plans-and-pricing', checked: '2026-12-05' },
   { name: 'PRO Landscape+ (Drafix)', url: 'https://www.prolandscape.com/', checked: '2026-12-05' },
@@ -188,7 +190,7 @@ export default function LandscapeDesignSoftwarePage() {
             Landscape design software falls into three groups. <strong>One-time licenses</strong>:
             Realtime Landscaping costs $149, $279 or $599 with no subscription, and its Architect edition
             designs over a photo of the property and exports a material list. <strong>Contractor
-            subscriptions</strong>: DynaScape runs from $119 a month and links design to estimates and
+            subscriptions</strong>: DynaScape starts at $96 a month on its pricing page and links design to estimates and
             QuickBooks, and VizTerra is $97 a month, or $84 on an annual membership, for hardscape and deck
             3D designs. <strong>General 3D modelers</strong>: SketchUp Pro is $399 a year. Truly free
             professional tools are rare; most vendors offer a free trial instead.
@@ -252,8 +254,12 @@ export default function LandscapeDesignSoftwarePage() {
 
           <h2 id="dynascape">DynaScape</h2>
           <p>
-            DynaScape prices monthly: Creator, a cloud-based sketching and design tool, at $119; Design,
-            its CAD product, at $158; and Manage360, its business management product, at $219. Design
+            DynaScape’s pricing page lists Creator, a cloud-based sketching and design tool, at $96 a month
+            (monthly only, with a free trial); Design, its CAD product, at $127 a month or $1,599 a year; and
+            Manage360, its business management product, at $176 a month or $2,497 a year for the Sales and
+            Estimating package and $288 a month or $4,093 a year for all features, plus a one-time
+            onboarding fee of $629 or $1,259. The annual discount applies to the first year only. Its home page
+            showed different monthly figures when we checked, so confirm the current price with DynaScape. Design
             produces to-scale 2D drawings with figure and symbol libraries, and Sketch3D adds 3D visuals.
             Manage360 covers estimates and proposals, plant and material takeoffs, job cost tracking, crew
             scheduling, a crew tracking mobile app and a QuickBooks integration. It is the only tool here
