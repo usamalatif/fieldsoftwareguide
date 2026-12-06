@@ -7,6 +7,7 @@ import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
 import { OrganizationJsonLd, WebSiteJsonLd } from '@/components/JsonLd'
 import { CookieConsent } from '@/components/CookieConsent'
+import { SideRailAds } from '@/components/SideRailAds'
 import { locales, isLocale, localizePath, type Locale } from '@/lib/i18n/config'
 import { getDictionary } from '@/lib/i18n/dictionaries'
 
@@ -55,12 +56,16 @@ export default async function LocaleLayout({
         <OrganizationJsonLd />
         <WebSiteJsonLd />
         {site.adsenseClient && (
-          <Script
-            async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`}
-            crossOrigin="anonymous"
-            strategy="afterInteractive"
-          />
+          <>
+            <meta name="google-adsense-account" content={site.adsenseClient} />
+            {/* Plain script tag (not next/script) so it is in the server HTML that AdSense
+                checks, without the data-nscript attribute AdSense warns about. */}
+            <script
+              async
+              src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`}
+              crossOrigin="anonymous"
+            />
+          </>
         )}
         {site.gtmId && (
           <Script id="gtm-init" strategy="afterInteractive">
@@ -96,6 +101,7 @@ gtag('config', '${site.gaMeasurementId}');`}
         <Header locale={locale as Locale} dict={dict} />
         <main>{children}</main>
         <Footer locale={locale as Locale} dict={dict} />
+        <SideRailAds />
         <CookieConsent privacyHref={localizePath(locale as Locale, '/privacy')} />
       </body>
     </html>
