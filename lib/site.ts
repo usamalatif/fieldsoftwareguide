@@ -13,9 +13,9 @@ export const site = {
   // Author/E-E-A-T defaults (override per article where relevant)
   publisher: 'FieldSoftwareGuide',
   // ── Monetization ────────────────────────────────────────────────
-  // Replace with your real AdSense publisher ID once approved (ca-pub-XXXXXXXXXXXXXXXX).
-  // Leave as null to render NO ad markup (clean dev/preview, avoids policy issues pre-approval).
-  adsenseClient: null as string | null,
+  // AdSense publisher ID. Loads the AdSense script and the site ownership meta tag.
+  // Ad units still render nothing until their slot IDs are set.
+  adsenseClient: 'ca-pub-4766814704653956' as string | null,
   // AdSense display ad unit slot IDs (10 digits each) for the left and right side rails
   // (160 x 600). Null = the rail renders nothing.
   adSlots: {

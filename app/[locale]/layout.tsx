@@ -56,12 +56,16 @@ export default async function LocaleLayout({
         <OrganizationJsonLd />
         <WebSiteJsonLd />
         {site.adsenseClient && (
-          <Script
-            async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`}
-            crossOrigin="anonymous"
-            strategy="afterInteractive"
-          />
+          <>
+            <meta name="google-adsense-account" content={site.adsenseClient} />
+            {/* Plain script tag (not next/script) so it is in the server HTML that AdSense
+                checks, without the data-nscript attribute AdSense warns about. */}
+            <script
+              async
+              src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`}
+              crossOrigin="anonymous"
+            />
+          </>
         )}
         {site.gtmId && (
           <Script id="gtm-init" strategy="afterInteractive">
