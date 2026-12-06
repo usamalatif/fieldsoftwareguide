@@ -47,6 +47,8 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
               ['Contact', L('/contact')],
               ['Privacy', L('/privacy')],
               ['Terms', L('/terms')],
+              ['Disclaimer', L('/disclaimer')],
+              ['Cookie Policy', L('/cookie-policy')],
             ]}
           />
         </div>

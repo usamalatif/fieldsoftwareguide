@@ -210,6 +210,8 @@ export const staticRouteLastmod: Record<string, string> = {
   '/contact': '2026-07-08',
   '/privacy': '2026-07-08',
   '/terms': '2026-07-08',
+  '/disclaimer': '2026-12-07',
+  '/cookie-policy': '2026-12-07',
   '/how-we-review': '2026-10-22',
   '/author/usama-latif': '2026-10-22',
 }
