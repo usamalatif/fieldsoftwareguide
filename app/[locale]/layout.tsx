@@ -7,6 +7,7 @@ import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
 import { OrganizationJsonLd, WebSiteJsonLd } from '@/components/JsonLd'
 import { CookieConsent } from '@/components/CookieConsent'
+import { SideRailAds } from '@/components/SideRailAds'
 import { locales, isLocale, localizePath, type Locale } from '@/lib/i18n/config'
 import { getDictionary } from '@/lib/i18n/dictionaries'
 
@@ -96,6 +97,7 @@ gtag('config', '${site.gaMeasurementId}');`}
         <Header locale={locale as Locale} dict={dict} />
         <main>{children}</main>
         <Footer locale={locale as Locale} dict={dict} />
+        <SideRailAds />
         <CookieConsent privacyHref={localizePath(locale as Locale, '/privacy')} />
       </body>
     </html>
