@@ -70,11 +70,11 @@ const tools: Tool[] = [
   {
     name: 'Fergus',
     href: '/pricing/fergus',
-    clock: 'Timesheets on Essentials (from $31 a month); hours and breaks logged in the Fergus Go app',
+    clock: 'Timesheets on Essentials (from $28 a month); hours and breaks logged in the Fergus Go app',
     edits: 'Not documented',
     gps: 'Not documented',
     payroll: 'Not documented; Xero, QuickBooks and MYOB are on Essentials, but timesheet sync is not described',
-    seats: 'Timesheet users from $26 a month: log hours and breaks, view job cards, cannot upload photos or files',
+    seats: 'Timesheet users from $14 a month: log hours and breaks, view job cards, cannot upload photos or files',
   },
   {
     name: 'Jobber',
@@ -176,7 +176,7 @@ const faqs = [
   {
     question: 'Which field service app has a cheaper user type for staff who only log time?',
     answer:
-      'Fergus is the only tool we checked with a priced timesheet-only seat: timesheet users from $26 a month, who log hours and breaks in the Fergus Go app and can view job cards but cannot upload photos or files. GorillaDesk prices per route and makes crew users free, ServiceM8 gives unlimited users on paid plans, and Kickserv includes 5, 10 or 20 users in each plan.',
+      'Fergus is the only tool we checked with a priced timesheet-only seat: timesheet users from $14 a month, who log hours and breaks in the Fergus Go app and can view job cards but cannot upload photos or files. GorillaDesk prices per route and makes crew users free, ServiceM8 gives unlimited users on paid plans, and Kickserv includes 5, 10 or 20 users in each plan.',
   },
   {
     question: 'Do field service apps record GPS location when technicians clock in?',
@@ -201,7 +201,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'Fergus US pricing (Essentials, timesheets, timesheet users from $26)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (Essentials, timesheets, timesheet users from $14)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus help: timesheet user', url: 'https://help.fergus.com/en/articles/11387079-timesheet-user', checked: '2026-11-25' },
   { name: 'Jobber pricing (bands, time and expense tracking from Connect; Gusto from Connect and location-based time tracking on Grow read 2026-11-03)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-21' },
   { name: 'Jobber help: GPS waypoint tracking (select plans)', url: 'https://help.getjobber.com/en/articles/gps-waypoint-tracking/', checked: '2026-11-19' },
@@ -258,14 +258,14 @@ export default function ContractorTimeTrackingSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Most field service tools include a time clock, but on different plans: <strong>Fergus</strong>{' '}
             from Essentials, <strong>Jobber</strong> from Connect ($99 a month billed annually),{' '}
             <strong>Tradify</strong> on Pro, <strong>GorillaDesk</strong> on Pro and <strong>Kickserv</strong>{' '}
             from Start. <strong>FieldPulse</strong>, <strong>Housecall Pro</strong> and Jobber record GPS at
             clock-in, and <strong>ServiceM8</strong> uses GPS to suggest clock-off times. Only Fergus sells a
-            cheaper timesheet-only user, from $26 a month. <strong>ServiceTitan</strong> includes payroll in
+            cheaper timesheet-only user, from $14 a month. <strong>ServiceTitan</strong> includes payroll in
             Core, and Housecall Pro sells Payroll as an add-on without a published price.
           </p>
         </AnswerBlock>
@@ -389,7 +389,7 @@ export default function ContractorTimeTrackingSoftwarePage() {
           <h2 id="seats">Timesheet-only users and what they cost</h2>
           <p>
             <strong>Fergus</strong> is the only tool here that sells a cheaper seat for people who only log
-            time. A timesheet user, from $26 a month, tracks hours and breaks in the Fergus Go app and can view
+            time. A timesheet user, from $14 a month, tracks hours and breaks in the Fergus Go app and can view
             job cards, but cannot upload photos or files. Fergus does not publish a per-user amount for full
             users, so ask for a quote for your mix. See <Link href="/pricing/fergus" className={A}>Fergus pricing</Link>{' '}
             and our <Link href="/compare/fergus-alternatives" className={A}>Fergus alternatives</Link> comparison.
@@ -402,7 +402,7 @@ export default function ContractorTimeTrackingSoftwarePage() {
             <strong>Tradify</strong> charges per user, with no cheaper user type documented for either.
           </p>
           <p>
-            Fergus lists timesheet users &ldquo;from $26 a month&rdquo; but does not say whether that is per
+            Fergus lists timesheet users &ldquo;from $14 a month&rdquo; but does not say whether that is per
             timesheet user, so ask for a quote for your crew size. Pure arithmetic on published prices: five
             users on Tradify Pro cost 5 &times; $51 = $255 a month. On Jobber, Connect for five users is $149 a
             month billed annually.
@@ -419,7 +419,7 @@ export default function ContractorTimeTrackingSoftwarePage() {
 
           <h2 id="choose">How to choose</h2>
           <ul>
-            <li><strong>Many staff who only clock hours</strong>: Fergus timesheet users from $26 a month, or GorillaDesk with free crew users.</li>
+            <li><strong>Many staff who only clock hours</strong>: Fergus timesheet users from $14 a month, or GorillaDesk with free crew users.</li>
             <li><strong>Proof of where a tech clocked in</strong>: FieldPulse, Housecall Pro or Jobber.</li>
             <li><strong>Separate payroll hours from billable job time</strong>: ServiceM8, FieldPulse or Housecall Pro.</li>
             <li><strong>Payroll inside the same tool</strong>: ServiceTitan Core, or Housecall Pro&rsquo;s Payroll add-on.</li>
@@ -440,7 +440,7 @@ export default function ContractorTimeTrackingSoftwarePage() {
             If time tracking drives the choice, decide first whether you need GPS proof at clock-in, payroll in
             the same tool, or cheap seats for staff who only log hours. FieldPulse, Housecall Pro and Jobber
             document GPS at clock-in; ServiceTitan and Housecall Pro run payroll; Fergus sells timesheet users
-            from $26 a month. No tool we checked documents a formal approval step, so test that in a demo.
+            from $14 a month. No tool we checked documents a formal approval step, so test that in a demo.
           </CalloutBox>
           <RelatedPages path={PATH} />
           <AuthorBio />

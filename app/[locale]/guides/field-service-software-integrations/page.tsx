@@ -157,11 +157,11 @@ const tools: Tool[] = [
   },
   {
     name: 'Fergus',
-    accounting: 'Xero, QuickBooks (edition not stated) and MYOB from Essentials (from $31)',
+    accounting: 'Xero, QuickBooks (edition not stated) and MYOB from Essentials (from $28)',
     zapier: 'Yes; plan not stated',
     api: 'Public REST API; plan not stated',
     payments: 'Fergus Pay, on Stripe',
-    extra: 'Supplier integrations run manually on Essentials, automatically on Professional (from $44)',
+    extra: 'Supplier integrations run manually on Essentials, automatically on Professional (from $40)',
   },
   {
     name: 'GorillaDesk',
@@ -245,7 +245,7 @@ const sources = [
   { name: 'Synchroteam pricing (QuickBooks Online sync, free API and cloud connectors on both plans)', url: 'https://www.synchroteam.com/pricing.php', checked: '2026-11-28' },
   { name: 'Synchroteam feature list (Xero, QuickBooks Online and Sage connectors)', url: 'https://www.synchroteam.com/product-tour-feature-list.php', checked: '2026-11-28' },
   { name: 'Synchroteam payment processing (Stripe)', url: 'https://www.synchroteam.com/extension-payment-processing.php', checked: '2026-11-28' },
-  { name: 'Fergus US pricing (accounting on Essentials, supplier integrations by plan)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (accounting on Essentials, supplier integrations by plan)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus official information (Xero, QuickBooks, MYOB, Groundplan, Zapier, public REST API)', url: 'https://fergus.com/llm-info/', checked: '2026-12-03' },
   { name: 'Fergus help: business reporting (dashboard needs a Xero connection)', url: 'https://help.fergus.com/en/articles/10120857-business-reporting', checked: '2026-11-30' },
   { name: 'Fergus Pay', url: 'https://fergus.com/features/fergus-pay/', checked: '2026-11-25' },

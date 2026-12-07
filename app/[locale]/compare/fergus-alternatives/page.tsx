@@ -71,9 +71,9 @@ type Tool = {
 const tools: Tool[] = [
   {
     name: 'Fergus (for reference)',
-    price: 'Essentials from $31; Professional from $44; Enterprise quote for more than 10 staff',
+    price: 'Essentials from $28; Professional from $40; Enterprise quote for more than 10 staff',
     model: 'Pricing page says “per month”; terms say per user with a plan type base',
-    crew: 'Timesheet users from $26 a month; contractor users $2.50 a day they are scheduled or log time',
+    crew: 'Timesheet users from $14 a month; contractor users $2.50 a day they are scheduled or log time',
     purchasing: 'Professional: purchase orders, automatic supplier integrations (manual on Essentials), hazards and SWMS',
     accounting: 'Xero, QuickBooks and MYOB; QuickBooks edition not stated',
     terms: 'Monthly in arrears; no yearly plans; no lock-in; 14-day trial of Essentials, no card',
@@ -177,7 +177,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'Fergus US pricing (plans, user types, add-ons, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (plans, user types, add-ons, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus global pricing (contractor users $4 a day, for comparison only)', url: 'https://fergus.com/pricing/', checked: '2026-11-25' },
   { name: 'Fergus Terms of Service (per user basis, refunds, data)', url: 'https://fergus.com/terms-of-service/', checked: '2026-11-25' },
   { name: 'Fergus help: changing your Fergus plan (monthly in arrears)', url: 'https://help.fergus.com/en/articles/2292283-changing-your-fergus-plan', checked: '2026-11-25' },
@@ -238,10 +238,10 @@ export default function FergusAlternativesPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
-            Fergus lists Essentials from $31 and Professional from $44 a month, bills monthly in arrears with no
-            yearly plans, and adds timesheet users from $26 a month and contractor users at $2.50 a day.{' '}
+            Fergus lists Essentials from $28 and Professional from $40 a month, bills monthly in arrears with no
+            yearly plans, and adds timesheet users from $14 a month and contractor users at $2.50 a day.{' '}
             <strong>ServiceM8</strong> (from $29 for 50 jobs) and <strong>Service Fusion</strong> ($220 billed
             annually) have unlimited users instead. <strong>Tradify</strong> states a per-user price from $47.{' '}
             <strong>Jobber</strong> sells team-size bands from $29 billed annually, <strong>Kickserv</strong> covers
@@ -252,10 +252,10 @@ export default function FergusAlternativesPage() {
         <div className="prose-body mt-12">
           <h2 id="fergus">How Fergus charges, in short</h2>
           <p>
-            Fergus’s US pricing page shows Essentials from $31 and Professional from $44 “per month” without saying
+            Fergus’s US pricing page shows Essentials from $28 and Professional from $40 “per month” without saying
             per user, while its Terms of Service say fees are charged “on a per user basis with a plan type base”.
             Its help center says a full user is billed at a flat monthly rate. Two cheaper user types sit beside
-            full users: a <strong>timesheet user</strong> (from $26 a month) records hours and breaks in the Fergus
+            full users: a <strong>timesheet user</strong> (from $14 a month) records hours and breaks in the Fergus
             Go app and can view job cards, and a <strong>contractor user</strong> ($2.50 a day) is charged only on
             days they are scheduled or log time. Fergus’s global pricing page lists contractor users at $4 a day,
             so check the page for your country.

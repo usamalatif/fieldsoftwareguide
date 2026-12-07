@@ -121,7 +121,7 @@ const tools: Tool[] = [
   },
   {
     name: 'Fergus',
-    builtIn: 'Business, staff and financial reporting on Professional (from $44); dashboard shows gross profit, net profit, chargeable hours and material margins',
+    builtIn: 'Business, staff and financial reporting on Professional (from $40); dashboard shows gross profit, net profit, chargeable hours and material margins',
     custom: 'Not documented',
     staff: 'Staff reporting on Professional',
     money: 'Business Activity Report covers labour, materials, invoicing and payments',
@@ -233,7 +233,7 @@ const sources = [
   { name: 'Service Fusion pricing (reporting on all plans)', url: 'https://www.servicefusion.com/pricing', checked: '2026-11-24' },
   { name: 'Service Fusion Subscription Agreement (paid data export)', url: 'https://www.servicefusion.com/subscription-agreement', checked: '2026-11-26' },
   { name: 'Fergus help: business reporting', url: 'https://help.fergus.com/en/articles/10120857-business-reporting', checked: '2026-11-30' },
-  { name: 'Fergus US pricing (reporting on Professional)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (reporting on Professional)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Workiz reports feature page', url: 'https://www.workiz.com/features/reports/', checked: '2026-11-30' },
   { name: 'Workiz pricing plans (reports by plan)', url: 'https://www.workiz.com/pricing-plans/', checked: '2026-11-24' },
   { name: 'Tradify pricing (Plus: staff activity history, job service reports)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-11-25' },
@@ -285,7 +285,7 @@ export default function FieldServiceReportingSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Most tools here list some reporting on every plan, but custom reports usually sit on a higher one.{' '}
             <strong>Kickserv</strong> lists the longest set of named reports we found, including account aging, from
@@ -429,7 +429,7 @@ export default function FieldServiceReportingSoftwarePage() {
 
           <h3>Fergus</h3>
           <p>
-            Fergus lists business, staff and financial reporting on Professional, from $44 a month; it publishes
+            Fergus lists business, staff and financial reporting on Professional, from $40 a month; it publishes
             no per-user amount. Its help center describes a Business Performance Dashboard with gross profit, net
             profit, chargeable hours and material margins, a Business Overview Report and a Business Activity
             Report covering labour, materials, invoicing and payments. The dashboard and the overview report need

@@ -134,7 +134,7 @@ const tools: Tool[] = [
     photos: 'Files and photos on the job card, listed on Professional',
     extras: 'Forms with photo fields',
     companycam: 'Not documented in the sources we used',
-    price: 'Professional from $44 a month (US pricing page)',
+    price: 'Professional from $40 a month (US pricing page)',
   },
   {
     name: 'CompanyCam (separate photo app)',
@@ -204,7 +204,7 @@ const sources = [
   { name: 'Synchroteam pricing (Standard and Premium)', url: 'https://www.synchroteam.com/pricing.php', checked: '2026-11-28' },
   { name: 'Synchroteam reporting product tour (photos and signatures in job reports)', url: 'https://www.synchroteam.com/product-tour-reporting.php', checked: '2026-12-01' },
   { name: 'Service Fusion pricing (job photo uploads by plan)', url: 'https://www.servicefusion.com/pricing', checked: '2026-11-24' },
-  { name: 'Fergus US pricing (files and photos on Professional)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (files and photos on Professional)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
 ]
 
 const H2 = 'text-[26px] font-extrabold tracking-[-0.02em] text-slate-900 dark:text-white'
@@ -358,7 +358,7 @@ export default function ContractorPhotoDocumentationPage() {
             <strong>Synchroteam</strong> Standard ($39 per user a month billed annually) lists photos with
             annotation, and its job reports can include photos and signatures. <strong>Service Fusion</strong>{' '}
             includes job photo uploads from Plus ($339 a month billed annually, unlimited users) and sells them as
-            an add-on on Starter. <strong>Fergus</strong> lists files and photos on Professional (from $44 a month
+            an add-on on Starter. <strong>Fergus</strong> lists files and photos on Professional (from $40 a month
             on its US pricing page), and its forms have photo fields.
           </p>
 

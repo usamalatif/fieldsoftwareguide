@@ -176,7 +176,7 @@ const tools: Tool[] = [
   {
     name: 'Fergus',
     href: '/pricing/fergus',
-    subscription: 'Essentials from $31, Professional from $44 a month; no currency code printed',
+    subscription: 'Essentials from $31, Professional from $40 a month; no currency code printed',
     setup: 'FAQ: no setup fees; price table lists setup and training “From $0”',
     onboarding: 'Free 1-hour onboarding session',
     migration: 'Not documented',
@@ -255,7 +255,7 @@ const sources = [
   { name: 'GorillaDesk help: Stripe vs Square', url: 'https://intercom.help/gorilladesk/en/articles/5342695-stripe-vs-square', checked: '2026-11-25' },
   { name: 'Synchroteam pricing (free setup and training, data import)', url: 'https://www.synchroteam.com/pricing.php', checked: '2026-11-28' },
   { name: 'Synchroteam payment processing (no activation charge)', url: 'https://www.synchroteam.com/extension-payment-processing.php', checked: '2026-11-28' },
-  { name: 'Fergus US pricing (setup and training, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (setup and training, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus Pay (no setup fee, Tap to Pay)', url: 'https://fergus.com/features/fergus-pay/', checked: '2026-11-25' },
   { name: 'Housecall Pro pricing (dedicated onboarding on MAX)', url: 'https://www.housecallpro.com/pricing/', checked: '2026-11-19' },
   { name: 'Housecall Pro help: vehicle GPS tracking (Force)', url: 'https://help.housecallpro.com/en/articles/6060351-vehicle-gps-tracking-overview', checked: '2026-11-24' },

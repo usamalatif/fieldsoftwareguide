@@ -85,7 +85,7 @@ const tools: Tool[] = [
   },
   {
     name: 'Fergus',
-    model: 'Essentials from $31, Professional from $44 a month; terms say per user on a plan base; timesheet users from $26, contractors $2.50 a day',
+    model: 'Essentials from $31, Professional from $40 a month; terms say per user on a plan base; timesheet users from $26, contractors $2.50 a day',
     five: 'Not published as a total',
     accounting: 'Xero, MYOB and QuickBooks',
     cards: '2.95% + $0.30 (US page)',
@@ -175,7 +175,7 @@ const sources = [
   { name: 'ServiceM8 Pay (US card rates)', url: 'https://www.servicem8.com/us/servicem8-pay', checked: '2026-11-24' },
   { name: 'ServiceM8 help: card processing fees and payout speed', url: 'https://support.servicem8.com/help-center/servicem8-add-ons/servicem8-pay/servicem8-pay-card-processing-fees-payout-speed', checked: '2026-11-24' },
   { name: 'ServiceM8 help: connect to QuickBooks Online', url: 'https://support.servicem8.com/help-center/servicem8-add-ons/quickbooks/how-do-i-connect-servicem8-to-quickbooks-online', checked: '2026-11-24' },
-  { name: 'Fergus US pricing (plans, user types, card fee, trial)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (plans, user types, card fee, trial)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus Terms of Service (per user basis, no refunds)', url: 'https://fergus.com/terms-of-service/', checked: '2026-11-25' },
   { name: 'Fergus help: changing your Fergus plan (monthly in arrears)', url: 'https://help.fergus.com/en/articles/2292283-changing-your-fergus-plan', checked: '2026-11-25' },
   { name: 'Fergus help: contractors in Fergus', url: 'https://help.fergus.com/en/articles/3617164-contractors-in-fergus', checked: '2026-11-25' },
@@ -227,14 +227,14 @@ export default function TradifyAlternativesPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Tradify charges <strong>per user</strong>: $47, $51 or $61 a month for each person, so five users on
             Pro cost $255. <strong>ServiceM8</strong> charges by jobs instead, with unlimited users on paid plans
             from $29. <strong>Kickserv</strong> includes 5 users for $60, and <strong>Service Fusion</strong> has
             unlimited users from $220 billed annually. <strong>Jobber</strong> sells user bands, such as Grow at
             $229 billed annually for five. <strong>Fergus</strong> also charges per user but adds timesheet seats
-            from $26 and contractor seats at $2.50 a day. Tradify lets you cancel at any time but does not refund
+            from $14 and contractor seats at $2.50 a day. Tradify lets you cancel at any time but does not refund
             charges already billed.
           </p>
         </AnswerBlock>
@@ -350,8 +350,8 @@ export default function TradifyAlternativesPage() {
           <h3>Fergus</h3>
           <p>
             <strong>What differs:</strong> Fergus also charges per user, but its US page lists timesheet users from
-            $26 a month and contractor users at $2.50 for each day they are scheduled or log time. Essentials starts
-            from $31 and Professional from $44 a month, with no setup fee and monthly billing in arrears.{' '}
+            $14 a month and contractor users at $2.50 for each day they are scheduled or log time. Essentials starts
+            from $28 and Professional from $40 a month, with no setup fee and monthly billing in arrears.{' '}
             <strong>Watch for:</strong> the pricing page does not label its prices per user, phone support is on
             Professional only, and fees are not refunded on termination. Like Tradify, it contracts through a New
             Zealand company. See <Link href="/pricing/fergus" className={A}>Fergus pricing</Link> and{' '}

@@ -36,7 +36,7 @@ const { firstPublished, contentUpdated } = articleDates[PATH]
 
 const TITLE = 'ServiceM8 vs Fergus (2026): Job Limits vs Seats and Day Rates'
 const DESCRIPTION =
-  'ServiceM8 bills by jobs a month with unlimited users from $29. Fergus starts at $31 and bills per user, with $2.50 contractor days. Compare crew fit and terms.'
+  'ServiceM8 bills by jobs a month with unlimited users from $29. Fergus starts at $28 and bills per user, with $2.50 contractor days. Compare crew fit and terms.'
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -56,9 +56,9 @@ const crumbs = [
 
 const rows: { feature: string; sm8: string; fergus: string }[] = [
   { feature: 'What you pay for', sm8: 'Jobs created each month; unlimited users on every paid plan; help center says no per-user fees', fergus: 'People: terms say fees are charged “on a per user basis with a plan type base”; the pricing page says only “per month”' },
-  { feature: 'Entry price', sm8: 'Free plan for one user and 30 jobs; Starter $29 a month for 50 jobs', fergus: 'Essentials from $31 a month (US page); no free plan' },
-  { feature: 'Higher tiers', sm8: 'Growing $79 (150 jobs), Premium $149 (500 jobs), Premium Plus $349 (1,500+ jobs, then 20¢ a job)', fergus: 'Professional from $44 a month; Enterprise custom quote for more than 10 staff' },
-  { feature: 'Part-time and subcontracted workers', sm8: 'No separate user types documented; anyone can be added on paid plans, but every job they work counts toward the allowance', fergus: 'Timesheet users from $26 a month; contractor users $2.50 a day, charged only on days scheduled or logging time (global page: $4)' },
+  { feature: 'Entry price', sm8: 'Free plan for one user and 30 jobs; Starter $29 a month for 50 jobs', fergus: 'Essentials from $28 a month (US page); no free plan' },
+  { feature: 'Higher tiers', sm8: 'Growing $79 (150 jobs), Premium $149 (500 jobs), Premium Plus $349 (1,500+ jobs, then 20¢ a job)', fergus: 'Professional from $40 a month; Enterprise custom quote for more than 10 staff' },
+  { feature: 'Part-time and subcontracted workers', sm8: 'No separate user types documented; anyone can be added on paid plans, but every job they work counts toward the allowance', fergus: 'Timesheet users from $14 a month; contractor users $2.50 a day, charged only on days scheduled or logging time (global page: $4)' },
   { feature: 'Team size the vendor names', sm8: 'Built for sole traders up to 20 staff', fergus: 'Sole traders through to 30+ staff; Enterprise plan above 10 staff' },
   { feature: 'Billing cycle', sm8: 'Monthly prices only; no annual option listed', fergus: 'Monthly, billed in arrears; FAQ says no yearly plans' },
   { feature: 'Trial and setup', sm8: '14-day trial plus the permanent free plan; help center says no setup fees', fergus: '14-day trial of Essentials, no credit card; setup from $0 with a free 1-hour onboarding session' },
@@ -75,12 +75,12 @@ const faqs = [
   {
     question: 'Is ServiceM8 cheaper than Fergus?',
     answer:
-      'It depends on your headcount and your job count, and only ServiceM8 publishes enough to work out a full team price. ServiceM8 charges by jobs a month with unlimited users on paid plans: $29 for 50 jobs, $79 for 150, $149 for 500. Fergus lists Essentials from $31 and Professional from $44 a month, and its terms say fees are per user, but it does not publish the per-user amount. Ask Fergus to quote your exact team before comparing.',
+      'It depends on your headcount and your job count, and only ServiceM8 publishes enough to work out a full team price. ServiceM8 charges by jobs a month with unlimited users on paid plans: $29 for 50 jobs, $79 for 150, $149 for 500. Fergus lists Essentials from $28 and Professional from $40 a month, and its terms say fees are per user, but it does not publish the per-user amount. Ask Fergus to quote your exact team before comparing.',
   },
   {
     question: 'Does Fergus charge per user?',
     answer:
-      'Its Terms of Service say fees are charged “on a per user basis with a plan type base”, and its help center says a full user is billed at a flat monthly rate. The US pricing page itself says only “from $31 per month” and “from $44 per month”. ServiceM8 says it has no per-user fees.',
+      'Its Terms of Service say fees are charged “on a per user basis with a plan type base”, and its help center says a full user is billed at a flat monthly rate. The US pricing page itself says only “from $28 per month” and “from $40 per month”. ServiceM8 says it has no per-user fees.',
   },
   {
     question: 'How do subcontractors affect the price of each?',
@@ -114,7 +114,7 @@ const sources = [
   { name: 'ServiceM8 help: connect to QuickBooks Online', url: 'https://support.servicem8.com/help-center/servicem8-add-ons/quickbooks/how-do-i-connect-servicem8-to-quickbooks-online', checked: '2026-11-24' },
   { name: 'ServiceM8 help: offline use', url: 'https://support.servicem8.com/questions/mobile/does-servicem8-work-offline-without-mobile-coverage-or-internet', checked: '2026-11-24' },
   { name: 'ServiceM8 Terms of Service (termination, data, Australian law)', url: 'https://www.servicem8.com/us/terms-of-service', checked: '2026-11-24' },
-  { name: 'Fergus US pricing (plans, add-ons, user types, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (plans, add-ons, user types, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus global pricing (non-US contractor rate, for comparison only)', url: 'https://fergus.com/pricing/', checked: '2026-11-25' },
   { name: 'Fergus Terms of Service (per-user fees, termination, refunds, governing law)', url: 'https://fergus.com/terms-of-service/', checked: '2026-11-25' },
   { name: 'Fergus help: changing your Fergus plan (billing in arrears)', url: 'https://help.fergus.com/en/articles/2292283-changing-your-fergus-plan', checked: '2026-11-25' },
@@ -157,13 +157,13 @@ export default function ServiceM8VsFergusPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             <strong>ServiceM8</strong> charges by how many jobs you create each month and lets any number of
             people use its paid plans: free for one user and 30 jobs, $29 for 50, $79 for 150 and $149 for 500.{' '}
-            <strong>Fergus</strong> charges by who uses it: its US page lists Essentials from $31 and
-            Professional from $44 a month, its terms say fees are per user, and it adds cheaper seats for
-            timesheet-only staff (from $26 a month) and subcontractors ($2.50 a day they work). ServiceM8 suits
+            <strong>Fergus</strong> charges by who uses it: its US page lists Essentials from $28 and
+            Professional from $40 a month, its terms say fees are per user, and it adds cheaper seats for
+            timesheet-only staff (from $14 a month) and subcontractors ($2.50 a day they work). ServiceM8 suits
             crews whose headcount is high relative to job count. Fergus suits trade firms that bring in
             subcontractors for some days and want purchase orders, supplier links and safety paperwork. Both
             are month to month.
@@ -211,8 +211,8 @@ export default function ServiceM8VsFergusPage() {
             in our <Link href="/pricing/servicem8" className={A}>ServiceM8 pricing</Link> guide.
           </p>
           <p>
-            Fergus sets the price by people. Its US pricing page shows Essentials from $31 and Professional
-            from $44 “per month” without saying per user, but its Terms of Service say fees are charged “on a
+            Fergus sets the price by people. Its US pricing page shows Essentials from $28 and Professional
+            from $40 “per month” without saying per user, but its Terms of Service say fees are charged “on a
             per user basis with a plan type base”, and its help center says a full user is billed at a flat
             monthly rate whatever their activity. Fergus does not publish the amount for each extra full user,
             so we have not priced a sample team. Its help center calls the entry plan Basic rather than
@@ -230,7 +230,7 @@ export default function ServiceM8VsFergusPage() {
           </p>
           <p>
             Fergus gives a lower price to people who do not need the full product. A{' '}
-            <strong>timesheet user</strong>, from $26 a month, tracks hours and breaks in the Fergus Go app and
+            <strong>timesheet user</strong>, from $14 a month, tracks hours and breaks in the Fergus Go app and
             can view job cards but cannot upload photos or files. A <strong>contractor user</strong> costs
             $2.50 a day on the US page ($4 on the global page) and is charged only on days they are scheduled
             or log time, once a day at most. So a subcontractor scheduled on 8 days in a month costs 8 × $2.50
@@ -315,7 +315,7 @@ export default function ServiceM8VsFergusPage() {
             <li><strong>Solo, fewer than 30 jobs a month:</strong> ServiceM8 Free; Fergus has no free plan.</li>
             <li><strong>Several full-time techs on a modest job count:</strong> ServiceM8, since extra users cost nothing on paid plans.</li>
             <li><strong>Subcontractors who work some days a month:</strong> Fergus, with contractor users billed only on days they work.</li>
-            <li><strong>Staff who only need to clock hours:</strong> Fergus timesheet users, from $26 a month.</li>
+            <li><strong>Staff who only need to clock hours:</strong> Fergus timesheet users, from $14 a month.</li>
             <li><strong>Purchase orders, supplier links and safety documents:</strong> Fergus Professional.</li>
             <li><strong>Routing, offline use or a business phone system documented up front:</strong> ServiceM8.</li>
             <li><strong>More than 20 staff:</strong> ServiceM8 says it is built for up to 20; Fergus offers a custom Enterprise plan.</li>

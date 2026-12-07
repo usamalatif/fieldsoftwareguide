@@ -99,8 +99,8 @@ const tools: Tool[] = [
   },
   {
     name: 'Fergus',
-    plan: 'Cost report per job; plan not stated. Professional from $44 a month adds purchase orders',
-    labor: 'Timesheets on Essentials (from $31 a month)',
+    plan: 'Cost report per job; plan not stated. Professional from $40 a month adds purchase orders',
+    labor: 'Timesheets on Essentials (from $28 a month)',
     materials: 'Materials and price books on Essentials; each cost line shows unit cost, total and markup',
     bills: 'Supplier integrations manual on Essentials, automatic on Professional',
     profit: 'Business, staff and financial reporting on Professional',
@@ -205,7 +205,7 @@ const sources = [
   { name: 'Housecall Pro help: job costing reports', url: 'https://help.housecallpro.com/en/articles/6596631-job-costing-reports', checked: '2026-10-27' },
   { name: 'Tradify pricing (costing and bill tracking on Pro; SmartRead for Bills and purchase orders on Plus)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Tradify job costing software', url: 'https://www.tradifyhq.com/features/job-costing-software', checked: '2026-11-26' },
-  { name: 'Fergus US pricing (plans, purchase orders, supplier integrations, reporting)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (plans, purchase orders, supplier integrations, reporting)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus help: cost report', url: 'https://help.fergus.com/en/articles/11511783-cost-report', checked: '2026-11-26' },
   { name: 'Service Fusion pricing (job costing from Plus)', url: 'https://www.servicefusion.com/pricing', checked: '2026-11-24' },
   { name: 'Service Fusion help: enabling, using and managing job costing', url: 'https://servicefusion.zendesk.com/hc/en-us/articles/360059357651-Job-Costing', checked: '2026-11-26' },
@@ -253,7 +253,7 @@ export default function JobCostingSoftwareForContractorsPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Job costing is rarely on the entry plan. Among published prices, <strong>Housecall Pro</strong>{' '}
             lists it on Basic ($59 a month billed annually, 1 user), <strong>Tradify</strong> on Pro ($51 per
@@ -366,8 +366,8 @@ export default function JobCostingSoftwareForContractorsPage() {
           <h3>Fergus</h3>
           <p>
             Every Fergus job card has a cost report listing each cost with its type, unit cost, total, markup and
-            status; the help article names no plan. Essentials (from $31 a month) includes timesheets, materials
-            and price books, with supplier integrations run manually. Professional (from $44 a month) adds
+            status; the help article names no plan. Essentials (from $28 a month) includes timesheets, materials
+            and price books, with supplier integrations run manually. Professional (from $40 a month) adds
             purchase orders, automatic supplier integrations and business, staff and financial reporting. Fergus
             does not publish a per-user amount. See <Link href="/pricing/fergus" className={A}>Fergus pricing</Link>.
           </p>

@@ -135,7 +135,7 @@ const tools: Tool[] = [
     book: 'Price books on Essentials',
     content: 'None; upload supplier price books by CSV or receive them by a supplier email feed',
     options: 'CSV needs product code, name and cost price (sell price optional); Professional adds automatic supplier integrations',
-    plan: 'Essentials from $31, Professional from $44 a month (US pricing page)',
+    plan: 'Essentials from $31, Professional from $40 a month (US pricing page)',
   },
   {
     name: 'Jobber',
@@ -200,7 +200,7 @@ const sources = [
   { name: 'FieldPulse pricing (seat-based quote)', url: 'https://www.fieldpulse.com/pricing', checked: '2026-12-02' },
   { name: 'Fergus help: automated price books', url: 'https://help.fergus.com/en/articles/10198235-automated-price-books', checked: '2026-12-02' },
   { name: 'Fergus help: upload a custom CSV price book', url: 'https://help.fergus.com/en/articles/10172627-upload-a-custom-csv-price-book', checked: '2026-12-02' },
-  { name: 'Fergus US pricing (price books on Essentials, supplier integrations on Professional)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (price books on Essentials, supplier integrations on Professional)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'ServiceM8 US pricing (quote options, bundles, supplier invoice import, markup billing)', url: 'https://www.servicem8.com/us/pricing', checked: '2026-12-02' },
   { name: 'Housecall Pro pricing (price book, flat rate, sales proposal tool)', url: 'https://www.housecallpro.com/pricing/', checked: '2026-11-19' },
   { name: 'Housecall Pro help: Profit Rhino overview', url: 'https://help.housecallpro.com/en/articles/8754493-profit-rhino-overview', checked: '2026-11-20' },
