@@ -13,7 +13,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/pricing': { firstPublished: '2026-11-10', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
   '/pricing/housecall-pro': { firstPublished: '2026-10-26', contentUpdated: '2026-11-19' },
   '/pricing/jobber': { firstPublished: '2026-11-03', contentUpdated: '2026-11-03' },
-  '/compare/fieldpulse-alternatives': { firstPublished: '2026-11-11', contentUpdated: '2026-11-21' },
+  '/compare/fieldpulse-alternatives': { firstPublished: '2026-11-11', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
   '/guides/refrigerant-tracking-software': { firstPublished: '2026-11-18', contentUpdated: '2026-11-18' },
   '/compare/housecall-pro-vs-servicetitan': { firstPublished: '2026-11-18', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
   '/guides/hvac-dispatch-software': { firstPublished: '2026-11-19', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
@@ -23,7 +23,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/field-service-quoting-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
   '/guides/hvac-maintenance-agreement-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
   '/guides/open-source-field-service-software': { firstPublished: '2026-11-21', contentUpdated: '2026-11-21' },
-  '/compare/fieldedge-alternatives': { firstPublished: '2026-11-21', contentUpdated: '2026-11-28' },
+  '/compare/fieldedge-alternatives': { firstPublished: '2026-11-21', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
   '/compare/servicetitan-alternatives': { firstPublished: '2026-11-21', contentUpdated: '2026-11-28' },
   '/compare/jobber-alternatives': { firstPublished: '2026-11-21', contentUpdated: '2026-11-28' },
   '/compare/housecall-pro-alternatives': { firstPublished: '2026-11-21', contentUpdated: '2026-11-28' },
