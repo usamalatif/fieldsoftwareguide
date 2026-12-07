@@ -64,7 +64,7 @@ export const hvac: Industry = {
         ],
         limitations: [
           'Per-technician pricing is quote-only, and Dispatch Pro, Scheduling Pro, Fleet Pro and Pricebook Pro are sold as separate Pro products.',
-          'ServiceTitan’s own HVAC page says a 1–2 truck operation just starting out may be better served by a lighter, cheaper tool.',
+          'ServiceTitan’s own HVAC page says a 1 to 2 truck operation just starting out may be better served by a lighter, cheaper tool.',
         ],
       },
     },
@@ -138,7 +138,7 @@ export const hvac: Industry = {
 
   bySize: [
     { size: 'Solo HVAC technician', pick: 'Jobber Core ($29/mo)', why: 'Lowest published entry price. QuickBooks sync starts on the higher Connect plan, so budget more if you need it.' },
-    { size: 'Small shop, 2–5 users', pick: 'Housecall Pro Essentials ($149/mo, up to 5 users)', why: 'Includes QuickBooks Online sync. Housecall Pro also supports QuickBooks Desktop; confirm which plan includes it. Its HVAC package lists Essentials at $299 for 5 users, so ask which price applies.' },
+    { size: 'Small shop, 2 to 5 users', pick: 'Housecall Pro Essentials ($149/mo, up to 5 users)', why: 'Includes QuickBooks Online sync. Housecall Pro also supports QuickBooks Desktop; confirm which plan includes it. Its HVAC package lists Essentials at $299 for 5 users, so ask which price applies.' },
     { size: 'Growing shop, up to 8 users', pick: 'Housecall Pro MAX ($299/mo, up to 8 users)', why: 'Housecall Pro’s largest published plan; extra users are $35/mo each. For bigger teams, Jobber publishes 10- and 15-user prices, up to $529/mo for Plus with 15 users (annual billing).' },
     { size: 'Mid-size, multiple crews', pick: 'Workiz or FieldPulse (custom quote)', why: 'Neither publishes a price. Get quotes for your technician count and compare them with Housecall Pro MAX.' },
     { size: 'Commercial or high-volume', pick: 'ServiceTitan (custom quote)', why: 'Built for larger commercial and high-volume residential operations; expect a sales-led demo and quote.' },
