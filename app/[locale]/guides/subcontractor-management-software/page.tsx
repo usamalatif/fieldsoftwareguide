@@ -75,7 +75,7 @@ const tools: Tool[] = [
     seat: 'Contractor user: $2.50 a day on the US page ($4 on the global page), charged only on days they are scheduled or log time, at most once a day',
     access: 'Cannot use certificates, sign offs, customer invoices or supplier invoices',
     sending: 'Scheduled in your account; each scheduled day is a billed day',
-    timePay: 'Contractors log time in Fergus; timesheet-only users from $26 a month. Paying subs not documented',
+    timePay: 'Contractors log time in Fergus; timesheet-only users from $14 a month. Paying subs not documented',
   },
   {
     name: 'Commusoft',
@@ -184,7 +184,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'Fergus US pricing (contractor users $2.50 a day, timesheet users)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (contractor users $2.50 a day, timesheet users)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus global pricing (contractor users $4 a day, for comparison only)', url: 'https://fergus.com/pricing/', checked: '2026-11-25' },
   { name: 'Fergus help: contractors in Fergus', url: 'https://help.fergus.com/en/articles/3617164-contractors-in-fergus', checked: '2026-11-25' },
   { name: 'Fergus help: timesheet user', url: 'https://help.fergus.com/en/articles/11387079-timesheet-user', checked: '2026-11-25' },
@@ -237,7 +237,7 @@ export default function SubcontractorManagementSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Six tools document a way to work with subcontractors. <strong>Fergus</strong> charges contractor
             users $2.50 a day, only on days they are scheduled or log time, and <strong>Commusoft</strong> sells
@@ -392,7 +392,7 @@ export default function SubcontractorManagementSoftwarePage() {
             None of the nine tools documents paying a subcontractor from inside the software. ServiceM8&rsquo;s
             help center notes that your business becomes the client in the sub&rsquo;s account and asks whether
             the sub will invoice you while you invoice your customer separately. For hours, Fergus contractors log
-            time (and timesheet-only users start at $26 a month), Tradify Pro includes timesheets and bill
+            time (and timesheet-only users start at $14 a month), Tradify Pro includes timesheets and bill
             tracking, ServiceTrade Premium has service timecards, GorillaDesk Pro has time clocking and
             commissions, and Kickserv has time and expense tracking from Start. These are documented for your
             users; whether they suit subs depends on the seat type above.

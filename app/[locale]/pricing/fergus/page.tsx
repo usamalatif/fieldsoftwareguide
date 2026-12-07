@@ -10,6 +10,10 @@ import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
 import { articleDates } from '@/content/articles'
 
 /**
+ * 2026-12-07 price check: the US pricing page now lists Essentials from $28 (was $31), Professional
+ * from $40 (was $44) and timesheet users from $14 (was $26); updated here and on every page that
+ * repeats them. Other US figures unchanged.
+ *
  * /pricing/fergus: targets "fergus pricing" and "fergus software cost". No GSC data for this topic yet.
  *
  * Every figure was checked on 2026-11-25 on Fergus's US pricing page, global pricing page, Fergus Pay
@@ -32,7 +36,7 @@ const { firstPublished, contentUpdated } = articleDates[PATH]
 
 const TITLE = 'Fergus Pricing (2026): Plans, User Types, Fees & Terms'
 const DESCRIPTION =
-  'Fergus pricing for 2026: US Essentials from $31 and Professional from $44 a month, timesheet and contractor users, add-ons, card fees and cancellation terms.'
+  'Fergus pricing for 2026: US Essentials from $28 and Professional from $40 a month, timesheet and contractor users, add-ons, card fees and cancellation terms.'
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -50,13 +54,13 @@ const crumbs = [
 ]
 
 const plans: { plan: string; price: string; support: string; adds: string; highlight?: boolean }[] = [
-  { plan: 'Essentials', price: 'From $31', support: 'Email and chat', adds: 'Quoting and estimating, price books, job cards, timesheets, calendar, materials, recurring jobs, mobile app, invoicing, payments, Xero, QuickBooks and MYOB; supplier integrations run manually' },
-  { plan: 'Professional (Pro)', price: 'From $44', support: 'Phone, email and chat', adds: 'Checklists, forms, files and photos, tiered pricing, purchase orders, hazards and SWMS, business, staff and financial reporting; supplier integrations run automatically' },
+  { plan: 'Essentials', price: 'From $28', support: 'Email and chat', adds: 'Quoting and estimating, price books, job cards, timesheets, calendar, materials, recurring jobs, mobile app, invoicing, payments, Xero, QuickBooks and MYOB; supplier integrations run manually' },
+  { plan: 'Professional (Pro)', price: 'From $40', support: 'Phone, email and chat', adds: 'Checklists, forms, files and photos, tiered pricing, purchase orders, hazards and SWMS, business, staff and financial reporting; supplier integrations run automatically' },
   { plan: 'Enterprise', price: 'Not published', support: 'Not published', adds: 'Custom plan for businesses with more than 10 staff; contact sales' },
 ]
 
 const extras: { item: string; price: string; detail: string }[] = [
-  { item: 'Timesheet users', price: 'From $26 a month', detail: 'Track hours and breaks in the Fergus Go app; view job cards but cannot upload photos or files' },
+  { item: 'Timesheet users', price: 'From $14 a month', detail: 'Track hours and breaks in the Fergus Go app; view job cards but cannot upload photos or files' },
   { item: 'Contractor users', price: '$2.50 per user a day', detail: 'Charged only on days they are scheduled or log time, at most once a day; no certificates, sign offs or invoicing' },
   { item: 'Certificates', price: '$30 (1 to 9 staff), $80 (10+ staff)', detail: 'Billing period not labelled on the pricing page' },
   { item: 'SMS alerts and reminders', price: '$15 for 100 texts', detail: 'Listed for both plans' },
@@ -68,7 +72,7 @@ const faqs = [
   {
     question: 'How much does Fergus cost?',
     answer:
-      'Fergus’s US pricing page lists Essentials from $31 a month and Professional from $44 a month. Enterprise, for businesses with more than 10 staff, is a custom quote. Timesheet users start at $26 a month and contractor users cost $2.50 a day. There is no annual plan.',
+      'Fergus’s US pricing page lists Essentials from $28 a month and Professional from $40 a month. Enterprise, for businesses with more than 10 staff, is a custom quote. Timesheet users start at $14 a month and contractor users cost $2.50 a day. There is no annual plan.',
   },
   {
     question: 'Is Fergus priced per user?',
@@ -98,7 +102,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'Fergus US pricing (plans, add-ons, user types, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (plans, add-ons, user types, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus global pricing (non-US prices, for comparison only)', url: 'https://fergus.com/pricing/', checked: '2026-11-25' },
   { name: 'Fergus Terms of Service', url: 'https://fergus.com/terms-of-service/', checked: '2026-11-25' },
   { name: 'Fergus help: changing your Fergus plan', url: 'https://help.fergus.com/en/articles/2292283-changing-your-fergus-plan', checked: '2026-11-25' },
@@ -141,18 +145,18 @@ export default function FergusPricingPage() {
           </h1>
           <p className="mt-5 max-w-[660px] text-[17px] leading-[1.6] text-slate-300 md:text-[19px]">
             Every US plan, user type, add-on, payment fee and term, taken from Fergus&rsquo;s own pricing page,
-            help center and terms on November 25, 2026.
+            help center and terms. US prices last checked on December 7, 2026.
           </p>
         </div>
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
-            Fergus&rsquo;s US pricing page lists <strong>Essentials from $31 a month</strong> and{' '}
-            <strong>Professional from $44 a month</strong>, with a custom <strong>Enterprise</strong> plan for
+            Fergus&rsquo;s US pricing page lists <strong>Essentials from $28 a month</strong> and{' '}
+            <strong>Professional from $40 a month</strong>, with a custom <strong>Enterprise</strong> plan for
             businesses with more than 10 staff. Its terms say fees are charged per user on top of a plan type.
-            Timesheet-only users start at <strong>$26 a month</strong> and contractor users cost{' '}
+            Timesheet-only users start at <strong>$14 a month</strong> and contractor users cost{' '}
             <strong>$2.50 a day</strong> they work. Billing is monthly in arrears with no annual plan, no lock-in
             contract and no setup fee, and card payments cost 2.95% + $0.30.
           </p>
@@ -161,7 +165,7 @@ export default function FergusPricingPage() {
         <section className="mt-12">
           <h2 className={H2}>Fergus plans and prices</h2>
           <p className={SUB}>
-            US monthly prices from Fergus&rsquo;s US pricing page on November 25, 2026. The page shows prices in
+            US monthly prices from Fergus&rsquo;s US pricing page on December 7, 2026. The page shows prices in
             &ldquo;$&rdquo; and labels them &ldquo;from&rdquo; and &ldquo;per month&rdquo;, without saying per user.
           </p>
           <div className={TABLE_WRAP}>
@@ -206,7 +210,7 @@ export default function FergusPricingPage() {
           </p>
           <p>
             Fergus has two cheaper user types for people who do not need everything. A <strong>timesheet user</strong>{' '}
-            (from $26 a month) tracks hours and breaks in the Fergus Go app and can view job cards, but cannot
+            (from $14 a month) tracks hours and breaks in the Fergus Go app and can view job cards, but cannot
             upload photos or files. A <strong>contractor user</strong> ($2.50 a day) is charged only on days they
             are scheduled or log time, at most once a day, and cannot use certificates, sign offs or invoicing.
             Switching a contractor to a full user takes effect immediately at the full user rate.
@@ -306,7 +310,7 @@ export default function FergusPricingPage() {
 
         <div className="mx-auto max-w-[820px]">
           <CalloutBox tone="verdict" title="Bottom line on Fergus pricing">
-            Fergus is month to month with no setup fee, starting from $31 for Essentials or $44 for Professional
+            Fergus is month to month with no setup fee, starting from $28 for Essentials or $40 for Professional
             in the US. Its terms charge per user, so get a quote for your full team, and price timesheet and
             contractor users separately. Export your data before you cancel, because the account locks at the end
             of that month.

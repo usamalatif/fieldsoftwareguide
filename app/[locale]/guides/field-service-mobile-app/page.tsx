@@ -159,7 +159,7 @@ const tools: Tool[] = [
     tech: 'Timesheet users log hours and breaks in Fergus Go; files and photos are listed on Professional',
     payments: 'Tap to Pay in the Fergus Go app',
     office: 'Contractor users cannot use certificates, sign offs or customer invoicing',
-    access: 'Mobile app on Essentials (from $31) and Professional (from $44); timesheet users from $26 a month; contractor users $2.50 a day',
+    access: 'Mobile app on Essentials (from $28) and Professional (from $40); timesheet users from $14 a month; contractor users $2.50 a day',
   },
   {
     name: 'Kickserv',
@@ -203,7 +203,7 @@ const faqs = [
   {
     question: 'Is there a cheaper app seat for technicians who only log time?',
     answer:
-      'Fergus has one: timesheet users from $26 a month log hours and breaks in the Fergus Go app and can view job cards, but cannot upload photos or files. Fergus contractor users cost $2.50 a day, and Commusoft sells daily licenses charged only on days a user is booked, actions an appointment in the app or logs in.',
+      'Fergus has one: timesheet users from $14 a month log hours and breaks in the Fergus Go app and can view job cards, but cannot upload photos or files. Fergus contractor users cost $2.50 a day, and Commusoft sells daily licenses charged only on days a user is booked, actions an appointment in the app or logs in.',
   },
   {
     question: 'Can technicians take card payments in the app?',
@@ -256,7 +256,7 @@ const sources = [
   { name: 'GorillaDesk help: phone and tablet app (iOS and Android), written September 1, 2017', url: 'https://intercom.help/gorilladesk/en/articles/431638-phone-tablet-app-ios-android', checked: '2026-11-30' },
   { name: 'GorillaDesk pricing (per route, free users, e-signatures and time clocking on Pro)', url: 'https://gorilladesk.com/pricing/', checked: '2026-11-25' },
   { name: 'GorillaDesk help: time clocking (desktop app)', url: 'https://intercom.help/gorilladesk/en/articles/8869964-track-employees-time-in-and-out-with-time-clocking', checked: '2026-11-26' },
-  { name: 'Fergus US pricing (plans, mobile app, timesheet and contractor users)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (plans, mobile app, timesheet and contractor users)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus help: timesheet user', url: 'https://help.fergus.com/en/articles/11387079-timesheet-user', checked: '2026-11-25' },
   { name: 'Fergus help: contractors in Fergus', url: 'https://help.fergus.com/en/articles/3617164-contractors-in-fergus', checked: '2026-11-25' },
   { name: 'Fergus Pay (Tap to Pay in Fergus Go)', url: 'https://fergus.com/features/fergus-pay/', checked: '2026-11-25' },
@@ -303,7 +303,7 @@ export default function FieldServiceMobileAppPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Every tool here that names an operating system supports both iOS and Android. Only{' '}
             <strong>ServiceM8</strong> names the iPad, and <strong>GorillaDesk</strong> and{' '}
@@ -467,8 +467,8 @@ export default function FieldServiceMobileAppPage() {
             the technician app and unlimited office users on Select.
           </p>
           <p>
-            <strong>Limited or daily seats.</strong> Fergus lists its mobile app on Essentials (from $31) and sells
-            timesheet users from $26 a month, who log hours and breaks in Fergus Go and view job cards but cannot
+            <strong>Limited or daily seats.</strong> Fergus lists its mobile app on Essentials (from $28) and sells
+            timesheet users from $14 a month, who log hours and breaks in Fergus Go and view job cards but cannot
             upload photos or files. Its contractor users cost $2.50 a day and cannot use certificates, sign offs
             or customer invoicing. Commusoft requires a license for every office user and engineer and offers
             daily licenses, charged for any day an appointment is booked for that user, actioned in the mobile

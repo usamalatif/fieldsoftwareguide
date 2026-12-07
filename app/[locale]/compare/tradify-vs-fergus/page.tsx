@@ -36,7 +36,7 @@ const { firstPublished, contentUpdated } = articleDates[PATH]
 
 const TITLE = 'Tradify vs Fergus (2026): Flat Seats vs Mixed User Types'
 const DESCRIPTION =
-  'Tradify charges $47 to $61 per user a month; Fergus starts from $31 with timesheet and contractor users. Compare card fees, support and cancellation terms.'
+  'Tradify charges $47 to $61 per user a month; Fergus starts from $28 with timesheet and contractor users. Compare card fees, support and cancellation terms.'
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -56,8 +56,8 @@ const crumbs = [
 
 const rows: { feature: string; tradify: string; fergus: string }[] = [
   { feature: 'How you pay', tradify: 'A flat price per user per month on every listed plan', fergus: 'Pricing page shows “from” prices “per month” without saying per user; its terms charge “on a per user basis with a plan type base”' },
-  { feature: 'Listed plans', tradify: 'Lite $47, Pro $51, Plus $61 per user a month; Custom on request for large teams', fergus: 'US page: Essentials from $31, Professional from $44 a month; Enterprise custom for more than 10 staff (help center calls the entry plan Basic)' },
-  { feature: 'Staff who only log time', tradify: 'Timesheets included from Pro; no cheaper user type documented', fergus: 'Timesheet users from $26 a month: hours and breaks in the Fergus Go app, view job cards, no photo or file uploads' },
+  { feature: 'Listed plans', tradify: 'Lite $47, Pro $51, Plus $61 per user a month; Custom on request for large teams', fergus: 'US page: Essentials from $31, Professional from $40 a month; Enterprise custom for more than 10 staff (help center calls the entry plan Basic)' },
+  { feature: 'Staff who only log time', tradify: 'Timesheets included from Pro; no cheaper user type documented', fergus: 'Timesheet users from $14 a month: hours and breaks in the Fergus Go app, view job cards, no photo or file uploads' },
   { feature: 'Subcontractors', tradify: 'Subcontractor scheduling included from Pro; how subcontractors are billed is not documented', fergus: 'Contractor users $2.50 a day, only on days scheduled or logging time (global page: $4); no certificates, sign offs or invoicing' },
   { feature: 'Billing cycle and annual plans', tradify: 'Pricing page shows no annual option; terms refer to “monthly or yearly charges”', fergus: 'Monthly, billed in arrears; pricing FAQ says no yearly plans' },
   { feature: 'Free trial', tradify: '14 days with all features, no credit card required', fergus: '14 days of the Essentials plan, no credit card required' },
@@ -75,7 +75,7 @@ const faqs = [
   {
     question: 'Is Fergus cheaper than Tradify?',
     answer:
-      'Fergus’s US entry price is lower: Essentials from $31 a month and Professional from $44, against Tradify’s Lite at $47 and Pro at $51 per user. But Fergus’s pricing page does not say whether its “from” price is per user, while its terms say fees are per user on a plan base, so ask Fergus for a quote for your exact team before you compare totals.',
+      'Fergus’s US entry price is lower: Essentials from $28 a month and Professional from $44, against Tradify’s Lite at $47 and Pro at $51 per user. But Fergus’s pricing page does not say whether its “from” price is per user, while its terms say fees are per user on a plan base, so ask Fergus for a quote for your exact team before you compare totals.',
   },
   {
     question: 'Are Tradify and Fergus both priced per user?',
@@ -109,7 +109,7 @@ const sources = [
   { name: 'Tradify home (trades served, 14-day trial, training and phone support)', url: 'https://www.tradifyhq.com/', checked: '2026-11-25' },
   { name: 'Tradify payments with Stripe (card fees, payouts, surcharging)', url: 'https://www.tradifyhq.com/credit-card-payments-with-stripe', checked: '2026-11-25' },
   { name: 'Tradify Product-Specific Terms of Service (Tradify Limited, cancellation, refunds)', url: 'https://www.tradifyhq.com/terms', checked: '2026-11-25' },
-  { name: 'Fergus US pricing (plans, add-ons, user types, card fee, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (plans, add-ons, user types, card fee, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus global pricing (non-US prices, for comparison only)', url: 'https://fergus.com/pricing/', checked: '2026-11-25' },
   { name: 'Fergus Terms of Service (per-user fees, refunds, data, governing law)', url: 'https://fergus.com/terms-of-service/', checked: '2026-11-25' },
   { name: 'Fergus help: changing your Fergus plan (billing in arrears)', url: 'https://help.fergus.com/en/articles/2292283-changing-your-fergus-plan', checked: '2026-11-25' },
@@ -152,12 +152,12 @@ export default function TradifyVsFergusPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             <strong>Tradify</strong> charges the same flat price for every user: $47 on Lite, $51 on Pro or $61
             on Plus per user a month, with a Custom plan on request. <strong>Fergus</strong> lists Essentials
-            from $31 and Professional from $44 a month on its US page, charges per user on a plan base under its
-            terms, and adds cheaper seats: timesheet users from $26 a month and contractor users at $2.50 a day
+            from $28 and Professional from $40 a month on its US page, charges per user on a plan base under its
+            terms, and adds cheaper seats: timesheet users from $14 a month and contractor users at $2.50 a day
             they work. Fergus is monthly only with no setup fee; Tradify says it offers free phone support, while Fergus keeps phone support for Professional.
             Neither refunds charges already billed when you cancel, and both contract through a New Zealand
             company. If much of your team only logs hours or works as subcontractors, price Fergus first.
@@ -204,8 +204,8 @@ export default function TradifyVsFergusPage() {
             <Link href="/pricing/tradify" className={A}>Tradify pricing</Link> guide.
           </p>
           <p>
-            Fergus’s US page lists Essentials from $31 a month, with quoting, price books, job cards,
-            timesheets, recurring jobs, invoicing and Xero, QuickBooks and MYOB, and Professional from $44 a
+            Fergus’s US page lists Essentials from $28 a month, with quoting, price books, job cards,
+            timesheets, recurring jobs, invoicing and Xero, QuickBooks and MYOB, and Professional from $40 a
             month, which adds checklists, forms, purchase orders, safety documents, automatic supplier
             integrations and reporting. Businesses with more than 10 staff are asked to contact Fergus for an
             Enterprise plan. Its help center calls the entry plan Basic, and its global pricing page shows
@@ -224,7 +224,7 @@ export default function TradifyVsFergusPage() {
             Fergus’s pricing page does not label its “from” prices per user, but its terms say fees are charged
             “on a per user basis with a plan type base” and its help center says a full user is billed at a flat
             monthly rate. Because the per-user amount is not spelled out, we have not worked out a Fergus team
-            total. What Fergus does publish is two cheaper seat types. A timesheet user, from $26 a month, tracks
+            total. What Fergus does publish is two cheaper seat types. A timesheet user, from $14 a month, tracks
             hours and breaks in the Fergus Go app and can view job cards but not upload photos or files. A
             contractor user costs $2.50 a day on the US page ($4 on the global page), charged only on days the
             person is scheduled or logs time, at most once a day, and cannot use certificates, sign offs or
@@ -284,12 +284,12 @@ export default function TradifyVsFergusPage() {
 
           <h2 id="which-to-choose">Which should you choose?</h2>
           <ul>
-            <li><strong>Many staff who only log hours:</strong> Fergus, with timesheet users from $26 a month.</li>
+            <li><strong>Many staff who only log hours:</strong> Fergus, with timesheet users from $14 a month.</li>
             <li><strong>Subcontractors who work a few days a month:</strong> Fergus, with contractor users billed $2.50 a day they work.</li>
             <li><strong>A small all-office or all-field team that wants one simple price:</strong> Tradify, at a flat $47 to $61 per user.</li>
             <li><strong>Phone support on the entry plan:</strong> Tradify says it offers free phone support; Fergus adds phone support on Professional.</li>
             <li><strong>MYOB:</strong> Fergus lists it; the Tradify pages we read name only Xero and QuickBooks Online.</li>
-            <li><strong>Purchase orders:</strong> Tradify puts them on Plus ($61 per user) and Fergus on Professional (from $44), so compare those two plans.</li>
+            <li><strong>Purchase orders:</strong> Tradify puts them on Plus ($61 per user) and Fergus on Professional (from $40), so compare those two plans.</li>
           </ul>
           <p>
             Looking wider? See <Link href="/compare/servicem8-alternatives" className={A}>ServiceM8 alternatives</Link>{' '}

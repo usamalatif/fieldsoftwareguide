@@ -109,7 +109,7 @@ const tools: Tool[] = [
   {
     name: 'Fergus',
     href: '/pricing/fergus',
-    plan: 'Checklists and forms on Professional (from $44 a month, US pricing page); certificates $30 (1 to 9 staff) or $80 (10+ staff)',
+    plan: 'Checklists and forms on Professional (from $40 a month, US pricing page); certificates $30 (1 to 9 staff) or $80 (10+ staff)',
     build: 'Form builder in Settings with photo, signature, single choice and multiple choice fields; separate checklist templates',
     required: 'Required elements can’t be skipped on the form; a block on completing the job is not documented',
     output: 'Forms can be saved and shared as PDFs; templates stay in draft until published and can be archived',
@@ -180,7 +180,7 @@ const faqs = [
   {
     question: 'Which plan do I need for forms and checklists?',
     answer:
-      'Synchroteam includes custom job reports on Standard ($39 per user a month billed annually) and Markate includes job checklists in its base price ($45.95 a month billed yearly plus $5 per employee). Elsewhere they sit a plan up: ServiceM8 Growing ($79), Jobber Connect ($99 for one user, billed annually), Housecall Pro Essentials ($149), QuoteIQ Beginner ($99.99), Fergus Professional (from $44), Tradify Plus ($61 per user) and Service Fusion Pro ($552). FieldPulse sells Custom Forms as a premium product priced on request, and Zuper publishes no prices.',
+      'Synchroteam includes custom job reports on Standard ($39 per user a month billed annually) and Markate includes job checklists in its base price ($45.95 a month billed yearly plus $5 per employee). Elsewhere they sit a plan up: ServiceM8 Growing ($79), Jobber Connect ($99 for one user, billed annually), Housecall Pro Essentials ($149), QuoteIQ Beginner ($99.99), Fergus Professional (from $40), Tradify Plus ($61 per user) and Service Fusion Pro ($552). FieldPulse sells Custom Forms as a premium product priced on request, and Zuper publishes no prices.',
   },
   {
     question: 'Can a form be required before a job is closed?',
@@ -215,7 +215,7 @@ const sources = [
   { name: 'FieldPulse help: custom forms overview (builder, PDF import, required fields, records, offline)', url: 'https://help.fieldpulse.com/features-add-ons/custom-forms/custom-forms-overview', checked: '2026-12-01' },
   { name: 'FieldPulse pricing (seat-based quote, Custom Forms premium product)', url: 'https://www.fieldpulse.com/pricing', checked: '2026-11-24' },
   { name: 'Fergus help: creating and managing forms (updated May 20, 2026)', url: 'https://help.fergus.com/en/articles/3667595-creating-and-managing-forms', checked: '2026-12-01' },
-  { name: 'Fergus US pricing (checklists and forms on Professional, certificates)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (checklists and forms on Professional, certificates)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'QuoteIQ help: how to create a custom inspection form', url: 'https://intercom.help/quoteiq/en/articles/11333423-how-to-create-a-custom-inspection-form', checked: '2026-12-01' },
   { name: 'QuoteIQ pricing (inspection forms on Beginner, QuoteIQ Sign on Pro)', url: 'https://myquoteiq.com/pricing/', checked: '2026-11-28' },
   { name: 'Jobber pricing (checklists and custom fields from Connect)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-21' },
@@ -267,7 +267,7 @@ export default function FieldServiceFormsAndChecklistsPage() {
             Most tools put forms a plan above their entry price: <strong>ServiceM8</strong> Growing ($79 a
             month), <strong>Jobber</strong> Connect ($99 billed annually), <strong>Housecall Pro</strong>{' '}
             Essentials ($149), <strong>QuoteIQ</strong> Beginner ($99.99) and <strong>Fergus</strong>{' '}
-            Professional (from $44). <strong>Synchroteam</strong> includes custom job reports on Standard ($39
+            Professional (from $40). <strong>Synchroteam</strong> includes custom job reports on Standard ($39
             per user billed annually) and is the clearest about enforcement: a job cannot be completed until
             every mandatory field is filled. <strong>Zuper</strong> can require a signature before job
             completion. <strong>ServiceM8</strong> turns each completed form into a PDF on the job that can
@@ -395,7 +395,7 @@ export default function FieldServiceFormsAndChecklistsPage() {
 
           <h3>Fergus</h3>
           <p>
-            Fergus puts checklists and forms on Professional, from $44 a month on its US pricing page, and sells
+            Fergus puts checklists and forms on Professional, from $40 a month on its US pricing page, and sells
             certificates separately at $30 (1 to 9 staff) or $80 (10 or more). Form templates are built in
             Settings with photo, signature, single choice and multiple choice fields; a required element
             &ldquo;can&rsquo;t be skipped&rdquo;. A saved template stays in draft until you publish it, and

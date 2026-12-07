@@ -55,9 +55,9 @@ const crumbs = [
 
 const rows: { feature: string; jobber: string; fergus: string }[] = [
   { feature: 'What you pay for', jobber: 'Plan plus team band (1, 5, 10 or 15 users); extra users $29 a month each; 16+ contact sales', fergus: 'Pricing page shows “from” prices “per month” without saying per user; its terms charge “on a per user basis with a plan type base”' },
-  { feature: 'Entry prices', jobber: 'Core $29, Connect $99, Grow $149 a month for one user billed annually ($49, $139, $199 with no commitment)', fergus: 'US page: Essentials from $31, Professional from $44 a month; Enterprise custom for more than 10 staff (help center calls the entry plan Basic)' },
+  { feature: 'Entry prices', jobber: 'Core $29, Connect $99, Grow $149 a month for one user billed annually ($49, $139, $199 with no commitment)', fergus: 'US page: Essentials from $31, Professional from $40 a month; Enterprise custom for more than 10 staff (help center calls the entry plan Basic)' },
   { feature: 'Team prices', jobber: '5 users: Connect $149, Grow $229, Plus $399; 10 users: $229, $299, $449; 15 users: $299, $399, $529 (billed annually)', fergus: 'No per-user amount published, so no team total can be worked out; ask for a quote for your headcount' },
-  { feature: 'Staff who only log time', jobber: 'No separate timesheet-only user type documented; every user is a seat', fergus: 'Timesheet users from $26 a month: hours and breaks in the Fergus Go app, view job cards, no photo or file uploads' },
+  { feature: 'Staff who only log time', jobber: 'No separate timesheet-only user type documented; every user is a seat', fergus: 'Timesheet users from $14 a month: hours and breaks in the Fergus Go app, view job cards, no photo or file uploads' },
   { feature: 'Subcontractors', jobber: 'No subcontractor user type documented', fergus: 'Contractor users $2.50 a day, only on days scheduled or logging time (global page: $4); no certificates, sign offs or invoicing' },
   { feature: 'Billing options', jobber: 'Annual prepaid, 1-year commitment billed monthly, or no commitment; “save up to 25% with annual billing”', fergus: 'Monthly only, billed in arrears; pricing FAQ says no yearly plans' },
   { feature: 'Trial and setup', jobber: '14 days of Grow, no credit card; no free plan; add-ons not available in the trial', fergus: '14 days of Essentials, no credit card; setup from $0 with a free 1-hour onboarding' },
@@ -74,7 +74,7 @@ const faqs = [
   {
     question: 'Is Fergus cheaper than Jobber?',
     answer:
-      'For one user the listed entry prices are close: Jobber Core is $29 a month billed annually ($49 with no commitment), and Fergus Essentials is from $31 a month. But Fergus’s pricing page does not say whether that price is per user, while its terms say fees are per user on top of a plan base, so a team total needs a quote. Jobber publishes band prices you can total yourself, such as Grow at $229 a month for 5 users billed annually.',
+      'For one user the listed entry prices are close: Jobber Core is $29 a month billed annually ($49 with no commitment), and Fergus Essentials is from $28 a month. But Fergus’s pricing page does not say whether that price is per user, while its terms say fees are per user on top of a plan base, so a team total needs a quote. Jobber publishes band prices you can total yourself, such as Grow at $229 a month for 5 users billed annually.',
   },
   {
     question: 'Does Fergus have annual billing like Jobber?',
@@ -84,7 +84,7 @@ const faqs = [
   {
     question: 'Which is better for subcontractors and timesheet-only staff?',
     answer:
-      'Fergus documents two cheaper user types: timesheet users from $26 a month and contractor users at $2.50 a day, charged only on days they are scheduled or log time. The Jobber pages we rely on document no cheaper user type; extra users are $29 a month each on top of a band.',
+      'Fergus documents two cheaper user types: timesheet users from $14 a month and contractor users at $2.50 a day, charged only on days they are scheduled or log time. The Jobber pages we rely on document no cheaper user type; extra users are $29 a month each on top of a band.',
   },
   {
     question: 'Which works with QuickBooks, Xero or MYOB?',
@@ -111,7 +111,7 @@ const sources = [
   { name: 'Jobber help: Jobber Payments payout window', url: 'https://help.getjobber.com/en/articles/jobber-payments-payout-window/', checked: '2026-11-03' },
   { name: 'Jobber help: bank payments (ACH)', url: 'https://help.getjobber.com/hc/en-us/articles/1500004781762-Bank-Payments-ACH', checked: '2026-11-03' },
   { name: 'Jobber help: Tap to Pay', url: 'https://help.getjobber.com/hc/en-us/articles/34647042014615-Tap-to-Pay', checked: '2026-11-03' },
-  { name: 'Fergus US pricing (plans, user types, add-ons, support, card fee, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (plans, user types, add-ons, support, card fee, FAQ)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus global pricing (non-US prices, for comparison only)', url: 'https://fergus.com/pricing/', checked: '2026-11-25' },
   { name: 'Fergus Terms of Service (per-user fees, refunds, data, governing law)', url: 'https://fergus.com/terms-of-service/', checked: '2026-11-25' },
   { name: 'Fergus help: changing your Fergus plan (billing in arrears)', url: 'https://help.fergus.com/en/articles/2292283-changing-your-fergus-plan', checked: '2026-11-25' },
@@ -154,12 +154,12 @@ export default function JobberVsFergusPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             <strong>Jobber</strong> sells plans in team bands of 1, 5, 10 and 15 users, with a lower rate if you
             pay annually: Core is $29 a month billed annually for one user and Grow is $229 for 5 users.{' '}
-            <strong>Fergus</strong> is monthly only, billed in arrears with no yearly plans: Essentials from $31
-            and Professional from $44 a month on its US page, with timesheet users from $26 a month and
+            <strong>Fergus</strong> is monthly only, billed in arrears with no yearly plans: Essentials from $28
+            and Professional from $40 a month on its US page, with timesheet users from $14 a month and
             contractor users at $2.50 a day. Fergus does not publish a per-user amount, so get a quote for your
             team. Choose Jobber for published team prices, annual billing and ACH at 1%. Choose Fergus for
             subcontractor day rates, MYOB, purchase orders and safety forms on Professional.
@@ -206,7 +206,7 @@ export default function JobberVsFergusPage() {
             guide.
           </p>
           <p>
-            Fergus’s US pricing page shows Essentials from $31 and Professional from $44 “per month”, printed in
+            Fergus’s US pricing page shows Essentials from $28 and Professional from $40 “per month”, printed in
             “$” with no currency code. The page does not say per user, but Fergus’s Terms of Service say fees are
             charged “on a per user basis with a plan type base”, and its help center says a full user is billed
             at a flat monthly rate. Since the per-user amount is not published, we do not total a Fergus team
@@ -236,7 +236,7 @@ export default function JobberVsFergusPage() {
 
           <h2 id="user-types">Timesheet and contractor users</h2>
           <p>
-            Fergus prices people by what they do. A <strong>timesheet user</strong> (from $26 a month) tracks
+            Fergus prices people by what they do. A <strong>timesheet user</strong> (from $14 a month) tracks
             hours and breaks in the Fergus Go app and can view job cards, but cannot upload photos or files. A{' '}
             <strong>contractor user</strong> costs $2.50 a day on the US page ($4 on the global page), charged
             only on days they are scheduled or log time and at most once a day; contractors cannot use
@@ -290,7 +290,7 @@ export default function JobberVsFergusPage() {
             <li><strong>You want a team price you can total yourself:</strong> Jobber, which publishes every band to 15 users.</li>
             <li><strong>You want to pay annually for a lower rate:</strong> Jobber; Fergus has no yearly plans.</li>
             <li><strong>You use subcontractors a few days a month:</strong> Fergus, with contractor users at $2.50 a day.</li>
-            <li><strong>Some staff only clock hours:</strong> Fergus timesheet users from $26 a month.</li>
+            <li><strong>Some staff only clock hours:</strong> Fergus timesheet users from $14 a month.</li>
             <li><strong>You need purchase orders, SWMS or MYOB:</strong> Fergus, with purchase orders and SWMS on Professional.</li>
             <li><strong>You want ACH bank payments:</strong> Jobber, at 1% in the US.</li>
             <li><strong>You want month-to-month with no commitment:</strong> both offer it; Jobber’s no-commitment rate is its highest.</li>

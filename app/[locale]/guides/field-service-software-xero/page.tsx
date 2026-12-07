@@ -83,7 +83,7 @@ const tools: Tool[] = [
   {
     name: 'Fergus',
     href: '/pricing/fergus',
-    plan: 'Essentials and up (from $31 a month, US pricing page)',
+    plan: 'Essentials and up (from $28 a month, US pricing page)',
     toXero: 'Customer invoices on approval, using your account codes; supplier invoices or credits as bills, with the original file attached',
     fromXero: 'Payments recorded in Xero; financial data for its business reports',
     limits: 'Its Business Performance Dashboard needs an active Xero connection; contacts and wages are not covered in the article',
@@ -178,7 +178,7 @@ const sources = [
   { name: 'Tradify pricing (Xero and QuickBooks Online sync on every plan)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
   { name: 'Fergus help: Xero integration', url: 'https://help.fergus.com/en/articles/10593481-xero-integration', checked: '2026-12-02' },
   { name: 'Fergus help: business reporting (dashboard needs a Xero connection)', url: 'https://help.fergus.com/en/articles/10120857-business-reporting', checked: '2026-11-30' },
-  { name: 'Fergus US pricing (accounting on Essentials)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (accounting on Essentials)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Synchroteam Xero connector (free)', url: 'https://www.synchroteam.com/extension-xero.php', checked: '2026-12-02' },
   { name: 'Synchroteam feature list (Xero connector)', url: 'https://www.synchroteam.com/product-tour-feature-list.php', checked: '2026-11-28' },
   { name: 'Synchroteam pricing (Standard and Premium)', url: 'https://www.synchroteam.com/pricing.php', checked: '2026-11-28' },
@@ -328,7 +328,7 @@ export default function FieldServiceSoftwareXeroPage() {
             Supplier invoices or credits go to Xero as bills, and when the supplier document arrived as a file, the
             original file is attached in Xero. Payments are handled in Xero and sync back, and Xero financial data
             feeds Fergus&rsquo;s business reports; its Business Performance Dashboard needs an active Xero
-            connection. Accounting connections are on Essentials (from $31 a month). See{' '}
+            connection. Accounting connections are on Essentials (from $28 a month). See{' '}
             <Link href="/pricing/fergus" className={A}>Fergus pricing</Link>.
           </p>
 

@@ -97,7 +97,7 @@ const tools: Tool[] = [
   {
     name: 'Fergus',
     href: '/pricing/fergus',
-    price: 'Essentials from $31, Professional from $44 a month (US pricing page)',
+    price: 'Essentials from $31, Professional from $40 a month (US pricing page)',
     intake: 'Enquiries convert into jobs; a quoted job’s job card stays inactive until the quote is accepted',
     forms: 'Checklists and forms on Professional; certificates add-on $30 (1 to 9 staff) or $80 (10+)',
     proof: 'Files and photos listed on Professional; signatures not documented on the pages we read',
@@ -213,7 +213,7 @@ const sources = [
   { name: 'Housecall Pro dispatching software (color-coded job statuses)', url: 'https://www.housecallpro.com/features/dispatching-software/', checked: '2026-11-19' },
   { name: 'Housecall Pro help: e-signatures on estimates', url: 'https://help.housecallpro.com/en/articles/10040275-e-signatures-on-estimates', checked: '2026-11-20' },
   { name: 'Housecall Pro help: create a recurring job', url: 'https://help.housecallpro.com/en/articles/2789168-create-a-recurring-job', checked: '2026-11-23' },
-  { name: 'Fergus US pricing (plans, checklists, forms, files and photos, certificates)', url: 'https://fergus.com/us/pricing/', checked: '2026-11-25' },
+  { name: 'Fergus US pricing (plans, checklists, forms, files and photos, certificates)', url: 'https://fergus.com/us/pricing/', checked: '2026-12-07' },
   { name: 'Fergus help: how to create a job and maintain its job card (November 3, 2025)', url: 'https://help.fergus.com/en/articles/1895381-how-to-create-a-job-and-maintain-its-job-card', checked: '2026-11-30' },
   { name: 'Synchroteam pricing (Standard and Premium)', url: 'https://www.synchroteam.com/pricing.php', checked: '2026-11-28' },
   { name: 'Synchroteam feature list (only Route Optimization marked Premium)', url: 'https://www.synchroteam.com/product-tour-feature-list.php', checked: '2026-11-30' },
@@ -262,14 +262,14 @@ export default function WorkOrderManagementSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Every tool here creates and tracks jobs on its entry plan, but the field paperwork is often a plan up.
             <strong> Synchroteam</strong> ($39 per user a month billed annually) and <strong>Markate</strong>{' '}
             ($45.95 a month billed yearly, plus $5 per employee) include checklists or job templates, photos and
             signatures in their base price. Elsewhere, checklists start on <strong>Jobber</strong> Connect ($99),{' '}
             <strong>Housecall Pro</strong> Essentials ($149), <strong>ServiceM8</strong> Growing ($79) and{' '}
-            <strong>Fergus</strong> Professional (from $44). Housecall Pro can create a job automatically when a
+            <strong>Fergus</strong> Professional (from $40). Housecall Pro can create a job automatically when a
             customer approves an estimate, on all plans.
           </p>
         </AnswerBlock>
