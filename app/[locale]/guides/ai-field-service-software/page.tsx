@@ -22,6 +22,11 @@ import { articleDates } from '@/content/articles'
  * Housecall Pro and ServiceTitan reuse the site's verified pages (getjobber.com, housecallpro.com and
  * servicetitan.com not fetched). QuoteIQ IQ Credits come from its help center via /pricing/quoteiq.
  *
+ * Added 2026-12-07: ServiceM8 Office Agent, from ServiceM8's Office Agent announcement (September 2025,
+ * read once), its help center getting-started article (read once) and the US pricing page (Office Agent
+ * Standard from Starter, Office Agent Pro $39 a month; checked once in the 2026-12-07 price check). The
+ * announcement's Early Access wording is dated, so it is attributed to 2025 and not stated as current.
+ *
  * Deliberately not used: any time-saved, revenue, close-rate or rating figure; Workiz's time-limited
  * banner; any plan or price for GorillaDesk agents, Markate's estimator, Zuper agents, FieldPulse Operator
  * AI, Workiz Genius add-ons, Housecall Pro CSR AI or ServiceTitan packages (none published); Zuper's AR
@@ -87,6 +92,14 @@ const tools: Tool[] = [
     plan: 'Voice and Chat on all plans (from $29 a month billed annually); AI Receptionist $29 a month add-on below Plus',
   },
   {
+    name: 'ServiceM8',
+    href: '/pricing/servicem8',
+    assistant: 'Office Agent: chat or voice from the dashboard or a job; answers questions about your work and prepares actions such as chasing quotes, drafting replies or flagging overdue tasks for you to approve',
+    estimates: 'Not documented in the sources we used',
+    scheduling: 'Not documented in the sources we used',
+    plan: 'Office Agent (Standard) on paid plans from Starter ($29 a month); Office Agent Pro $39 a month on paid plans',
+  },
+  {
     name: 'Workiz',
     href: '/pricing/workiz',
     assistant: 'Not documented in the sources we used',
@@ -147,7 +160,7 @@ const faqs = [
   {
     question: 'Which field service software has AI built in?',
     answer:
-      'FieldPulse includes its Maverick assistant on all plans, QuoteIQ lists its AI tools on every plan, and Jobber offers Jobber AI Voice and Chat on all plans. Workiz includes Genius Scheduling on Pro and Ultimate, ServiceTitan sells Demand AI and Field AI packages by quote, and Zuper, GorillaDesk and Markate describe AI agents or estimators without plan prices.',
+      'FieldPulse includes its Maverick assistant on all plans, QuoteIQ lists its AI tools on every plan, Jobber offers Jobber AI Voice and Chat on all plans, and ServiceM8 includes its Office Agent on paid plans. Workiz includes Genius Scheduling on Pro and Ultimate, ServiceTitan sells Demand AI and Field AI packages by quote, and Zuper, GorillaDesk and Markate describe AI agents or estimators without plan prices.',
   },
   {
     question: 'Can AI write a quote for a contractor?',
@@ -157,7 +170,7 @@ const faqs = [
   {
     question: 'Is AI in field service software free?',
     answer:
-      'Some of it is included in the plan: FieldPulse Maverick on all plans, Jobber AI Voice and Chat on all plans, and Workiz Genius Scheduling on Pro and Ultimate. QuoteIQ includes its AI tools but meters them with IQ Credits, 500 to 8,000 a month by plan, with top-ups from $25 for 2,500. GorillaDesk lists per-conversation rates, and several AI add-ons are priced on request.',
+      'Some of it is included in the plan: FieldPulse Maverick on all plans, Jobber AI Voice and Chat on all plans, ServiceM8 Office Agent on paid plans (Office Agent Pro is $39 a month), and Workiz Genius Scheduling on Pro and Ultimate. QuoteIQ includes its AI tools but meters them with IQ Credits, 500 to 8,000 a month by plan, with top-ups from $25 for 2,500. GorillaDesk lists per-conversation rates, and several AI add-ons are priced on request.',
   },
   {
     question: 'Can AI schedule or dispatch jobs?',
@@ -185,6 +198,9 @@ const sources = [
   { name: 'QuoteIQ help: pricing plans 2026 (IQ Credits)', url: 'https://intercom.help/quoteiq/en/articles/16152075-quoteiq-pricing-plans-2026', checked: '2026-11-28' },
   { name: 'Jobber AI Voice and Chat (help center)', url: 'https://help.getjobber.com/en/articles/jobber-ai-voice-and-chat-beta/', checked: '2026-11-03' },
   { name: 'Jobber pricing (AI Receptionist add-on)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-03' },
+  { name: 'ServiceM8 Office Agent announcement (AI assistant, example tasks, Early Access, September 2025)', url: 'https://www.servicem8.com/za/updates/servicem8-office-agent', checked: '2026-12-07' },
+  { name: 'ServiceM8 help: how to get started with Office Agent', url: 'https://support.servicem8.com/help-center/servicem8-add-ons/office-agent/how-to-get-started-with-office-agent', checked: '2026-12-07' },
+  { name: 'ServiceM8 pricing (Office Agent Standard and Pro, US plans)', url: 'https://www.servicem8.com/us/pricing', checked: '2026-12-07' },
   { name: 'Workiz home (Genius Scheduling, Answering, Marketing)', url: 'https://www.workiz.com/', checked: '2026-12-02' },
   { name: 'Workiz pricing plans (Genius features by plan)', url: 'https://www.workiz.com/pricing-plans/', checked: '2026-11-24' },
   { name: 'ServiceTitan pricing (Core, Demand AI, Field AI, MAX)', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-24' },
@@ -222,8 +238,8 @@ export default function AiFieldServiceSoftwarePage() {
             AI field service software: <span className="text-orange-400">what the AI actually does</span>
           </h1>
           <p className="mt-5 max-w-[660px] text-[17px] leading-[1.6] text-slate-300 md:text-[19px]">
-            Nine field service tools checked against their own product, pricing and help pages between November 3
-            and December 2, 2026: which AI features they ship for quotes, scheduling and the office, on which
+            Ten field service tools checked against their own product, pricing and help pages between November 3
+            and December 7, 2026: which AI features they ship for quotes, scheduling and the office, on which
             plan, and what is priced.
           </p>
         </div>
@@ -232,11 +248,12 @@ export default function AiFieldServiceSoftwarePage() {
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
         <AnswerBlock lastUpdated="December 2026">
           <p>
-            Three vendors include an AI assistant in the plan. <strong>FieldPulse</strong> includes Maverick on
+            Four vendors include an AI assistant in the plan. <strong>FieldPulse</strong> includes Maverick on
             all plans; it drafts jobs, estimates and invoices for you to approve. <strong>QuoteIQ</strong> lists
             its AI Estimator, CoPilot and other AI tools on every plan ($29.99 to $699.99 a month), metered by IQ
             Credits. <strong>Jobber</strong> offers Jobber AI Voice and Chat on all plans (from $29 a month billed
-            annually). <strong>Workiz</strong> includes Genius Scheduling on Pro and Ultimate, and{' '}
+            annually), and <strong>ServiceM8</strong> includes its Office Agent on paid plans from $29 a month,
+            with Office Agent Pro at $39 a month. <strong>Workiz</strong> includes Genius Scheduling on Pro and Ultimate, and{' '}
             <strong>ServiceTitan</strong> sells Demand AI and Field AI packages by quote. Zuper, GorillaDesk and
             Markate describe AI agents or estimators without publishing plan prices.
           </p>
@@ -321,6 +338,17 @@ export default function AiFieldServiceSoftwarePage() {
             <Link href="/pricing/jobber" className={A}>Jobber pricing</Link>.
           </p>
           <p>
+            <strong>ServiceM8 Office Agent</strong> is what ServiceM8 calls an AI assistant that handles routine
+            admin inside ServiceM8. Its announcement gives chasing quotes, drafting replies and flagging overdue
+            tasks as examples, with notifications and suggested actions you approve or decline. Its help center
+            says you open it from the Online Dashboard or by tapping Chat on a job in the mobile app, where you
+            can speak your request, and that managing tasks needs the Business Owner role. ServiceM8’s US
+            pricing page lists Office Agent (Standard) on paid plans from Starter at $29 a month and Office Agent
+            Pro at $39 a month. The 2025 announcement said it would reach a limited number of customers first
+            through Early Access, so ask whether it is switched on for your account. See{' '}
+            <Link href="/pricing/servicem8" className={A}>ServiceM8 pricing</Link>.
+          </p>
+          <p>
             <strong>QuoteIQ</strong> lists AI CoPilot, which edits an estimate or invoice through chat, AI
             Autopilot and AI reports on every plan. <strong>Zuper</strong> describes Zuper Sense for analytics, a
             Field Agent that fills checklists, files photos and writes job summaries, and Agent Studio for
@@ -364,7 +392,8 @@ export default function AiFieldServiceSoftwarePage() {
 
           <h2 id="cost">What the AI costs</h2>
           <ul>
-            <li><strong>Included in the plan</strong>: FieldPulse Maverick (all plans), Jobber AI Voice and Chat (all plans), Workiz Genius Leads and Genius Scheduling (Pro and Ultimate).</li>
+            <li><strong>Included in the plan</strong>: FieldPulse Maverick (all plans), Jobber AI Voice and Chat (all plans), ServiceM8 Office Agent Standard (paid plans from Starter), Workiz Genius Leads and Genius Scheduling (Pro and Ultimate).</li>
+            <li><strong>Paid upgrade with a published price</strong>: ServiceM8 Office Agent Pro at $39 a month on paid plans.</li>
             <li><strong>Included but metered</strong>: QuoteIQ’s AI runs on IQ Credits. Its help center lists 500 to 8,000 credits a month by plan, resetting each cycle with no rollover, and top-ups from 2,500 credits for $25; the AI Virtual Call Team uses 125 credits a minute.</li>
             <li><strong>Per use</strong>: GorillaDesk’s AI agents page lists $1.00 per completed static conversation and $1.75 per completed dynamic one, without saying which plans can use them. Markate’s Kate AI Receptionist is $1 per call in USD.</li>
             <li><strong>Add-on or package, price on request</strong>: FieldPulse Operator AI, Workiz Genius Answering, Phone and Marketing, ServiceTitan Demand AI and Field AI, Housecall Pro CSR AI, Markate’s estimator and Zuper’s agents.</li>
@@ -372,7 +401,7 @@ export default function AiFieldServiceSoftwarePage() {
 
           <h2 id="choose">How to choose</h2>
           <ul>
-            <li><strong>An assistant included in the price</strong>: FieldPulse Maverick, or Jobber AI Voice and Chat.</li>
+            <li><strong>An assistant included in the price</strong>: FieldPulse Maverick, Jobber AI Voice and Chat, or ServiceM8 Office Agent.</li>
             <li><strong>AI quotes from photos</strong>: QuoteIQ’s AI Estimator on every plan, or Markate’s Kate AI Estimator by usage.</li>
             <li><strong>AI help with scheduling</strong>: Workiz Pro or Ultimate, or Zuper’s Dispatch Assistant.</li>
             <li><strong>A large operation buying AI as a package</strong>: ServiceTitan’s Demand AI and Field AI, by quote.</li>
@@ -393,7 +422,7 @@ export default function AiFieldServiceSoftwarePage() {
 
         <div className="mx-auto max-w-[820px]">
           <CalloutBox tone="verdict" title="Bottom line">
-            FieldPulse Maverick, Jobber AI Voice and Chat and QuoteIQ’s AI tools come with the plan, though
+            FieldPulse Maverick, Jobber AI Voice and Chat, ServiceM8 Office Agent and QuoteIQ’s AI tools come with the plan, though
             QuoteIQ meters its AI with credits. Workiz puts Genius Scheduling on Pro and Ultimate. Most other AI,
             from ServiceTitan’s packages to Zuper’s agents and the AI receptionists, is priced on request or per
             use, so get the price in writing before you count on it.
