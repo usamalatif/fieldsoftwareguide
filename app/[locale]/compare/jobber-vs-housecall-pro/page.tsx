@@ -50,7 +50,7 @@ const faqs = [
   {
     question: 'Do Jobber and Housecall Pro integrate with QuickBooks?',
     answer:
-      'Both — with one real difference. Jobber syncs with QuickBooks Online only, from the Connect plan up. Housecall Pro syncs with QuickBooks Online from the Essentials plan up and also supports QuickBooks Desktop, though it does not publish which plan includes Desktop, so confirm that with Housecall Pro. If you run QuickBooks Desktop, Housecall Pro is the only one of the two that supports it.',
+      'Both — with one real difference. Jobber syncs with QuickBooks Online only, from the Connect plan up. Housecall Pro syncs with QuickBooks Online from the Essentials plan up and also supports QuickBooks Desktop: the plan data on its pricing page lists QuickBooks Online and Desktop on Essentials, though its QuickBooks page names no plan, so confirm Desktop with Housecall Pro for the plan you buy. If you run QuickBooks Desktop, Housecall Pro is the only one of the two that supports it.',
   },
   {
     question: 'Do Jobber and Housecall Pro offer free trials?',
@@ -346,7 +346,7 @@ export default function JobberVsHousecallProPage() {
                 { name: 'Jobber online booking', url: 'https://www.getjobber.com/features/online-booking/' },
                 { name: 'Jobber consumer financing (Wisetack)', url: 'https://www.getjobber.com/features/consumer-financing/' },
                 { name: 'Jobber Marketing Suite', url: 'https://www.getjobber.com/features/marketing-suite/' },
-                { name: 'Housecall Pro pricing', url: 'https://www.housecallpro.com/pricing/' },
+                { name: 'Housecall Pro pricing (plan data lists QuickBooks Online and Desktop on Essentials)', url: 'https://www.housecallpro.com/pricing/' },
                 { name: 'Housecall Pro payment processing rates', url: 'https://help.housecallpro.com/en/articles/2046930-housecall-pro-payment-processing-options' },
                 { name: 'Housecall Pro QuickBooks (Online + Desktop)', url: 'https://www.housecallpro.com/quickbooks/' },
                 { name: 'Housecall Pro help: Voice FAQs (pricing)', url: 'https://help.housecallpro.com/en/articles/6666356-voice-faqs' },
