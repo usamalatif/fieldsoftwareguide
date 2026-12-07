@@ -16,11 +16,15 @@ import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
  * Jobber and Housecall Pro plan gating verified 2026-07-08 on their pricing pages.
  * Do not edit the support matrix without re-verifying.
  * Housecall Pro pricing page rechecked 2026-10-24: QuickBooks Online sync starts on Essentials.
- * 2026-12-07 (held to after the Dec 9 GSC export): corrected two outdated claims. Jobber Connect is the
- * cheapest QuickBooks Online plan only among the six tabled tools (ServiceM8 free, Tradify Lite and
- * Kickserv Start list it lower), and Housecall Pro is not the only published-price Desktop option
- * (Kickserv $50 add-on on Run, Service Fusion on every plan). Facts from the site's pricing pages.
- * Its QuickBooks page lists Desktop support but names no plan, so no Desktop plan is claimed.
+ * Its QuickBooks page lists Desktop support but names no plan.
+ * 2026-11-21: Housecall Pro's pricing page embeds plan data (copy saved 2026-11-19) listing
+ * "QuickBooks online and desktop" on Essentials ($149/mo), not in the visible plan cards. Desktop is
+ * now described as listed on Essentials. Its Desktop onboarding guide: US versions only, set up in
+ * single-user mode.
+ * 2026-12-07 (combined with the 2026-11-21 change; held to after the Dec 9 GSC export): Jobber Connect
+ * is the cheapest QuickBooks Online plan only among the six tabled tools (ServiceM8 free, Tradify Lite
+ * and Kickserv Start list it lower), and Kickserv ($50 add-on on Run) and Service Fusion (every plan)
+ * also publish prices with Desktop support. Facts from the site's pricing pages.
  */
 
 export const metadata = buildMetadata({
@@ -29,7 +33,7 @@ export const metadata = buildMetadata({
     'Which FSM tools sync with QuickBooks Online and Desktop, verified July 2026: Jobber, Housecall Pro, ServiceTitan, Workiz, FieldPulse, and Commusoft.',
   slug: 'quickbooks',
   type: 'article',
-  modifiedTime: '2026-12-07',
+  modifiedTime: '2026-12-07', // set to the merge day (held until after the Dec 9 GSC review)
   // 61-char keyword title; the template suffix would push it past Bing's 70-char limit.
   brandSuffix: false,
 })
@@ -48,13 +52,12 @@ const faqs = [
   {
     question: 'What is the cheapest FSM software with QuickBooks sync?',
     answer:
-      'It depends on how many people you have. Among the six tools in our table, Jobber Connect at $99/month billed annually is the cheapest published plan with QuickBooks Online sync. Other tools list QuickBooks Online on lower plans: ServiceM8’s free plan (one user, 30 jobs a month), Tradify Lite ($47 per user a month) and Kickserv Start ($60 a month for up to 5 users). For QuickBooks Desktop, three vendors publish prices: Kickserv sells Desktop sync as a $50 a month add-on on its Run plan ($119 a month), Service Fusion lists QuickBooks Online and Desktop (Windows only) on every plan from Starter ($220 a month billed annually), and Housecall Pro supports Desktop but does not publish which plan includes it. ServiceTitan, Workiz, and FieldPulse quote their pricing.',
-
+      'It depends on how many people you have. Among the six tools in our table, Jobber Connect at $99/month billed annually is the cheapest published plan with QuickBooks Online sync. Other tools list QuickBooks Online on lower plans: ServiceM8’s free plan (one user, 30 jobs a month), Tradify Lite ($47 per user a month) and Kickserv Start ($60 a month for up to 5 users). For QuickBooks Desktop, Housecall Pro’s pricing page plan data lists QuickBooks Online and Desktop on Essentials ($149/month billed annually), Kickserv sells Desktop sync as a $50 a month add-on on its Run plan ($119 a month), and Service Fusion lists QuickBooks Online and Desktop (Windows only) on every plan from Starter ($220 a month billed annually). ServiceTitan, Workiz, and FieldPulse sync with both but quote their pricing.',
   },
   {
     question: 'Do the entry plans of Jobber and Housecall Pro include QuickBooks?',
     answer:
-      'No, and this catches many buyers. Jobber Core ($29/month annual) and Housecall Pro Basic ($59/month annual) both exclude QuickBooks sync. On both platforms you must step up a tier for QuickBooks Online: Jobber Connect or Housecall Pro Essentials. For QuickBooks Desktop, confirm the required plan with Housecall Pro.',
+      'No, and this catches many buyers. Jobber Core ($29/month annual) and Housecall Pro Basic ($59/month annual) both exclude QuickBooks sync. On both platforms you must step up a tier for QuickBooks Online: Jobber Connect or Housecall Pro Essentials. For QuickBooks Desktop, Housecall Pro’s pricing page plan data also lists it on Essentials.',
   },
   {
     question: 'Which FSM tools support QuickBooks Desktop?',
@@ -64,7 +67,7 @@ const faqs = [
   {
     question: 'Does Housecall Pro integrate with QuickBooks?',
     answer:
-      'Yes. QuickBooks Online sync is included from the Essentials plan ($149/month billed annually for up to 5 users), not on the $59/month Basic plan. Housecall Pro also supports QuickBooks Desktop but does not publish which plan includes it, so confirm with Housecall Pro.',
+      'Yes. QuickBooks Online sync is included from the Essentials plan ($149/month billed annually for up to 5 users), not on the $59/month Basic plan. Its pricing page plan data lists QuickBooks Online and Desktop on Essentials, and its Desktop guide says only US versions of QuickBooks Desktop are supported.',
   },
   {
     question: 'Does FieldPulse work with QuickBooks?',
@@ -86,7 +89,7 @@ const faqs = [
 /** Verified 2026-07-16 against vendor docs; Jobber/HCP plan gating verified 2026-07-08. */
 const matrix: { tool: string; online: string; desktop: string; minPlan: string; highlight?: boolean }[] = [
   { tool: 'Jobber', online: 'Yes', desktop: 'No', minPlan: 'Connect, $99/mo annual' },
-  { tool: 'Housecall Pro', online: 'Yes', desktop: 'Yes', minPlan: 'Online: Essentials, $149/mo annual. Desktop: plan not published, confirm with vendor', highlight: true },
+  { tool: 'Housecall Pro', online: 'Yes', desktop: 'Yes', minPlan: 'Essentials, $149/mo annual (Online and Desktop listed in its plan data)', highlight: true },
   { tool: 'ServiceTitan', online: 'Yes', desktop: 'Yes', minPlan: 'Custom / contact sales' },
   { tool: 'Workiz', online: 'Yes', desktop: 'Yes', minPlan: 'Custom / contact sales' },
   { tool: 'FieldPulse', online: 'Yes', desktop: 'Yes', minPlan: 'Custom / contact sales' },
@@ -131,11 +134,10 @@ export default function QuickBooksPage() {
             vendors includes the sync. Jobber needs its Connect plan ($99/month billed annually,
             QuickBooks Online only) and Housecall Pro needs Essentials ($149/month billed annually)
             for QuickBooks Online. So among these six, the cheapest published route to QuickBooks
-            Online sync is Jobber Connect at $99/month. Outside this table, ServiceM8&rsquo;s free plan,
+            Online sync is Jobber Connect at $99/month. Housecall Pro&rsquo;s pricing page plan data lists
+            QuickBooks Online and Desktop on Essentials. Outside this table, ServiceM8&rsquo;s free plan,
             Tradify Lite ($47 per user) and Kickserv Start ($60 for up to 5 users) list QuickBooks
-            Online, and Kickserv and Service Fusion publish prices for plans with Desktop support.
-            Housecall Pro also supports QuickBooks Desktop but does not
-            publish which plan includes it, so confirm the plan with Housecall Pro. ServiceTitan,
+            Online, and Kickserv and Service Fusion publish prices for plans with Desktop support. ServiceTitan,
             Workiz, and FieldPulse support both versions but quote pricing per business.
           </p>
         </AnswerBlock>
@@ -221,10 +223,10 @@ export default function QuickBooksPage() {
             <Link href="/pricing/servicem8">ServiceM8</Link>, <Link href="/pricing/tradify">Tradify</Link>{' '}
             and <Link href="/pricing/kickserv">Kickserv</Link> pricing), and
             our <Link href="/compare/jobber-vs-housecall-pro">Jobber vs Housecall Pro comparison</Link>{' '}
-            covers the rest of that decision. QuickBooks Desktop plus a small team: Kickserv (Desktop
-            for $50 a month on Run) and <Link href="/pricing/service-fusion">Service Fusion</Link>{' '}
-            (Desktop on every plan) publish their prices, and Housecall Pro supports Desktop but you
-            need to confirm which plan includes it (our{' '}
+            covers the rest of that decision. QuickBooks Desktop plus a small team: Housecall Pro lists
+            Desktop on Essentials, and Kickserv (Desktop for $50 a month on Run) and{' '}
+            <Link href="/pricing/service-fusion">Service Fusion</Link> (Desktop on every plan) also
+            publish their prices (our{' '}
             <Link href="/pricing/housecall-pro">Housecall Pro pricing</Link> guide shows what each
             plan includes). Larger or
             commercial operations on either version: ServiceTitan supports both and is built for
@@ -268,7 +270,8 @@ export default function QuickBooksPage() {
               {[
                 { name: 'Jobber pricing (Connect plan, QuickBooks Online)', url: 'https://www.getjobber.com/pricing/', checked: '2026-07-08' },
                 { name: 'Housecall Pro QuickBooks (Online + Desktop; plan not named)', url: 'https://www.housecallpro.com/quickbooks/', checked: '2026-10-24' },
-                { name: 'Housecall Pro pricing (QuickBooks Online sync from Essentials)', url: 'https://www.housecallpro.com/pricing/', checked: '2026-10-24' },
+                { name: 'Housecall Pro pricing (QuickBooks Online sync from Essentials; plan data lists Online and Desktop on Essentials)', url: 'https://www.housecallpro.com/pricing/', checked: '2026-11-19' },
+                { name: 'Housecall Pro help: QuickBooks Desktop onboarding (US versions only)', url: 'https://help.housecallpro.com/en/articles/4327479-quickbooks-desktop-integration-onboarding-guide', checked: '2026-11-20' },
                 { name: 'ServiceTitan QuickBooks Online docs', url: 'https://help.servicetitan.com/v1/docs/quickbooks-online-1', checked: '2026-07-16' },
                 { name: 'ServiceTitan QuickBooks Desktop docs', url: 'https://help.servicetitan.com/docs/quickbooks-desktop-1', checked: '2026-07-16' },
                 { name: 'Workiz QuickBooks Online integration', url: 'https://www.workiz.com/integrations/quickbooks/', checked: '2026-07-16' },
