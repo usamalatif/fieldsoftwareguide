@@ -16,7 +16,7 @@ export const staticRouteLastmod: Record<string, string> = {
   '/by-industry': '2026-12-02',
   '/by-size': '2026-11-10',
   '/compare': '2026-12-01',
-  '/compare/jobber-vs-housecall-pro': '2026-11-21',
+  '/compare/jobber-vs-housecall-pro': '2026-12-07', // set to the merge day (held until after Dec 9)
   '/compare/fieldpulse-alternatives': articleDates['/compare/fieldpulse-alternatives'].contentUpdated,
   '/compare/housecall-pro-vs-servicetitan': articleDates['/compare/housecall-pro-vs-servicetitan'].contentUpdated,
   '/compare/servicetitan-vs-jobber': articleDates['/compare/servicetitan-vs-jobber'].contentUpdated,
