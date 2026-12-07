@@ -45,7 +45,7 @@ export const staticRouteLastmod: Record<string, string> = {
   '/compare/jobber-vs-servicem8': articleDates['/compare/jobber-vs-servicem8'].contentUpdated,
   '/compare/jobber-vs-kickserv': articleDates['/compare/jobber-vs-kickserv'].contentUpdated,
   '/compare/housecall-pro-vs-kickserv': articleDates['/compare/housecall-pro-vs-kickserv'].contentUpdated,
-  '/free': '2026-11-10',
+  '/free': '2026-12-07', // set to the actual merge day (held until after the Dec 9 GSC review)
   '/quickbooks': '2026-10-24',
   '/pricing': articleDates['/pricing'].contentUpdated,
   '/pricing/housecall-pro': articleDates['/pricing/housecall-pro'].contentUpdated,
@@ -128,7 +128,7 @@ export const staticRouteLastmod: Record<string, string> = {
   '/compare/housecall-pro-vs-fieldroutes': articleDates['/compare/housecall-pro-vs-fieldroutes'].contentUpdated,
   '/compare/servicetitan-vs-pestpac': articleDates['/compare/servicetitan-vs-pestpac'].contentUpdated,
   '/compare/workiz-vs-quoteiq': articleDates['/compare/workiz-vs-quoteiq'].contentUpdated,
-  '/for-small-business': '2026-10-24',
+  '/for-small-business': '2026-12-07', // set to the actual merge day (held until after the Dec 9 GSC review)
   '/guides': '2026-12-02',
   '/guides/refrigerant-tracking-software': articleDates['/guides/refrigerant-tracking-software'].contentUpdated,
   '/guides/hvac-dispatch-software': articleDates['/guides/hvac-dispatch-software'].contentUpdated,
