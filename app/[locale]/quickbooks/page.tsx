@@ -16,6 +16,10 @@ import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
  * Jobber and Housecall Pro plan gating verified 2026-07-08 on their pricing pages.
  * Do not edit the support matrix without re-verifying.
  * Housecall Pro pricing page rechecked 2026-10-24: QuickBooks Online sync starts on Essentials.
+ * 2026-12-07 (held to after the Dec 9 GSC export): corrected two outdated claims. Jobber Connect is the
+ * cheapest QuickBooks Online plan only among the six tabled tools (ServiceM8 free, Tradify Lite and
+ * Kickserv Start list it lower), and Housecall Pro is not the only published-price Desktop option
+ * (Kickserv $50 add-on on Run, Service Fusion on every plan). Facts from the site's pricing pages.
  * Its QuickBooks page lists Desktop support but names no plan, so no Desktop plan is claimed.
  */
 
@@ -25,7 +29,7 @@ export const metadata = buildMetadata({
     'Which FSM tools sync with QuickBooks Online and Desktop, verified July 2026: Jobber, Housecall Pro, ServiceTitan, Workiz, FieldPulse, and Commusoft.',
   slug: 'quickbooks',
   type: 'article',
-  modifiedTime: '2026-10-24',
+  modifiedTime: '2026-12-07',
   // 61-char keyword title; the template suffix would push it past Bing's 70-char limit.
   brandSuffix: false,
 })
@@ -39,12 +43,13 @@ const faqs = [
   {
     question: 'Does Jobber work with QuickBooks Desktop?',
     answer:
-      'No. Jobber syncs with QuickBooks Online only, and only from its Connect plan ($99/month billed annually) upward. The $29/month Core plan has no QuickBooks sync at all. If you run QuickBooks Desktop, look at Housecall Pro, ServiceTitan, Workiz, or FieldPulse instead.',
+      'No. Jobber syncs with QuickBooks Online only, and only from its Connect plan ($99/month billed annually) upward. The $29/month Core plan has no QuickBooks sync at all. If you run QuickBooks Desktop, look at Housecall Pro, ServiceTitan, Workiz, or FieldPulse instead, or at Kickserv and Service Fusion, which publish prices for plans with Desktop support.',
   },
   {
     question: 'What is the cheapest FSM software with QuickBooks sync?',
     answer:
-      'For QuickBooks Online, Jobber Connect at $99/month billed annually is the cheapest published plan that includes the sync. For QuickBooks Desktop, Housecall Pro is the only published-price option that supports it, but it does not publish which plan includes Desktop sync, so confirm the plan with Housecall Pro. ServiceTitan, Workiz, and FieldPulse also sync with both but are custom-quoted.',
+      'It depends on how many people you have. Among the six tools in our table, Jobber Connect at $99/month billed annually is the cheapest published plan with QuickBooks Online sync. Other tools list QuickBooks Online on lower plans: ServiceM8’s free plan (one user, 30 jobs a month), Tradify Lite ($47 per user a month) and Kickserv Start ($60 a month for up to 5 users). For QuickBooks Desktop, three vendors publish prices: Kickserv sells Desktop sync as a $50 a month add-on on its Run plan ($119 a month), Service Fusion lists QuickBooks Online and Desktop (Windows only) on every plan from Starter ($220 a month billed annually), and Housecall Pro supports Desktop but does not publish which plan includes it. ServiceTitan, Workiz, and FieldPulse quote their pricing.',
+
   },
   {
     question: 'Do the entry plans of Jobber and Housecall Pro include QuickBooks?',
@@ -54,7 +59,7 @@ const faqs = [
   {
     question: 'Which FSM tools support QuickBooks Desktop?',
     answer:
-      'Verified as of July 2026: Housecall Pro, ServiceTitan, Workiz, and FieldPulse all document QuickBooks Desktop sync. Jobber supports QuickBooks Online only, and Commusoft lists a QuickBooks Online integration only.',
+      'Of the six tools in our table, Housecall Pro, ServiceTitan, Workiz, and FieldPulse all document QuickBooks Desktop sync (checked July to October 2026). Jobber supports QuickBooks Online only, and Commusoft lists a QuickBooks Online integration only. Outside the table, Kickserv sells QuickBooks Desktop as a $50 a month add-on on its Run plan, and Service Fusion lists Desktop support (Windows only) on every plan.',
   },
   {
     question: 'Does Housecall Pro integrate with QuickBooks?',
@@ -96,7 +101,7 @@ export default function QuickBooksPage() {
         description="Which FSM tools sync with QuickBooks Online and Desktop, verified July 2026, including the minimum plan each vendor requires for the sync."
         slug="quickbooks"
         datePublished="2026-07-16"
-        dateModified="2026-10-24"
+        dateModified="2026-12-07"
         authorName="Usama Latif"
       />
       <BreadcrumbJsonLd items={crumbs} />
@@ -116,7 +121,7 @@ export default function QuickBooksPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="July 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             All six major field service management platforms sync with{' '}
             <strong>QuickBooks Online</strong>, but only four sync with{' '}
@@ -125,8 +130,11 @@ export default function QuickBooksPage() {
             only. The bigger catch is plan gating: neither entry plan of the two published-price
             vendors includes the sync. Jobber needs its Connect plan ($99/month billed annually,
             QuickBooks Online only) and Housecall Pro needs Essentials ($149/month billed annually)
-            for QuickBooks Online. So the cheapest published route to QuickBooks Online sync is
-            Jobber Connect at $99/month. Housecall Pro also supports QuickBooks Desktop but does not
+            for QuickBooks Online. So among these six, the cheapest published route to QuickBooks
+            Online sync is Jobber Connect at $99/month. Outside this table, ServiceM8&rsquo;s free plan,
+            Tradify Lite ($47 per user) and Kickserv Start ($60 for up to 5 users) list QuickBooks
+            Online, and Kickserv and Service Fusion publish prices for plans with Desktop support.
+            Housecall Pro also supports QuickBooks Desktop but does not
             publish which plan includes it, so confirm the plan with Housecall Pro. ServiceTitan,
             Workiz, and FieldPulse support both versions but quote pricing per business.
           </p>
@@ -208,10 +216,15 @@ export default function QuickBooksPage() {
           <h2>How to choose, in practice</h2>
           <p>
             Start from your QuickBooks version, then your team size. QuickBooks Online plus a small
-            team: Jobber Connect at $99/month billed annually is the cheapest published path, and
+            team: of the six tools above, Jobber Connect at $99/month billed annually is the cheapest
+            published path; ServiceM8, Tradify and Kickserv list QuickBooks Online on cheaper plans (see{' '}
+            <Link href="/pricing/servicem8">ServiceM8</Link>, <Link href="/pricing/tradify">Tradify</Link>{' '}
+            and <Link href="/pricing/kickserv">Kickserv</Link> pricing), and
             our <Link href="/compare/jobber-vs-housecall-pro">Jobber vs Housecall Pro comparison</Link>{' '}
-            covers the rest of that decision. QuickBooks Desktop plus a small team: Housecall Pro is
-            the published-price option to check, but confirm which plan includes Desktop sync (our{' '}
+            covers the rest of that decision. QuickBooks Desktop plus a small team: Kickserv (Desktop
+            for $50 a month on Run) and <Link href="/pricing/service-fusion">Service Fusion</Link>{' '}
+            (Desktop on every plan) publish their prices, and Housecall Pro supports Desktop but you
+            need to confirm which plan includes it (our{' '}
             <Link href="/pricing/housecall-pro">Housecall Pro pricing</Link> guide shows what each
             plan includes). Larger or
             commercial operations on either version: ServiceTitan supports both and is built for
@@ -239,7 +252,8 @@ export default function QuickBooksPage() {
             QuickBooks Online users can pick on features and price, since every major tool syncs
             with it; just budget for the right tier (Jobber Connect $99/month or Housecall Pro
             Essentials $149/month, billed annually). QuickBooks Desktop users have a shorter list:
-            Housecall Pro, ServiceTitan, Workiz, or FieldPulse. Confirm the sync tier in writing
+            Housecall Pro, ServiceTitan, Workiz, or FieldPulse, plus Kickserv and Service Fusion
+            outside our table. Confirm the sync tier in writing
             before you sign anything custom-quoted.
           </CalloutBox>
           <AuthorBio />
@@ -262,6 +276,11 @@ export default function QuickBooksPage() {
                 { name: 'FieldPulse QuickBooks Online sync docs', url: 'https://help.fieldpulse.com/en/articles/482397-sync-quickbooks-online', checked: '2026-07-16' },
                 { name: 'FieldPulse QuickBooks Desktop sync docs', url: 'https://help.fieldpulse.com/en/articles/9307828-sync-quickbooks-desktop', checked: '2026-07-16' },
                 { name: 'Commusoft QuickBooks Online integration', url: 'https://www.commusoft.com/en-us/integrations/quickbook-online/', checked: '2026-07-16' },
+                { name: 'ServiceM8 pricing (free plan with QuickBooks Online sync)', url: 'https://www.servicem8.com/us/pricing', checked: '2026-12-07' },
+                { name: 'Tradify pricing (QuickBooks Online sync on every plan)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-07' },
+                { name: 'Kickserv pricing (QuickBooks Online from Start, Desktop $50 a month on Run)', url: 'https://www.kickserv.com/pricing', checked: '2026-12-07' },
+                { name: 'Service Fusion pricing (QuickBooks integration on every plan)', url: 'https://www.servicefusion.com/pricing', checked: '2026-12-07' },
+                { name: 'Service Fusion help: QuickBooks Desktop setup (Windows only)', url: 'https://servicefusion.zendesk.com/hc/en-us/articles/360001111652-QuickBooks-Desktop-Setup-Instructions', checked: '2026-11-24' },
               ].map((s) => (
                 <li key={s.url}>
                   <a href={s.url} target="_blank" rel="nofollow noopener" className="hover:text-orange-600">

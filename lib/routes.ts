@@ -46,7 +46,7 @@ export const staticRouteLastmod: Record<string, string> = {
   '/compare/jobber-vs-kickserv': articleDates['/compare/jobber-vs-kickserv'].contentUpdated,
   '/compare/housecall-pro-vs-kickserv': articleDates['/compare/housecall-pro-vs-kickserv'].contentUpdated,
   '/free': '2026-11-10',
-  '/quickbooks': '2026-10-24',
+  '/quickbooks': '2026-12-07',
   '/pricing': articleDates['/pricing'].contentUpdated,
   '/pricing/housecall-pro': articleDates['/pricing/housecall-pro'].contentUpdated,
   '/pricing/jobber': articleDates['/pricing/jobber'].contentUpdated,
