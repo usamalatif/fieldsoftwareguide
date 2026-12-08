@@ -191,7 +191,6 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/how-to-start-a-roofing-business': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
   '/guides/how-to-start-a-pool-cleaning-business': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
   '/guides/cleaning-business-equipment': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  // Batch E keyword pages: set firstPublished and contentUpdated to the merge day.
   '/guides/pest-control-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
   '/guides/electrical-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
   '/guides/pool-cleaning-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
