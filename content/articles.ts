@@ -181,7 +181,6 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/how-to-start-a-handyman-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/how-to-start-a-pest-control-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/how-to-start-a-window-cleaning-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  // Batch D keyword pages: set firstPublished and contentUpdated to the merge day.
   '/guides/landscaping-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
   '/guides/handyman-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
   '/guides/hvac-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
