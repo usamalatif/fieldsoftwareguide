@@ -89,7 +89,7 @@ const g: GuideData = { path: PATH, ...{
     },
     {
       "id": "lean",
-      "heading": "One-page lean plan for a hvac business",
+      "heading": "One-page lean plan for an HVAC business",
       "paragraphs": [
         "The SBA lists nine components for a lean startup plan. Here is what each means for this trade:"
       ],
@@ -156,7 +156,7 @@ const g: GuideData = { path: PATH, ...{
       "answer": "The section table on this page works as a template: copy the SBA section names and fill in each one with the HVAC points listed."
     }
   ],
-  "bottomLineTitle": "Bottom line on a hvac business plan",
+  "bottomLineTitle": "Bottom line on an HVAC business plan",
   "bottomLine": "Use the SBA lean format to start and a traditional plan if you will borrow for vans and equipment. The plan should show how many calls per technician and maintenance agreements cover your costs through the slow months.",
   "footerLinks": [
     {
