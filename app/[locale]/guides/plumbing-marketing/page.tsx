@@ -33,7 +33,7 @@ const g: GuideData = { path: PATH, ...{
   "h1Lead": "Plumbing marketing",
   "h1Tail": "how to get more plumbing jobs from local customers",
   "heroLine": "The channels that bring local service jobs, with what Google and the FTC say about profiles, ads and reviews. Sources checked December 8, 2026.",
-  "answer": "Plumbing marketing is mostly about being found and answering fast when something breaks. Keep a complete, verified Google Business Profile with accurate hours (including emergency hours), ask every customer for a review (the FTC prohibits buying them), and consider Google Local Services Ads, where Google says you pay only for leads and plumbers are an eligible US category. Answer every call or text quickly, and turn one-time customers into repeat ones with maintenance reminders.",
+  "answer": "Plumbing marketing is mostly about being found and answering fast when something breaks. Keep a complete, verified Google Business Profile with accurate hours (including emergency hours), ask every customer for a review (the FTC’s 2024 rule bans buying fake reviews), and consider Google Local Services Ads, where Google says you pay only for leads and plumbers are an eligible US category. Answer every call or text quickly, and turn one-time customers into repeat ones with maintenance reminders.",
   "tableHeading": "Plumbing marketing channels",
   "tableNote": "Channels are our guidance. Google and FTC facts from the sources below, checked December 8, 2026. No costs are given: they depend on your market and budget.",
   "columns": [
@@ -59,7 +59,7 @@ const g: GuideData = { path: PATH, ...{
     {
       "channel": "Customer reviews",
       "what": "Ask after every job, with a direct review link by text",
-      "why": "Google says reviews help local ranking; the FTC prohibits buying them"
+      "why": "Google says reviews help local ranking; the FTC’s 2024 rule bans fake reviews and paying for positive ones"
     },
     {
       "channel": "Local Services Ads",

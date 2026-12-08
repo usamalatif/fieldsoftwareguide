@@ -33,7 +33,7 @@ const g: GuideData = { path: PATH, ...{
   "h1Lead": "Pest control marketing",
   "h1Tail": "how to get more pest control jobs from local customers",
   "heroLine": "The channels that bring local service jobs, with what Google and the FTC say about profiles, ads and reviews. Sources checked December 8, 2026.",
-  "answer": "Pest control marketing should bring customers who stay on a recurring plan, not only one-time calls. Keep a complete, verified Google Business Profile, ask every customer for a review (the FTC prohibits buying them), and consider Google Local Services Ads, where Google says you pay only for leads and pest control services are an eligible US category. Time campaigns to the pest seasons in your area, offer a recurring plan on every one-time call and build referral relationships with realtors and property managers.",
+  "answer": "Pest control marketing should bring customers who stay on a recurring plan, not only one-time calls. Keep a complete, verified Google Business Profile, ask every customer for a review (the FTC’s 2024 rule bans buying fake reviews), and consider Google Local Services Ads, where Google says you pay only for leads and pest control services are an eligible US category. Time campaigns to the pest seasons in your area, offer a recurring plan on every one-time call and build referral relationships with realtors and property managers.",
   "tableHeading": "Pest control marketing channels",
   "tableNote": "Channels are our guidance. Google and FTC facts from the sources below, checked December 8, 2026. No costs are given: they depend on your market and budget.",
   "columns": [
@@ -59,7 +59,7 @@ const g: GuideData = { path: PATH, ...{
     {
       "channel": "Customer reviews",
       "what": "Ask after the first service and again after a resolved problem",
-      "why": "Google says reviews help local ranking; the FTC prohibits buying them"
+      "why": "Google says reviews help local ranking; the FTC’s 2024 rule bans fake reviews and paying for positive ones"
     },
     {
       "channel": "Local Services Ads",
