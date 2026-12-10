@@ -15,19 +15,23 @@ import type { Industry } from '@/lib/industries'
  * LivSafe; QuickBooks Online and Desktop; quoted, from three technicians), BuildOps (NFPA 25 and 72
  * on its page; inspections through Inspect Point; priced by field and office users). No tool here
  * publishes a price for fire work, so the price range is not structured.
+ * 2026-12-10 near-page-1 PR (GSC 2026-11-10 to 12-07): "fire safety software" @6.8, "fire safety management
+ * software" @7.9, "fire safety business software" @14.6, "fire protection service management software" @24,
+ * "fire alarm inspection management software" @20. Title, description, answer and two FAQs updated.
+ * No new vendor facts; NFPA standards stated as what each vendor page names (2026-11-21 research).
  */
 export const fireProtection: Industry = {
   slug: 'fire-protection',
   name: 'Fire Protection',
   icon: '🧯',
   category: 'Specialized',
-  metaTitle: 'Best Fire Protection Service Management Software (2026)',
+  metaTitle: 'Fire Protection Service and Fire Safety Management Software (2026)',
   metaDescription:
-    'Fire protection service management software compared for NFPA 10, 25 and 72 inspections, deficiency quotes, compliance portals and multi-site accounts.',
+    'Fire protection and fire safety management software compared for NFPA 10, 25 and 72 inspections, fire alarm inspection reports, deficiency quotes and portals.',
   datePublished: '2026-11-21',
 
   answer:
-    'Fire protection companies need inspection software first and field service software second, so check which NFPA standards a tool names and how deficiencies and reports reach customers and AHJs. Among the six major FSM vendors, only ServiceTitan documents fire inspection depth: NFPA 25 and NFPA 72 forms, deficiencies turned into quotes, equipment scanning and AHJ-ready reports. FieldPulse has a fire and security page but names no NFPA standard. Fire-specific platforms go further: Inspect Point names NFPA 10, 25, 72, 80 and 101 and submits results to The Compliance Engine, IROL and LivSafe, and ServiceTrade connects to The Compliance Engine on its Fire Premium plan. BuildOps runs inspections through Inspect Point. None of these publishes a price, so get quotes based on your technician count.',
+    'Fire protection companies need fire safety and inspection software first and field service software second, so check which NFPA standards a tool names and how deficiencies and reports reach customers and AHJs. Among the six major FSM vendors, only ServiceTitan documents fire inspection depth: NFPA 25 and NFPA 72 forms, deficiencies turned into quotes, equipment scanning and AHJ-ready reports. FieldPulse has a fire and security page but names no NFPA standard. Fire-specific platforms go further: Inspect Point names NFPA 10, 25, 72, 80 and 101 and submits results to The Compliance Engine, IROL and LivSafe, and ServiceTrade connects to The Compliance Engine on its Fire Premium plan. BuildOps runs inspections through Inspect Point. None of these publishes a price, so get quotes based on your technician count.',
 
   intro:
     'A fire protection company sells recurring compliance. Extinguishers, sprinkler systems and fire alarm panels each have their own inspection, testing and maintenance cycle, every visit has to produce a report that the building owner and often the local authority having jurisdiction (AHJ) will read, and every deficiency found is a repair job waiting to be quoted. The right software schedules inspections by system and frequency, records each device at each site, turns deficiencies into priced quotes, and delivers reports to the customer and, where the jurisdiction uses one, a compliance portal.',
@@ -138,6 +142,16 @@ export const fireProtection: Industry = {
         'Fire-specific platforms cover the most: Inspect Point names NFPA 10, 25, 72, 80 and 101 and submits to The Compliance Engine, IROL and LivSafe, and ServiceTrade adds The Compliance Engine on Fire Premium. Among general FSM tools, ServiceTitan documents NFPA 25 and 72 forms and deficiency quotes. All are quote only.',
     },
     {
+      question: 'What is fire safety management software?',
+      answer:
+        'For a fire protection contractor, it is software that schedules the inspection, testing and maintenance of extinguishers, sprinkler systems and fire alarm systems, records each device at each site, turns deficiencies into quotes and sends reports to the building owner and, where the jurisdiction uses one, a compliance portal such as The Compliance Engine.',
+    },
+    {
+      question: 'What should fire alarm inspection management software include?',
+      answer:
+        'Digital NFPA 72 inspection forms, device records per panel and site, deficiencies that become quotes and report delivery. ServiceTitan’s fire page names NFPA 25 and NFPA 72 forms, Inspect Point names NFPA 10, 25, 72, 80 and 101, and BuildOps names NFPA 25 and 72 on its page and runs inspections through Inspect Point. Check that the forms match what your local authority having jurisdiction (AHJ) requires.',
+    },
+    {
       question: 'How much does fire inspection software cost?',
       answer:
         'None of the fire-focused tools we checked publishes a price. ServiceTrade prices mainly by technician count with free office users, Inspect Point quotes by team size, trades and modules starting at three technicians, and BuildOps prices by field and office users. Get written quotes for the same technician count.',
@@ -164,7 +178,7 @@ export const fireProtection: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-03',
+  lastUpdated: '2026-12-10',
   dataVerified: true,
   sources: [
     { name: 'ServiceTitan fire and life safety software', url: 'https://www.servicetitan.com/industries/fire-life-safety-software', checked: '2026-11-21' },

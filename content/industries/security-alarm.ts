@@ -19,19 +19,23 @@ import type { Industry } from '@/lib/industries'
  * security URL 404, left out.
  *
  * Retitled 2026-12-03 from GSC queries (export Sep 2 to Dec 1): "alarm company software", "alarm company management software", "security alarm company software" at positions 10 to 32.
+ * 2026-12-10 near-page-1 PR (GSC 2026-11-10 to 12-07): "security alarm company software" @16, "alarm monitoring
+ * software" @11.6, "alarm company management software" @30, "alarm company service software" @27. Title,
+ * description, answer and two FAQs now name these and separate monitoring from management software.
+ * No new vendor facts; Manitou and SedonaOffice wording reused from the 2026-11-21 research.
  */
 export const securityAlarm: Industry = {
   slug: 'security-alarm',
   name: 'Security and Alarm',
   icon: '🚨',
   category: 'Specialized',
-  metaTitle: 'Best Alarm Company Software for Security Businesses (2026)',
+  metaTitle: 'Best Security Alarm Company Software and Management Tools (2026)',
   metaDescription:
-    'Compare alarm company software for proposals, service agreements, inspections, device records, inventory and QuickBooks. Verified vendor features.',
+    'Compare security alarm company software for proposals, service agreements, inspections and device records, and how it differs from alarm monitoring software.',
   datePublished: '2026-11-21',
 
   answer:
-    'Security and alarm companies need multi-option proposals, recurring service agreements, inventory and records of the equipment they installed. ServiceTitan, Workiz and FieldPulse all have alarm or security pages, with multi-option estimates, service plans or agreements and dispatch, but none publishes a price and none of their pages names RMR or monitoring contracts. D-Tools Cloud, built for AV, security and low-voltage integrators, publishes prices from $99 a month ($89 billed annually) and tracks units by serial number. SedonaOffice, from Bold Group, is accounting and service software made for security companies. Manitou, also from Bold Group, is central station monitoring software, not a tool for scheduling installers.',
+    'Security alarm company software, also called alarm company management software, has to handle multi-option proposals, recurring service agreements, inventory and records of the equipment you installed. ServiceTitan, Workiz and FieldPulse all have alarm or security pages, with multi-option estimates, service plans or agreements and dispatch, but none publishes a price and none of their pages names RMR or monitoring contracts. D-Tools Cloud, built for AV, security and low-voltage integrators, publishes prices from $99 a month ($89 billed annually) and tracks units by serial number. SedonaOffice, from Bold Group, is accounting and service software made for security companies. Manitou, also from Bold Group, is central station monitoring software, not a tool for scheduling installers. If you are looking for alarm monitoring software, that is a separate category: it receives alarm signals at a central station, while the tools on this page run sales, installs, service and billing.',
 
   intro:
     'An alarm or security company designs systems, installs burglar alarms, cameras and access control, then services and inspects them for years. The software has to build a proposal with options, run an install that may span several days, keep a record of the panels, cameras and devices at each site and bill recurring service agreements. Inventory matters because installs use many small parts. Many companies also bill monitoring as recurring monthly revenue (RMR), which is often handled in accounting software, so check what each tool covers before you replace anything.',
@@ -160,6 +164,16 @@ export const securityAlarm: Industry = {
         'ServiceTitan, Workiz and FieldPulse all have alarm or security pages (quote only). D-Tools Cloud is built for security and low-voltage integrators and costs $99 to $1,199 a month. SedonaOffice is accounting and service software made for security companies.',
     },
     {
+      question: 'What is the difference between alarm monitoring software and alarm company management software?',
+      answer:
+        'Alarm monitoring software runs a central station. Manitou, from Bold Group, receives and manages security signals and alarms. Alarm company management software runs the business: proposals, installs, service agreements, inspections, inventory and billing. ServiceTitan, Workiz and FieldPulse cover the field service side, and SedonaOffice combines accounting and service for security companies. A company that monitors its own accounts may need both kinds.',
+    },
+    {
+      question: 'What should alarm company service software include?',
+      answer:
+        'Look for multi-option proposals, scheduling and dispatch for installs that can run over several days, service agreements for recurring visits, inspections, a record of the panels, cameras and devices at each site, inventory for install parts and an accounting sync. Also ask how each tool bills recurring monthly monitoring (RMR), because none of the field service security pages we checked names monitoring contracts.',
+    },
+    {
       question: 'How much does alarm company software cost?',
       answer:
         'D-Tools Cloud costs $99 to $1,199 a month, or $89 to $1,079 billed annually, plus a $250 to $2,500 setup fee. Housecall Pro starts at $59 a month billed annually. ServiceTitan, Workiz, FieldPulse and SedonaOffice do not publish prices.',
@@ -186,7 +200,7 @@ export const securityAlarm: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-03',
+  lastUpdated: '2026-12-10',
   dataVerified: true,
   sources: [
     { name: 'ServiceTitan alarm business software', url: 'https://www.servicetitan.com/industries/alarm-business-software', checked: '2026-11-21' },

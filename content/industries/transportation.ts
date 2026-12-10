@@ -16,6 +16,9 @@ import type { Industry } from '@/lib/industries'
  * 2026-11-20 (second correction): Housecall Pro's pricing page embeds plan data listing
  * "Customer equipment tracking" on Essentials ($149/mo); it is not in the visible plan cards. The
  * HVAC package (Essentials $229+) also lists it. Equipment tracking is described as listed on Essentials.
+ * 2026-12-10 near-page-1 PR (GSC 2026-11-10 to 12-07): "field service management software for transportation"
+ * @11.3 and a long ROI query @6.6. Description and answer now use the exact phrase; two FAQs added.
+ * No new vendor facts.
  */
 export const transportation: Industry = {
   slug: 'transportation',
@@ -24,11 +27,11 @@ export const transportation: Industry = {
   category: 'Field Services',
 
   metaDescription:
-    'Compare transportation field service software for mobile fleet repair, vehicle maintenance, roadside work orders and scheduling. Not trucking dispatch or TMS.',
+    'Field service management software for transportation compared: mobile fleet repair, vehicle maintenance, roadside work orders and dispatch. Not a TMS.',
   datePublished: '2026-07-08',
 
   answer:
-    'Transportation field service software schedules and documents repair work on vehicles: mobile mechanics, mobile fleet repair, trailer and reefer service, and roadside jobs. None of the six platforms we review markets a transportation vertical (rechecked October 2026), so pick by vehicle records and dispatch. ServiceTitan, FieldPulse, Commusoft, and Workiz keep service history per unit, and Housecall Pro (from $59/month billed annually) lists customer equipment tracking on Essentials ($149/month billed annually) and stores make, model and serial numbers in property profiles. Jobber (from $29/month billed annually) is the cheapest published plan but has no native asset tracking. For your own service vans, Housecall Pro sells Force Fleet Tracking at $20 per vehicle per month, ServiceTitan offers Fleet Pro, and Commusoft includes fleet tracking. None of these replaces trucking dispatch or a transportation management system (TMS), which plan loads, drivers, and freight.',
+    'Field service management software for transportation schedules and documents repair work on vehicles: mobile mechanics, mobile fleet repair, trailer and reefer service, and roadside jobs. None of the six platforms we review markets a transportation vertical (rechecked October 2026), so pick by vehicle records and dispatch. ServiceTitan, FieldPulse, Commusoft, and Workiz keep service history per unit, and Housecall Pro (from $59/month billed annually) lists customer equipment tracking on Essentials ($149/month billed annually) and stores make, model and serial numbers in property profiles. Jobber (from $29/month billed annually) is the cheapest published plan but has no native asset tracking. For your own service vans, Housecall Pro sells Force Fleet Tracking at $20 per vehicle per month, ServiceTitan offers Fleet Pro, and Commusoft includes fleet tracking. None of these replaces trucking dispatch or a transportation management system (TMS), which plan loads, drivers, and freight.',
 
   intro:
     'Transportation field service is about keeping customers’ vehicles on the road. Mobile mechanics and fleet-repair contractors drive to the truck, yard, or roadside, so the software has to dispatch the nearest tech, open the right unit by VIN or unit number, record the repair with photos and parts, and invoice the same day. Two kinds of vehicle data get mixed up here: the customer’s vehicles you repair, which live in asset records, and your own service vans, which GPS add-ons track. Freight dispatch and load planning are a separate software category.',
@@ -128,13 +131,23 @@ export const transportation: Industry = {
         'Yes, through asset records: ServiceTitan installed equipment, FieldPulse asset management, Commusoft asset maintenance, Workiz equipment tracking (Ultimate plan), and Housecall Pro property profiles (customer equipment tracking listed on Essentials). Jobber has no native asset tracking and relies on checklists and custom fields.',
     },
     {
+      question: 'Which FSM software gives transport companies the best return on preventive maintenance and emergency repairs?',
+      answer:
+        'No vendor we checked publishes independent return figures for transportation work, so judge each tool on what lowers the cost of a repair: sending the nearest tech, opening the unit history by VIN or unit number, recording parts from van stock and invoicing before the tech leaves. Recurring preventive maintenance is scheduled by date in the tools we checked, not by mileage, so confirm how a tool would schedule your fleet customers before you buy.',
+    },
+    {
+      question: 'Can transportation field service software handle emergency roadside repairs?',
+      answer:
+        'It handles the repair job, not towing or freight. A dispatcher assigns the call, the tech opens the unit by VIN or unit number, records the repair with photos and parts and invoices on site. For your own vans, GPS add-ons such as Housecall Pro Force Fleet Tracking ($20 per vehicle per month) or ServiceTitan Fleet Pro show where each van is, which helps the dispatcher pick a tech.',
+    },
+    {
       question: 'How much does fleet repair field service software cost?',
       answer:
         'ServiceTitan, FieldPulse, and Commusoft are custom-quoted. Published plans start at $29/month for Jobber Core and $59/month for Housecall Pro Basic, billed annually. Budget extra for van GPS where it is an add-on, such as Housecall Pro Force Fleet Tracking at $20 per vehicle per month.',
     },
   ],
 
-  lastUpdated: '2026-11-21',
+  lastUpdated: '2026-12-10',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing', url: 'https://www.getjobber.com/pricing/', checked: '2026-10-27' },
