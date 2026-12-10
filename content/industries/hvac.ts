@@ -13,7 +13,49 @@ import type { Industry } from '@/lib/industries'
  * Essentials $229 for 1 user / $299 for 5, MAX $649 for 8; its FAQ says MAX is $399 for
  * one user while the card shows $349, so both are stated). Billing basis of that package
  * is not labeled. Other Housecall Pro trade pages returned 405 and were not checked.
+ * 2026-12-11: small-business section gets a cost-by-team-size table (hvacTeamCosts) and a
+ * 5-technician FAQ. Figures reuse the site's verified pricing pages: Jobber bands from
+ * /pricing/jobber (checked 2026-11-03; Connect 5 and Plus 15 rechecked here 2026-11-19), Housecall Pro main grid and $35 extra user on MAX from
+ * /pricing/housecall-pro (checked 2026-11-19). Nothing new fetched. GSC (2026-11-10 to
+ * 2026-12-07): best hvac service software for small business 33 impressions at 79.9; hvac
+ * service software for small business 21 at 90.1; best hvac software for small business 7 at 74.7.
  */
+
+export type HvacTeamCostRow = { team: string; jobber: string; housecallPro: string; note: string }
+
+/** Standard monthly rates billed annually, from the vendors' main pricing grids. */
+export const hvacTeamCosts: HvacTeamCostRow[] = [
+  {
+    team: '1 technician',
+    jobber: 'Core $29; Connect $99',
+    housecallPro: 'Basic $59',
+    note: 'Neither entry plan syncs with QuickBooks. Jobber Connect adds QuickBooks Online or Xero sync and route optimization; at Housecall Pro, sync starts on Essentials ($149).',
+  },
+  {
+    team: 'Up to 5 users',
+    jobber: 'Connect $149; Grow $229',
+    housecallPro: 'Essentials $149',
+    note: 'Same price at this size. Both include QuickBooks Online sync; Housecall Pro Essentials also adds phone GPS and flat-rate pricing.',
+  },
+  {
+    team: '6 to 8 users',
+    jobber: '10-user band: Connect $229; Grow $299',
+    housecallPro: 'MAX $299 (includes 8 users)',
+    note: 'MAX is where Housecall Pro’s main grid adds Recurring Service Plans and route optimization. Jobber has no 8-user band, so you buy the 10-user band.',
+  },
+  {
+    team: '10 users',
+    jobber: 'Connect $229; Grow $299; Plus $449',
+    housecallPro: 'MAX $299 + 2 extra users at $35 = $369',
+    note: 'Housecall Pro lists extra users at $35 a month on MAX only.',
+  },
+  {
+    team: '15 users',
+    jobber: 'Connect $299; Grow $399; Plus $529',
+    housecallPro: 'MAX $299 + 7 extra users at $35 = $544',
+    note: 'Above 15 users, Jobber says to contact sales.',
+  },
+]
 export const hvac: Industry = {
   slug: 'hvac',
   name: 'HVAC',
@@ -151,6 +193,7 @@ export const hvac: Industry = {
       paragraphs: [
         'For a small HVAC business, the practical shortlist is Jobber and Housecall Pro. They are the two vendors in this comparison that publish prices, and both offer a 14-day free trial with no credit card. Jobber Core is the cheapest way in at $29/month billed annually for one user. Housecall Pro Basic is $59/month billed annually and includes review tools and online booking on the entry plan. If most of your work is for commercial accounts with multiple sites, see [commercial HVAC software](/guides/commercial-hvac-software).',
         'The catch for HVAC shops is accounting: neither entry plan includes QuickBooks sync. If you need it, compare Jobber Connect (QuickBooks Online only) with Housecall Pro Essentials (QuickBooks Online; confirm the plan for Desktop) in our guide to [FSM software that works with QuickBooks](/quickbooks). For the head-to-head decision, read [Jobber vs Housecall Pro](/compare/jobber-vs-housecall-pro). If scheduling is the bottleneck, compare [HVAC dispatch software](/guides/hvac-dispatch-software) by plan. Running a different trade too? See [field service software for small business](/for-small-business).',
+        'What you pay depends mostly on how many people need a login, because both vendors price by user. The table below shows the published monthly price for common small HVAC service team sizes, billed annually. Month-to-month billing costs more at both vendors, and Housecall Pro’s separate HVAC package (next section) is priced higher than its main grid, so ask which grid your quote uses.',
       ],
     },
     {
@@ -201,6 +244,11 @@ export const hvac: Industry = {
         'For most small HVAC businesses, start with Housecall Pro (from $59/month billed annually) or Jobber (from $29/month billed annually). Both publish prices and offer 14-day trials without a credit card. If you need QuickBooks sync, budget for Jobber Connect or Housecall Pro Essentials ($149/month billed annually for up to 5 users).',
     },
     {
+      question: 'How much does HVAC software cost for a small business with 5 technicians?',
+      answer:
+        'On published annual-billing prices, 5 users cost $149/month on Jobber Connect or on Housecall Pro Essentials, and both include QuickBooks Online sync. Jobber Grow is $229/month for 5 users. Housecall Pro’s separate HVAC package lists Essentials at $299 for 5 users, so ask which price applies to your quote. ServiceTitan, Workiz and FieldPulse price by quote.',
+    },
+    {
       question: 'How much does HVAC field service software cost?',
       answer:
         'Published plans start at $29/month for Jobber Core (1 user, billed annually; $49 month-to-month) and $59/month for Housecall Pro Basic (1 user). Cost rises with team size and features: Housecall Pro MAX is $299/month for up to 8 users ($329 month-to-month), and Jobber’s 15-user tiers run up to $529/month on Plus, both billed annually. ServiceTitan, Workiz, and FieldPulse are quote-based and scale with the number of technicians.',
@@ -232,16 +280,16 @@ export const hvac: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-10',
+  lastUpdated: '2026-12-11', // HVAC small business PR: set to the merge day.
   dataVerified: true,
   sources: [
-    { name: 'Jobber pricing', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-19' },
+    { name: 'Jobber pricing (plans and 5, 10 and 15 user bands)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-19' },
     { name: 'Jobber route optimization (Connect, Grow, Plus)', url: 'https://help.getjobber.com/en/articles/route-optimization-new-schedule/', checked: '2026-11-19' },
     { name: 'Jobber GPS waypoint tracking', url: 'https://help.getjobber.com/hc/en-us/articles/115009612507-GPS-Waypoint-Tracking', checked: '2026-11-19' },
     { name: 'Jobber progress invoicing (all plans)', url: 'https://help.getjobber.com/en/articles/progress-invoicing/', checked: '2026-11-19' },
     { name: 'Jobber recurring jobs', url: 'https://help.getjobber.com/hc/en-us/articles/115009542848-Create-a-Recurring-Job', checked: '2026-11-19' },
     { name: 'Jobber HVAC CRM guide (unit details in client fields)', url: 'https://www.getjobber.com/academy/hvac/best-hvac-crm-software/', checked: '2026-11-19' },
-    { name: 'Housecall Pro pricing (main plan grid)', url: 'https://www.housecallpro.com/pricing/', checked: '2026-11-19' },
+    { name: 'Housecall Pro pricing (main plan grid, $35 extra user on MAX)', url: 'https://www.housecallpro.com/pricing/', checked: '2026-11-19' },
     { name: 'Housecall Pro HVAC software (HVAC package and FAQ)', url: 'https://www.housecallpro.com/industries/hvac-software/', checked: '2026-11-19' },
     { name: 'Housecall Pro QuickBooks (Online + Desktop)', url: 'https://www.housecallpro.com/quickbooks/', checked: '2026-07-08' },
     { name: 'ServiceTitan pricing', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-19' },
