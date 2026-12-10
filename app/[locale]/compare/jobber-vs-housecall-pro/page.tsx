@@ -112,7 +112,7 @@ export default function JobberVsHousecallProPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             <strong>For solo operators and price-sensitive small teams, Jobber wins</strong> — Core
             is $29/month billed annually ($49 month-to-month) vs Housecall Pro Basic at $59/$79, and

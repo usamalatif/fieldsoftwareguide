@@ -144,7 +144,7 @@ export default function HousecallProPricingPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="October 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Housecall Pro has three plans. <strong>Basic</strong> costs $59/month billed annually
             or $79 month-to-month for one user. <strong>Essentials</strong> costs $149/month billed
