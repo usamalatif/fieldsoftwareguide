@@ -379,11 +379,39 @@ const tradeGroups: { slugs: string[]; guides: string[] }[] = [
 
 type IndustryLike = { slug: string; name: string; datePublished?: string; providers: { slug: string }[] }
 
-/** Industry pages first published before this date are in the measured set and stay unchanged. */
+/** Industry pages first published before this date get only the hand-picked links below. */
 const INDUSTRY_LINKS_FROM = '2026-11-18'
 
+/**
+ * Hand-picked links for the original industry pages (published before INDUSTRY_LINKS_FROM),
+ * added after the 2026-12-10 GSC review. Kept to two or three links per page so the
+ * pages do not change much. Equipment Rental and Oil & Gas are left out on purpose.
+ */
+const originalIndustryLinks: Record<string, RelatedLink[]> = {
+  hvac: [
+    { href: '/guides/hvac-dispatch-software', label: 'HVAC dispatch software' },
+    { href: '/guides/refrigerant-tracking-software', label: 'Refrigerant tracking software' },
+    { href: '/guides/commercial-hvac-software', label: 'Commercial HVAC software' },
+  ],
+  'pest-control': [
+    { href: '/pricing/pestpac', label: 'PestPac pricing' },
+    { href: '/guides/pesticide-application-record-software', label: 'Pesticide application record software' },
+  ],
+  refrigeration: [
+    { href: '/guides/refrigerant-tracking-software', label: 'Refrigerant tracking software' },
+    { href: '/guides/hvac-dispatch-software', label: 'HVAC dispatch software' },
+  ],
+  transportation: [
+    { href: '/guides/field-service-scheduling-software', label: 'Field service scheduling software' },
+    { href: '/guides/field-service-gps-tracking-software', label: 'GPS tracking for service fleets' },
+  ],
+}
+
 export function relatedForIndustry(ind: IndustryLike, published: IndustryLike[]): RelatedGroup[] {
-  if (!ind.datePublished || ind.datePublished < INDUSTRY_LINKS_FROM) return []
+  if (!ind.datePublished || ind.datePublished < INDUSTRY_LINKS_FROM) {
+    const links = (originalIndustryLinks[ind.slug] ?? []).filter((l) => isLive(l.href))
+    return links.length ? [{ title: `Guides for ${ind.name.toLowerCase()} businesses`, links }] : []
+  }
   const names = new Map(published.map((i) => [i.slug, i.name]))
   const groups = tradeGroups.filter((g) => g.slugs.includes(ind.slug))
 
