@@ -280,7 +280,7 @@ export const hvac: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-11', // HVAC small business PR: set to the merge day.
+  lastUpdated: '2026-12-11',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing (plans and 5, 10 and 15 user bands)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-19' },
