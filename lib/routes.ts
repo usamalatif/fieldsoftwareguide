@@ -12,7 +12,7 @@ import { articleDates } from '@/content/articles'
  * route's date only when you actually change that page's content.
  */
 export const staticRouteLastmod: Record<string, string> = {
-  '/': '2026-12-02',
+  '/': '2026-12-10', // Phase 4 PR: set to the merge day.
   '/by-industry': '2026-12-02',
   '/by-size': '2026-12-10',
   '/compare': '2026-12-01',

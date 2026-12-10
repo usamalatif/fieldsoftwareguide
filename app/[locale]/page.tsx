@@ -38,10 +38,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     // Suffix written literally: Next's title.template only applies to CHILD segments,
     // and this page shares the [locale] segment with the layout that defines it.
     // brandSuffix: false = guard measures the string as the absolute title it is.
-    title: 'Field Service Management Software by Industry | FieldSoftwareGuide',
+    // Phase 4 (2026-12-10): GSC head terms were "compare field service management software",
+    // "best field service management software" and "field service management software comparison".
+    title: 'Compare Field Service Management Software (2026) | FieldSoftwareGuide',
     brandSuffix: false,
     description:
-      'Independent field service management (FSM) software comparison by industry and business size, with real vendor-published pricing for HVAC, plumbing, and more.',
+      'Compare field service management (FSM) software by industry and team size. Independent picks with vendor-published prices, each checked and dated.',
     locale: loc,
   })
 }
@@ -51,6 +53,38 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const loc = (isLocale(locale) ? locale : defaultLocale) as Locale
   const L = (p: string) => localizePath(loc, p)
   const industries = getAllIndustries()
+
+  const startHere: { title: string; links: { href: string; label: string }[] }[] = [
+    {
+      title: 'Software guides',
+      links: [
+        { href: '/guides/field-service-quoting-software', label: 'Field service quoting software' },
+        { href: '/guides/field-service-scheduling-software', label: 'Field service scheduling software' },
+        { href: '/guides/hvac-dispatch-software', label: 'HVAC dispatch software' },
+        { href: '/guides/refrigerant-tracking-software', label: 'Refrigerant tracking software' },
+        { href: '/guides/job-costing-software-for-contractors', label: 'Job costing software for contractors' },
+        { href: '/guides/pesticide-application-record-software', label: 'Pesticide application record software' },
+      ],
+    },
+    {
+      title: 'Software by trade',
+      links: [
+        { href: '/by-industry/security-alarm', label: 'Security alarm company software' },
+        { href: '/by-industry/fire-protection', label: 'Fire protection and fire safety software' },
+        { href: '/by-industry/refrigeration', label: 'Refrigeration service management software' },
+        { href: '/by-industry/transportation', label: 'Field service software for transportation' },
+        { href: '/by-industry/tree-care', label: 'Tree care software for arborists' },
+      ],
+    },
+    {
+      title: 'Pricing breakdowns',
+      links: [
+        { href: '/pricing/fergus', label: 'Fergus pricing' },
+        { href: '/pricing/pestpac', label: 'PestPac pricing' },
+        { href: '/pricing/servicetrade', label: 'ServiceTrade pricing' },
+      ],
+    },
+  ]
 
   const valueProps = [
     { t: 'Real, vendor-checked pricing', d: 'Every price comes from the vendor’s own pricing page, with the date we checked it. Custom-priced tools say so — no invented numbers.' },
@@ -154,6 +188,34 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               </Link>
             )
           })}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-[1120px] px-5 pt-14 md:px-10" aria-labelledby="start-here-heading">
+        <h2 id="start-here-heading" className="text-[28px] font-extrabold tracking-[-0.02em] text-slate-900 dark:text-white">
+          Guides to start with
+        </h2>
+        <p className="mb-6 mt-1.5 text-[15px] text-slate-500 dark:text-slate-400">
+          Task guides, trade pages and pricing breakdowns, each with sources and check dates.
+        </p>
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          {startHere.map((group) => (
+            <div key={group.title} className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+              <h3 className="text-[13px] font-bold uppercase tracking-[0.06em] text-slate-400">{group.title}</h3>
+              <ul className="mt-3 space-y-2">
+                {group.links.map((l) => (
+                  <li key={l.href}>
+                    <Link
+                      href={L(l.href)}
+                      className="text-[15px] font-semibold text-slate-800 hover:text-orange-600 dark:text-slate-200 dark:hover:text-orange-400"
+                    >
+                      {l.label} →
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </section>
 
