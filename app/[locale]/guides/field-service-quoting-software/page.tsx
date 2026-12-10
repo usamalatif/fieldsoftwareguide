@@ -22,13 +22,17 @@ import { articleDates } from '@/content/articles'
  * Sources: vendor pricing pages and help centers, checked 2026-11-20 (Housecall Pro pricing grid
  * from the copy saved 2026-11-19; Workiz plan table from the copy saved 2026-11-19). Vendor
  * statistics are labelled as vendor claims. Nothing tested hands-on.
+ *
+ * 2026-12-10 near-page-1 PR (GSC 2026-11-10 to 12-07): "service quoting software" 670 impressions @15.5.
+ * Title gets the year, the answer block opens with a definition using that phrase, two FAQs added and
+ * the estimating section links the trade estimating guides. No new vendor facts.
  */
 
 const PATH = '/guides/field-service-quoting-software'
 // firstPublished stays unset until the first production publish, then never changes.
 const { firstPublished, contentUpdated } = articleDates[PATH]
 
-const TITLE = 'Field Service Quoting Software: Plans, Prices and Features Compared'
+const TITLE = 'Field Service Quoting Software (2026): Plans, Prices and Features'
 const DESCRIPTION =
   'Service quoting software compared: which plan unlocks quote options, deposits, e-signature, follow-ups and financing in Jobber, Housecall Pro and more.'
 
@@ -172,6 +176,16 @@ const faqs = [
       'You set a delay and the tool resends the quote or texts the customer. Jobber includes automated follow-ups from Connect, ServiceM8 on all plans, and Housecall Pro through its Pipeline add-on, which moves an estimate through three follow-ups and then marks it declined.',
   },
   {
+    question: 'What is the best service quoting software for a small business?',
+    answer:
+      'For one person, ServiceM8’s Free plan includes quote options, online acceptance, e-signature and automated follow-ups for up to 30 jobs a month, and Jobber Core costs $29 a month billed annually. For a small team selling replacements, Housecall Pro Essentials ($149 a month billed annually, up to 5 users) adds flat-rate pricing. Pick the plan that includes the options, deposits, follow-ups or financing you actually sell with.',
+  },
+  {
+    question: 'Do I need separate quoting software if I already use field service software?',
+    answer:
+      'Usually not. Every field service tool in this comparison includes quotes or estimates; the plan decides which quoting features you get. A separate estimating or takeoff tool makes sense when you bid from drawings or plans, such as commercial construction projects.',
+  },
+  {
     question: 'Is there free quoting software for field service?',
     answer:
       'ServiceM8’s Free plan includes quotes, quote options, online acceptance, e-signature and automated follow-ups for one user and up to 30 jobs a month. Most other vendors offer a free trial rather than a free plan; see our guide to free field service software.',
@@ -248,8 +262,10 @@ export default function FieldServiceQuotingSoftwarePage() {
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
         <AnswerBlock lastUpdated="December 2026">
           <p>
-            Every tool here builds quotes on a phone and lets customers approve them online. The
-            differences are in which plan adds the features that win bigger jobs.{' '}
+            <strong>Service quoting software</strong> lets a tech price a job from a price book, send
+            the quote to the customer’s phone for approval and e-signature, and turn it into a job once
+            approved. Every tool here does that; the differences are in which plan adds the features
+            that win bigger jobs.{' '}
             <strong>Jobber</strong> (from $29/month billed annually) adds automated quote follow-ups
             on Connect and optional line items on Grow. <strong>Housecall Pro</strong> (from
             $59/month) includes estimates, a price book and Wisetack financing on Basic, flat-rate
@@ -438,6 +454,9 @@ export default function FieldServiceQuotingSoftwarePage() {
             projects, usually need takeoff and bid software, which is outside this comparison. For
             commercial HVAC service quoting, see our{' '}
             <Link href="/guides/commercial-hvac-software" className={A}>commercial HVAC software</Link> guide.
+            For trade estimating, see our{' '}
+            <Link href="/guides/hvac-estimating-software" className={A}>HVAC estimating software</Link> and{' '}
+            <Link href="/guides/construction-estimating-software" className={A}>construction estimating software</Link> guides.
           </p>
 
           <h2 id="which-to-choose">Which quoting software fits?</h2>

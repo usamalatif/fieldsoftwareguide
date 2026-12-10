@@ -14,14 +14,18 @@ import type { Industry } from '@/lib/industries'
  * Subpart C) for HFCs/substitutes with GWP > 53, 15+ lb, leak repair from 2026-01-01;
  * ALD for 1,500+ lb commercial/IPR systems (new: within 30 days from 2026-01-01; installed
  * 2017-01-01 to 2025-12-31: by 2027-01-01).
+ * 2026-12-10 near-page-1 PR (GSC 2026-11-10 to 12-07): "refrigeration service management" @13.2, "field service
+ * management software refrigeration" @27.7, "smart commercial refrigeration fleet management" @25.8. metaTitle
+ * added (H1 unchanged), description and two FAQs. No new vendor facts.
  */
 export const refrigeration: Industry = {
   slug: 'refrigeration',
   name: 'Refrigeration',
   icon: '🧊',
   category: 'Trades',
+  metaTitle: 'Refrigeration Service Management Software: FSM Tools Compared (2026)',
   metaDescription:
-    'Compare refrigeration field service tools for dispatch, maintenance, work orders and equipment history. Know where refrigerant tracking differs.',
+    'Compare refrigeration service management software for warm-box dispatch, maintenance agreements, equipment history and EPA refrigerant records.',
   datePublished: '2026-07-08',
 
   answer:
@@ -90,6 +94,16 @@ export const refrigeration: Industry = {
         'Of the six platforms we review, ServiceTitan and Commusoft are the only two with dedicated commercial-refrigeration products (both custom-quoted). Smaller refrigeration shops often look at Housecall Pro (from $59/month billed annually) or Jobber (from $29/month billed annually), which market to HVAC but cover scheduling, dispatch, and invoicing.',
     },
     {
+      question: 'What is refrigeration service management software?',
+      answer:
+        'It is field service management software for companies that install and repair commercial refrigeration such as walk-in coolers, reach-ins and ice machines. It dispatches emergency warm-box calls, keeps per-unit history with make, model and refrigerant type, runs recurring maintenance agreements and records the refrigerant added at each visit. Of the six platforms we review, ServiceTitan and Commusoft have refrigeration-specific products.',
+    },
+    {
+      question: 'Can it manage commercial refrigeration units across many sites?',
+      answer:
+        'Yes, on the service side. Each cooler or case becomes an asset with its own history, and maintenance agreements can cover every site of a grocery or restaurant account. ServiceTitan, Commusoft, Workiz, Housecall Pro and FieldPulse keep per-unit records; Jobber has no native per-asset tracking. Remote temperature monitoring with sensors is a different kind of product, so if you need it, ask each vendor whether it connects to your sensors.',
+    },
+    {
       question: 'Can it handle 24/7 emergency and warm-box calls?',
       answer:
         'Yes. Workiz and ServiceTitan offer built-in call handling and fast dispatch so you can route an on-call tech to a down cooler quickly, which matters when inventory is at risk, and invoice from the field.',
@@ -116,7 +130,8 @@ export const refrigeration: Industry = {
     },
   ],
 
-  lastUpdated: '2026-11-19',
+  // Near-page-1 PR: set to the merge day.
+  lastUpdated: '2026-12-10',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-07' },
