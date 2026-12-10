@@ -226,7 +226,7 @@ export default function FieldPulseAlternativesPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             The closest FieldPulse alternatives are <strong>Jobber</strong>, <strong>Housecall Pro</strong>,{' '}
             <strong>Workiz</strong>, <strong>ServiceTitan</strong>, and <strong>Commusoft</strong>. Only

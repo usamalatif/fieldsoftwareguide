@@ -274,7 +274,7 @@ export default function HvacDispatchSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Every HVAC dispatch tool here has a drag-and-drop schedule. What separates them is which
             plan or add-on unlocks the rest. For a small shop, <strong>Jobber</strong> (from $29/month

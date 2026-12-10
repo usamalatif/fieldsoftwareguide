@@ -228,7 +228,7 @@ export default function PricingHubPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Of the six major field service platforms we track, only <strong>Jobber</strong> and{' '}
             <strong>Housecall Pro</strong> publish prices. Jobber starts at $29/month for one user

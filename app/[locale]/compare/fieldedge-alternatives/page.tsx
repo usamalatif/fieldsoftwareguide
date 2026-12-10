@@ -230,7 +230,7 @@ export default function FieldEdgeAlternativesPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             FieldEdge does not publish prices or offer a free trial, and its published terms renew
             for 12-month periods. If you want published prices and a trial, start with{' '}

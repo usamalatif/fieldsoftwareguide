@@ -251,7 +251,7 @@ export default function HvacMaintenanceAgreementSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Among tools that publish prices, <strong>Housecall Pro</strong> documents the most
             complete membership feature: plan templates, autopay, member discounts, a due-visit list

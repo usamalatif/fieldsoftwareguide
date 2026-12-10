@@ -185,7 +185,7 @@ export default function ServiceTitanVsJobberPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             <strong>Jobber</strong> fits small and growing service teams that want to see the price
             first: plans start at $29/month for one user, published team bands run up to 15 users,

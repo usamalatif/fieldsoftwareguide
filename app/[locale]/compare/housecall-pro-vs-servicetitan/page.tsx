@@ -178,7 +178,7 @@ export default function HousecallProVsServiceTitanPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             <strong>Housecall Pro</strong> fits small and growing home service teams that want a
             published price, a free trial and no long-term contract: plans start at $59/month for one

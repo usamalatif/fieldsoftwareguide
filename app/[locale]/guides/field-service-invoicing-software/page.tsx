@@ -254,7 +254,7 @@ export default function FieldServiceInvoicingSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Every field service tool here sends invoices and takes card payments. The differences are
             the processing fees and which plan unlocks reminders, deposits and accounting sync.{' '}

@@ -151,7 +151,7 @@ export default async function BySizePage({ params }: { params: Promise<{ locale:
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             The right field service software by business size comes down to how many users you
             pay for and which features each plan unlocks. Solo operators can start on Jobber Core

@@ -9,21 +9,20 @@
  * for a redeploy.
  */
 export const articleDates: Record<string, { firstPublished?: string; contentUpdated: string }> = {
-  // ServiceTitan packages PR: set contentUpdated to the merge day.
-  '/pricing': { firstPublished: '2026-11-10', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
-  '/pricing/housecall-pro': { firstPublished: '2026-10-26', contentUpdated: '2026-11-19' },
+  '/pricing': { firstPublished: '2026-11-10', contentUpdated: '2026-12-10' },
+  '/pricing/housecall-pro': { firstPublished: '2026-10-26', contentUpdated: '2026-12-10' },
   '/pricing/jobber': { firstPublished: '2026-11-03', contentUpdated: '2026-11-03' },
-  '/compare/fieldpulse-alternatives': { firstPublished: '2026-11-11', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
+  '/compare/fieldpulse-alternatives': { firstPublished: '2026-11-11', contentUpdated: '2026-12-10' },
   '/guides/refrigerant-tracking-software': { firstPublished: '2026-11-18', contentUpdated: '2026-11-18' },
-  '/compare/housecall-pro-vs-servicetitan': { firstPublished: '2026-11-18', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
-  '/guides/hvac-dispatch-software': { firstPublished: '2026-11-19', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
-  '/guides/commercial-hvac-software': { firstPublished: '2026-11-19', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
-  '/compare/servicetitan-vs-jobber': { firstPublished: '2026-11-19', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
-  '/guides/field-service-invoicing-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
-  '/guides/field-service-quoting-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
-  '/guides/hvac-maintenance-agreement-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
+  '/compare/housecall-pro-vs-servicetitan': { firstPublished: '2026-11-18', contentUpdated: '2026-12-10' },
+  '/guides/hvac-dispatch-software': { firstPublished: '2026-11-19', contentUpdated: '2026-12-10' },
+  '/guides/commercial-hvac-software': { firstPublished: '2026-11-19', contentUpdated: '2026-12-10' },
+  '/compare/servicetitan-vs-jobber': { firstPublished: '2026-11-19', contentUpdated: '2026-12-10' },
+  '/guides/field-service-invoicing-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-10' },
+  '/guides/field-service-quoting-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-10' },
+  '/guides/hvac-maintenance-agreement-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-10' },
   '/guides/open-source-field-service-software': { firstPublished: '2026-11-21', contentUpdated: '2026-11-21' },
-  '/compare/fieldedge-alternatives': { firstPublished: '2026-11-21', contentUpdated: '2026-12-07' }, // ServiceTitan packages PR: set contentUpdated to the merge day.
+  '/compare/fieldedge-alternatives': { firstPublished: '2026-11-21', contentUpdated: '2026-12-10' },
   '/compare/servicetitan-alternatives': { firstPublished: '2026-11-21', contentUpdated: '2026-11-28' },
   '/compare/jobber-alternatives': { firstPublished: '2026-11-21', contentUpdated: '2026-11-28' },
   '/compare/housecall-pro-alternatives': { firstPublished: '2026-11-21', contentUpdated: '2026-11-28' },
@@ -182,6 +181,26 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/how-to-start-a-handyman-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/how-to-start-a-pest-control-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/how-to-start-a-window-cleaning-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
+  '/guides/landscaping-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/handyman-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/hvac-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/pressure-washing-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/roofing-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/plumbing-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/how-to-start-an-electrical-business': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/how-to-start-a-roofing-business': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/how-to-start-a-pool-cleaning-business': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/cleaning-business-equipment': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/pest-control-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/electrical-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/pool-cleaning-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/window-cleaning-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/roofing-marketing': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/plumbing-marketing': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/pest-control-marketing': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/pressure-washing-business-equipment': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/landscaping-business-equipment': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/handyman-business-equipment': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
   '/guides/hvac-load-calculation': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/hvac-load-calculation-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/hvac-design-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
