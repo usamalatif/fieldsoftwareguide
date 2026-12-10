@@ -150,7 +150,7 @@ const tools: Tool[] = [
   {
     name: 'PestPac',
     href: '/pricing/pestpac',
-    plan: 'Quote only (Small Business, Professional, Enterprise); Billing and Payments listed from Small Business. Its billing page names no package for autopay',
+    plan: 'Quote only (Essential, Pro, Premium, Platinum); billing and payments in the core platform of every package. Its billing page names no package for autopay',
     how: 'Auto-pay with the card on file “charged automatically after service”; payment plans billed “at the desired frequency”; bulk monthly billing',
     processor: 'WorkWave Payments (card, ACH and contactless)',
     fees: 'Not published: “Processing rates vary based on your business’s annual volume”',
@@ -260,7 +260,7 @@ const sources = [
   { name: 'FieldRoutes pest control software (add-ons)', url: 'https://www.fieldroutes.com/solutions/pest-control-software', checked: '2026-11-28' },
   { name: 'FieldRoutes Terms of Service (payment processing agreement)', url: 'https://www.fieldroutes.com/terms-of-service', checked: '2026-11-28' },
   { name: 'FieldRoutes right to your data (payment token extraction)', url: 'https://www.fieldroutes.com/company/right-to-your-data', checked: '2026-11-28' },
-  { name: 'PestPac pricing: Small Business, Professional and Enterprise packages', url: 'https://www.pestpac.com/pricing', checked: '2026-11-29' },
+  { name: 'PestPac pricing: Essential, Pro, Premium and Platinum packages (per user, per year, five-user minimum)', url: 'https://www.pestpac.com/pricing', checked: '2026-12-10' },
   { name: 'PestPac accounting, billing and payments features', url: 'https://www.pestpac.com/features/accounting-software', checked: '2026-12-01' },
   { name: 'WorkWave Payments FAQ', url: 'https://www.workwave.com/fintech/faq', checked: '2026-11-29' },
   { name: 'Workiz pricing plans (service plans on Ultimate)', url: 'https://www.workiz.com/pricing-plans/', checked: '2026-11-24' },

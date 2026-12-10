@@ -141,10 +141,10 @@ const tools: Tool[] = [
   },
   {
     name: 'PestPac',
-    records: 'Customer Management on Small Business',
-    leads: 'Lead Management on Professional',
-    followups: 'Customer Communications on Professional',
-    marketing: 'Marketing Automation on Professional; Online Reviews listed among WorkWave’s pest features; no prices published',
+    records: 'Customer management in the core platform of every package',
+    leads: 'Sales Center on Premium and Platinum; an add-on on Pro',
+    followups: 'Communication Center on Premium and Platinum; an add-on on Pro',
+    marketing: 'No marketing tool named on its pricing page; Online Reviews listed among WorkWave’s pest features; no prices published',
   },
   {
     name: 'FieldRoutes',
@@ -191,7 +191,7 @@ const faqs = [
   {
     question: 'Which tools include a sales pipeline for leads?',
     answer:
-      'Markate includes a leads pipeline in its base price. GorillaDesk puts sales pipelines on Growth, QuoteIQ on Elite (up to 5) and Max (unlimited), PestPac Lead Management on Professional, Service Autopilot lead tracking on PRO and FieldEdge prospect tracking on Premier and Elite. FieldRoutes lists lead management on both plans. Jobber and Housecall Pro sell Pipeline as an add-on.',
+      'Markate includes a leads pipeline in its base price. GorillaDesk puts sales pipelines on Growth, QuoteIQ on Elite (up to 5) and Max (unlimited), PestPac Sales Center on Premium (an add-on on Pro), Service Autopilot lead tracking on PRO and FieldEdge prospect tracking on Premier and Elite. FieldRoutes lists lead management on both plans. Jobber and Housecall Pro sell Pipeline as an add-on.',
   },
   {
     question: 'Can one customer have more than one property?',
@@ -232,7 +232,7 @@ const sources = [
   { name: 'QuoteIQ help: pricing plans 2026 (reviews, pipelines, Atlas property details)', url: 'https://intercom.help/quoteiq/en/articles/16152075-quoteiq-pricing-plans-2026', checked: '2026-11-28' },
   { name: 'Markate pricing (leads pipeline, marketing add-ons)', url: 'https://www.markate.com/pricing', checked: '2026-11-29' },
   { name: 'Service Autopilot pricing (plans, features, chart)', url: 'https://www.serviceautopilot.com/pricing/', checked: '2026-11-29' },
-  { name: 'PestPac pricing: Small Business, Professional and Enterprise packages', url: 'https://www.pestpac.com/pricing', checked: '2026-11-29' },
+  { name: 'PestPac pricing: Essential, Pro, Premium and Platinum packages (per user, per year, five-user minimum)', url: 'https://www.pestpac.com/pricing', checked: '2026-12-10' },
   { name: 'WorkWave pest control software (online reviews, marketing automation)', url: 'https://www.workwave.com/industries/pest-control-software', checked: '2026-11-29' },
   { name: 'FieldRoutes pricing: Growth and Corporate plans', url: 'https://www.fieldroutes.com/company/pricing', checked: '2026-11-28' },
   { name: 'FieldRoutes Terms of Service (usage charges, Marketing Pro billing)', url: 'https://www.fieldroutes.com/terms-of-service', checked: '2026-11-28' },
@@ -274,7 +274,7 @@ export default function FieldServiceCrmSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Where vendors document customer records, they sit on the entry plan; the differences are in
             leads, automation and marketing. <strong>Markate</strong> includes a leads pipeline in its base price,{' '}
@@ -375,7 +375,7 @@ export default function FieldServiceCrmSoftwarePage() {
           <h2 id="records">Customer and property records</h2>
           <p>
             Jobber (client manager on Core), Service Fusion (Starter), Service Autopilot (Startup) and
-            PestPac (Small Business) list customer management on their entry plans. The useful question is
+            PestPac (Essential) list customer management on their entry plans. The useful question is
             how a tool handles customers with more than one address and how much history a technician can
             see. A <strong>Jobber</strong> client
             can hold several properties, and you can add a contact such as a property manager to many
@@ -400,7 +400,7 @@ export default function FieldServiceCrmSoftwarePage() {
           </p>
           <ul>
             <li><strong>Included in the base price</strong>: Markate lists a leads pipeline among the features with no price tag.</li>
-            <li><strong>On a higher plan</strong>: GorillaDesk sales pipelines on Growth; QuoteIQ up to 5 pipelines on Elite and unlimited on Max; Service Autopilot lead tracking from PRO; FieldEdge prospect tracking on Premier and Elite; Workiz Genius Leads on Pro and Ultimate; PestPac Lead Management on Professional.</li>
+            <li><strong>On a higher plan</strong>: GorillaDesk sales pipelines on Growth; QuoteIQ up to 5 pipelines on Elite and unlimited on Max; Service Autopilot lead tracking from PRO; FieldEdge prospect tracking on Premier and Elite; Workiz Genius Leads on Pro and Ultimate; PestPac Sales Center on Premium, or as an add-on on Pro.</li>
             <li><strong>On every plan</strong>: FieldRoutes lists lead management and mobile sales on both Growth and Corporate.</li>
             <li><strong>Add-on</strong>: Jobber Sales Pipeline ($49 a month, included on Plus) and Housecall Pro Pipeline (no price on its pricing page), which resends an estimate after a set number of days and declines it after the third follow-up.</li>
           </ul>
@@ -466,8 +466,9 @@ export default function FieldServiceCrmSoftwarePage() {
             ServiceTitan&rsquo;s Demand AI package adds campaign automation and AI targeting on top of Core,
             and Marketing Pro is listed separately as a Pro product without a price. FieldRoutes Marketing Pro
             runs email and direct mail campaigns and, under FieldRoutes&rsquo; terms, is billed separately for
-            each office or location based on active contacts, direct mail orders and features. PestPac puts
-            Marketing Automation on its Professional package. None of the three publishes a price. See{' '}
+            each office or location based on active contacts, direct mail orders and features. PestPac&rsquo;s
+            pricing page names no marketing tool, only Communication Center and Sales Center. None of the
+            three publishes a price. See{' '}
             <Link href="/pricing/servicetitan" className={A}>ServiceTitan</Link>,{' '}
             <Link href="/pricing/fieldroutes" className={A}>FieldRoutes</Link> and{' '}
             <Link href="/pricing/pestpac" className={A}>PestPac</Link> pricing, or{' '}

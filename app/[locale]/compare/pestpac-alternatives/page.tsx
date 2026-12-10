@@ -79,11 +79,11 @@ type Tool = {
 const tools: Tool[] = [
   {
     name: 'PestPac (for reference)',
-    shown: 'No: Small Business, Professional and Enterprise packages, priced by a consultant',
-    basis: 'Size and needs, including users and features; the Order Form sets the usage basis',
+    shown: 'No: Essential, Pro, Premium and Platinum packages, each per user per year with a five-user minimum, quoted by a consultant',
+    basis: 'Per user, per year, with a five-user minimum on every package; the Order Form sets how users are counted',
     term: '12 months if the Order Form names no term',
     renewal: 'Auto-renews; 30 days’ notice to cancel@workwave.com; up to 5% rise unless 60 days’ notice of other pricing',
-    pest: 'EPA-number chemical database; California, Arizona and New York reports; termite inspection on Small Business',
+    pest: 'EPA-number chemical database; California, Arizona and New York reports; termite inspection in the core platform of every package',
   },
   {
     name: 'GorillaDesk',
@@ -144,7 +144,7 @@ const cols: { key: keyof Omit<Tool, 'name'>; label: string }[] = [
 ]
 
 const routing: { tool: string; where: string }[] = [
-  { tool: 'PestPac', where: 'Smart Scheduling and Route Optimization listed on Professional; Small Business lists basic scheduling and routing. No price.' },
+  { tool: 'PestPac', where: 'Advanced Routing included from Pro and an add-on on Essential; scheduling is in every package. No price.' },
   { tool: 'GorillaDesk', where: 'Pro: $99 a month for the first route, $50 per added route. Not on Basic.' },
   { tool: 'QuoteIQ', where: 'Elite: $299.99 a month with 10 users. Not on Pro.' },
   { tool: 'Jobber', where: 'Connect: $99 a month for 1 user or $149 for 5 users, billed annually; run on jobber.com. Not on Core.' },
@@ -187,7 +187,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'PestPac pricing: Small Business, Professional and Enterprise packages', url: 'https://www.pestpac.com/pricing', checked: '2026-11-29' },
+  { name: 'PestPac pricing: Essential, Pro, Premium and Platinum packages (per user, per year, five-user minimum)', url: 'https://www.pestpac.com/pricing', checked: '2026-12-10' },
   { name: 'PestPac home page (pricing FAQ, who it is built for)', url: 'https://www.pestpac.com/', checked: '2026-11-29' },
   { name: 'PestPac chemical tracking (EPA numbers, state reports)', url: 'https://www.pestpac.com/features/chemical-tracking-software', checked: '2026-07-08' },
   { name: 'WorkWave general terms and conditions (last updated January 1, 2025)', url: 'https://www.workwave.com/general-terms-and-conditions', checked: '2026-11-29' },
@@ -258,9 +258,9 @@ export default function PestPacAlternativesPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
-            PestPac publishes no prices: a consultant builds a Small Business, Professional or Enterprise package,
+            PestPac publishes no prices: a consultant quotes an Essential, Pro, Premium or Platinum package,
             and WorkWave&rsquo;s agreement defaults to a 12-month term that renews unless you give 30 days&rsquo;
             notice. Four alternatives publish prices with no long contract: <strong>GorillaDesk</strong> (per route,
             from $49 a month), <strong>QuoteIQ</strong> ($29.99 to $699.99 a month with users included),{' '}

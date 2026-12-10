@@ -72,26 +72,26 @@ const crumbs = [
 
 const rows: { feature: string; jobber: string; pp: string }[] = [
   { feature: 'What sets the price', jobber: 'Plan and team size: 1 user, or bands of 5, 10 and 15 users; extra users $29 a month each', pp: 'Not published as one basis: the home page names the number of users and the features you need; the WorkWave agreement lets your Order Form use users, office locations, technicians or devices' },
-  { feature: 'Published prices', jobber: 'Core $29, Connect $99, Grow $149 for 1 user, Plus $399 for 5 users a month, annual prepaid (USD, excluding sales tax); 16+ users contact sales', pp: 'None. Small Business, Professional and Enterprise packages list features only; “speak with a consultant” for pricing' },
+  { feature: 'Published prices', jobber: 'Core $29, Connect $99, Grow $149 for 1 user, Plus $399 for 5 users a month, annual prepaid (USD, excluding sales tax); 16+ users contact sales', pp: 'None. Essential, Pro, Premium and Platinum packages list features only; “speak with a consultant” for pricing' },
   { feature: 'Who it’s built for', jobber: 'General field service plans, the same for every trade; Jobber also has a pest control industry page', pp: 'Residential and commercial pest control businesses with growing teams, including multi-location companies and franchisors' },
   { feature: 'Free trial', jobber: '14 days on Grow, no credit card', pp: 'None on the pages we checked; a demo with a specialist. The agreement allows a trial only if an Order Form sets one' },
   { feature: 'Term and billing', jobber: 'Annual prepaid (paid upfront), 1-year commitment billed monthly, or no commitment (Core $29, $39 or $49)', pp: 'Term set by the Order Form, 12 months if it is silent; billed in advance at the Order Form’s frequency; one-time fees and the first month at signing' },
   { feature: 'Renewal and price changes', jobber: 'All options renew automatically unless set to non-renew; price-change rules not stated on its pricing page', pp: 'Auto-renews unless you email cancel@workwave.com at least 30 days before the term ends; renewal up to 5% higher unless WorkWave gives 60 days’ notice of different pricing (not a hard cap)' },
   { feature: 'Cutting back and leaving early', jobber: 'No commitment: cancel any time; 1-year commitment: billed until the term ends; annual prepaid non-refundable; downgrade at the end of a billing cycle', pp: 'Fees non-cancelable and non-refundable; quantities cannot be decreased during the term; early termination fees if you decrease services mid-term' },
-  { feature: 'Routing', jobber: 'Routing and GPS tracking from Connect ($99, 1 user); route optimization runs in the web app, for admins', pp: 'Basic scheduling and routing on Small Business; smart scheduling and route optimization on Professional; GPS vehicle tracking listed, package not stated' },
+  { feature: 'Routing', jobber: 'Routing and GPS tracking from Connect ($99, 1 user); route optimization runs in the web app, for admins', pp: 'Scheduling in every package; Advanced Routing and Technician Tracker from Pro, Advanced Routing an add-on on Essential' },
   { feature: 'Chemical and product tracking', jobber: 'Chemicals and pesticides per job with registration numbers and target pests; “select plans”; entered on jobber.com, not the mobile app; state reports not documented', pp: 'Chemical database with EPA registration number, concentration and quantity, auto-filled in the mobile app; California Material, California Cal-Ag and Arizona TARF reports named; package not stated' },
-  { feature: 'Pest-specific tools', jobber: 'Beyond chemical tracking, none named in the plan features on its pricing page', pp: 'Termite inspection (Small Business); IPM and multi-unit support, digital forms and Logbook (Professional); Logbook and Auditor Reports (Enterprise)' },
+  { feature: 'Pest-specific tools', jobber: 'Beyond chemical tracking, none named in the plan features on its pricing page', pp: 'Termite inspection in every package; Commercial Management for multi-unit buildings and Custom Forms Manager from Pro' },
   { feature: 'Recurring service billing', jobber: 'No service agreement module documented; automatic payments from Connect, on recurring jobs, tried once if a charge fails', pp: 'Service agreements not named on the pages we read; auto-pay with the card on file “charged automatically after service”, payment plans billed “at the desired frequency”, bulk monthly billing' },
-  { feature: 'Accounting', jobber: 'QuickBooks Online and Xero sync from Connect; QuickBooks Desktop not listed', pp: 'Basic accounting on Small Business; general ledger export on Professional; QuickBooks listed as an integration, Online or Desktop not stated' },
+  { feature: 'Accounting', jobber: 'QuickBooks Online and Xero sync from Connect; QuickBooks Desktop not listed', pp: 'Accounting in every package; QuickBooks listed as an integration, Online or Desktop not stated' },
   { feature: 'Card and bank payments', jobber: '2.9% + 30¢ online; 2.7% + 30¢ Tap to Pay (US and Canada); ACH 1% (US only); instant payout +1%', pp: 'WorkWave Payments: one flat card rate set by card volume, not published; card, ACH and contactless; $500 early termination fee; $3,000 per card-token migration request' },
-  { feature: 'Branches and data at exit', jobber: 'No branch feature found in our sources; data export at exit not documented in our sources', pp: 'Multi-branch on Enterprise; a backup on request within 30 days after termination, at the then-current fee, if all fees are paid' },
+  { feature: 'Branches and data at exit', jobber: 'No branch feature found in our sources; data export at exit not documented in our sources', pp: 'Premium aimed at multi-branch companies; a backup on request within 30 days after termination, at the then-current fee, if all fees are paid' },
 ]
 
 const faqs = [
   {
     question: 'Is Jobber cheaper than PestPac?',
     answer:
-      'We cannot say, because PestPac does not publish prices. Jobber lists Connect, its first plan with routing, at $99 a month billed annually for one user and $149 for a 5-user band. PestPac sells Small Business, Professional and Enterprise packages through a consultant, with one-time setup fees set in the Order Form. Get a written PestPac quote and set it against the Jobber band for your team size.',
+      'We cannot say, because PestPac does not publish prices. Jobber lists Connect, its first plan with routing, at $99 a month billed annually for one user and $149 for a 5-user band. PestPac sells Essential, Pro, Premium and Platinum packages through a consultant, with one-time setup fees set in the Order Form. Get a written PestPac quote and set it against the Jobber band for your team size.',
   },
   {
     question: 'Does Jobber track pesticides like PestPac?',
@@ -131,7 +131,7 @@ const sources = [
   { name: 'Jobber help: chemical tracking (select plans, jobber.com only)', url: 'https://help.getjobber.com/en/articles/chemical-tracking/', checked: '2026-11-07' },
   { name: 'Jobber help: automatic payments', url: 'https://help.getjobber.com/hc/en-us/articles/360036931633-Automatic-Payments', checked: '2026-11-20' },
   { name: 'Jobber pest control software', url: 'https://www.getjobber.com/industries/pest-control-software/', checked: '2026-07-08' },
-  { name: 'PestPac pricing: Small Business, Professional and Enterprise packages', url: 'https://www.pestpac.com/pricing', checked: '2026-11-29' },
+  { name: 'PestPac pricing: Essential, Pro, Premium and Platinum packages (per user, per year, five-user minimum)', url: 'https://www.pestpac.com/pricing', checked: '2026-12-10' },
   { name: 'PestPac home page (pricing FAQ, who it is for)', url: 'https://www.pestpac.com/', checked: '2026-11-29' },
   { name: 'WorkWave pest control software (integrations, GPS tracking)', url: 'https://www.workwave.com/industries/pest-control-software', checked: '2026-11-29' },
   { name: 'WorkWave general terms and conditions (last updated January 1, 2025)', url: 'https://www.workwave.com/general-terms-and-conditions', checked: '2026-11-29' },
@@ -178,10 +178,10 @@ export default function JobberVsPestPacPage() {
             <strong>Jobber</strong> publishes general field service plans: Core $29, Connect $99 and Grow $149
             a month for one user, billed annually, with 5, 10 and 15 user bands and a no-commitment option
             you can cancel at any time. <strong>PestPac</strong> is built for pest control and publishes no
-            prices: its Small Business, Professional and Enterprise packages are sold through a consultant on
+            prices: its Essential, Pro, Premium and Platinum packages are sold through a consultant on
             WorkWave&rsquo;s contract, which defaults to 12 months, renews automatically and allows renewal
             increases above 5% with 60 days&rsquo; notice. Both document chemical records with registration
-            numbers; PestPac also names California and Arizona reports and lists termite and IPM tools. Pick
+            numbers; PestPac also names California and Arizona reports and lists termite inspection and commercial account tools. Pick
             Jobber for a known price and easy exit, PestPac for pest-specific depth you have priced in writing.
           </p>
         </AnswerBlock>
@@ -226,8 +226,8 @@ export default function JobberVsPestPacPage() {
             <Link href="/pricing/jobber" className={A}>Jobber pricing</Link> guide.
           </p>
           <p>
-            PestPac publishes no prices. Its pricing page lists three packages with a &ldquo;speak with a
-            consultant&rdquo; prompt, and its home page says price depends on the size and needs of your
+            PestPac publishes no prices. Its pricing page lists four packages, each priced per user, per year,
+            with a five-user minimum, and offers a quote from a consultant, and its home page says price depends on the size and needs of your
             business, including the number of users and the features you need. WorkWave&rsquo;s agreement lets
             the Order Form count concurrent or named users, office locations, technicians or devices, and
             WorkWave&rsquo;s sales form asks for your number of employees and the fleet size that needs routing.
@@ -269,9 +269,9 @@ export default function JobberVsPestPacPage() {
             guide compares nine tools.
           </p>
           <p>
-            <strong>Pest-specific workflows.</strong> PestPac&rsquo;s pricing page lists termite inspection on
-            Small Business, IPM and multi-unit support, digital forms and Logbook on Professional, and Logbook
-            and Auditor Reports on Enterprise. Jobber&rsquo;s plans are the same for every trade, and beyond chemical
+            <strong>Pest-specific workflows.</strong> PestPac&rsquo;s pricing page puts termite inspection in
+            the core platform of every package, and Custom Forms Manager and Commercial Management (commercial
+            accounts and multi-unit buildings) on Pro and above, with Commercial Management an add-on on Essential. Jobber&rsquo;s plans are the same for every trade, and beyond chemical
             tracking its plan features name no pest-specific tools; it adds checklists from Connect.
           </p>
           <p>
@@ -284,9 +284,9 @@ export default function JobberVsPestPacPage() {
           </p>
           <p>
             <strong>Routing.</strong> Jobber adds routing and GPS tracking on Connect; its route optimization runs
-            in the web app and is for admins. PestPac lists basic scheduling and routing on Small Business and
-            smart scheduling with route optimization on Professional, and WorkWave&rsquo;s pest page lists GPS
-            vehicle tracking without naming a package. See our{' '}
+            in the web app and is for admins. PestPac includes scheduling in every package, and Advanced Routing
+            and Technician Tracker (live vehicle locations) from Pro, with Advanced Routing an add-on on
+            Essential. See our{' '}
             <Link href="/guides/route-optimization-software" className={A}>route optimization guide</Link>.
           </p>
 
@@ -324,10 +324,10 @@ export default function JobberVsPestPacPage() {
           </p>
           <p>
             Jobber syncs with QuickBooks Online and Xero from Connect and does not list QuickBooks Desktop.
-            PestPac lists basic accounting on Small Business and general ledger export on Professional, and
+            PestPac includes accounting in the core platform of every package, and
             WorkWave lists QuickBooks as an integration without saying Online or Desktop; see our{' '}
             <Link href="/quickbooks" className={A}>QuickBooks guide</Link>. For several offices, PestPac&rsquo;s
-            Enterprise package lists multi-branch, while we found no branch feature for Jobber in our sources; see
+            Premium package is aimed at growth and multi-branch companies, while we found no branch feature for Jobber in our sources; see
             the <Link href="/guides/multi-location-field-service-software" className={A}>multi-location guide</Link>.
             When leaving, PestPac provides a backup only if you ask within 30 days of termination, at the
             then-current fee; Jobber&rsquo;s export process is not documented in our sources, so export your
@@ -339,8 +339,8 @@ export default function JobberVsPestPacPage() {
             <li><strong>Small pest or mixed-trade crew that wants a known monthly price:</strong> Jobber, from Connect for routing.</li>
             <li><strong>You want to cancel or shrink without penalty:</strong> Jobber on no-commitment billing; PestPac quantities cannot drop mid-term.</li>
             <li><strong>You file California or Arizona pesticide-use reports:</strong> PestPac names those reports; Jobber documents none.</li>
-            <li><strong>Termite inspections, IPM or multi-unit accounts:</strong> PestPac lists them in its packages.</li>
-            <li><strong>Several branches or a franchise:</strong> PestPac Enterprise lists multi-branch.</li>
+            <li><strong>Termite inspections, commercial accounts or multi-unit buildings:</strong> PestPac lists them in its packages.</li>
+            <li><strong>Several branches or a franchise:</strong> PestPac aims its Premium package at multi-branch companies.</li>
             <li><strong>Published card and ACH rates:</strong> Jobber; WorkWave Payments sets your card rate by volume.</li>
           </ul>
           <p>
@@ -365,7 +365,7 @@ export default function JobberVsPestPacPage() {
             The deciding questions are how much pest-specific depth you need and how much contract you can
             carry. Jobber publishes its team-band prices up to 15 users, sells a no-commitment option and publishes its
             payment fees, but documents no state reports or pest workflows beyond chemical records. PestPac
-            names state reports, termite and IPM tools and multi-branch support, at a price you only see in a
+            names state reports, termite inspection, commercial account tools and a multi-branch package, at a price you only see in a
             quote and on a WorkWave contract that auto-renews and cannot shrink mid-term. Our{' '}
             <Link href="/how-we-review" className={A}>review method</Link> explains why we show only prices
             vendors publish.

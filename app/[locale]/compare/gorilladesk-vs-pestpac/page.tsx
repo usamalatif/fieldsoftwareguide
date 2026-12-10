@@ -61,7 +61,7 @@ const crumbs = [
 
 const rows: { feature: string; gd: string; pp: string }[] = [
   { feature: 'What you pay for', gd: 'Routes: one technician’s schedule; admin, manager, sales and crew users are free on every plan', pp: 'Not published as a single basis: the home page names the number of users and the features you need; the WorkWave agreement lets your Order Form set it (concurrent or named users, office locations, technicians or devices)' },
-  { feature: 'Published prices', gd: 'Basic $49, Pro $99, Growth $149 a month for the first route, in US dollars', pp: 'None. Small Business, Professional and Enterprise packages list features only; “speak with a consultant” for pricing' },
+  { feature: 'Published prices', gd: 'Basic $49, Pro $99, Growth $149 a month for the first route, in US dollars', pp: 'None. Essential, Pro, Premium and Platinum packages list features only; “speak with a consultant” for pricing' },
   { feature: 'Adding or cutting capacity', gd: 'Extra routes from $30 to $100 each by plan; upgrades apply at once, downgrades at the end of the billing cycle', pp: 'Users can be added mid-term at your existing pricing, prorated; quantities cannot be decreased during the term' },
   { feature: 'Who it’s built for', gd: 'Pest control companies with 1 to 20+ technicians, not a 50+ technician commercial-only system; templates for lawn care, mosquito, termite and other trades', pp: 'Residential and commercial pest control businesses with growing teams, including multi-location companies and franchisors' },
   { feature: 'Trial and setup', gd: '14-day free trial, no credit card; no setup fees; free data migration; free training noted for Basic', pp: 'No free trial on the pages we read; a demo with a specialist. One-time initial fees and training set in the Order Form, amounts not published' },
@@ -70,7 +70,7 @@ const rows: { feature: string; gd: string; pp: string }[] = [
   { feature: 'Refunds and leaving early', gd: 'Monthly plans cancel at any time without penalty; access to the end of the paid period; payments already made not refunded', pp: 'Fees non-cancelable and non-refundable; early termination fees if you decrease services mid-term' },
   { feature: 'Billing and late payment', gd: 'Monthly, or yearly up front; late-payment terms not documented in our sources', pp: 'In advance at the Order Form’s frequency, due on receipt; $25 handling fee per non-automatic payment; 1.5% a month after 30 days late, plus possible acceleration of the rest of the term' },
   { feature: 'Card payments', gd: 'Connects to Stripe (2.9% + 30¢; 2.7% + 5¢ card reader) or Square (2.9% + 30¢ online; 2.6% + 15¢ in the field); ACH not documented', pp: 'WorkWave Payments: one flat rate set by card volume, not published; term runs with the software; $500 early termination fee; $3,000 per card-token migration request' },
-  { feature: 'Routing and accounting', gd: 'Route optimization and QuickBooks Online sync from Pro ($99)', pp: 'Basic scheduling and routing on Small Business; route optimization and general ledger export on Professional; QuickBooks listed, Online or Desktop not stated' },
+  { feature: 'Routing and accounting', gd: 'Route optimization and QuickBooks Online sync from Pro ($99)', pp: 'Scheduling and accounting in every package; Advanced Routing from Pro (an add-on on Essential); QuickBooks listed, Online or Desktop not stated' },
   { feature: 'Chemical records and state reports', gd: 'Paid Material Usage add-on (price not stated) with EPA registration numbers, quantity, method, target pests and area; state reports not documented in our sources', pp: 'Chemical database with EPA registration number, concentration and quantity; California, Arizona and New York reports (per our pest control guide)' },
   { feature: 'Your data at exit', gd: 'Cancelling loses customers, jobs, invoices and documents; data may be deleted any time after 30 days; no export process described', pp: 'Backup on request within 30 days after termination, at the then-current fee and only if all fees are paid' },
   { feature: 'Governing law', gd: 'Florida law, courts in Boca Raton', pp: 'Delaware law, courts in Wilmington (England and Wales for EEA, Swiss and UK customers); class action and jury trial waivers' },
@@ -80,7 +80,7 @@ const faqs = [
   {
     question: 'Is GorillaDesk cheaper than PestPac?',
     answer:
-      'We cannot say, because PestPac does not publish prices. GorillaDesk lists $49, $99 and $149 a month for the first route, with extra routes from $30 to $100 each and free office users. PestPac sells three packages through a consultant, so get a written quote and set it against the GorillaDesk route arithmetic for your number of technicians, adding PestPac’s one-time setup fees.',
+      'We cannot say, because PestPac does not publish prices. GorillaDesk lists $49, $99 and $149 a month for the first route, with extra routes from $30 to $100 each and free office users. PestPac sells four packages through a consultant, each priced per user, per year with a five-user minimum, so get a written quote and set it against the GorillaDesk route arithmetic for your number of technicians, adding PestPac’s one-time setup fees.',
   },
   {
     question: 'Does PestPac have a contract like GorillaDesk?',
@@ -120,7 +120,7 @@ const sources = [
   { name: 'GorillaDesk Terms (effective March 5, 2020)', url: 'https://gorilladesk.com/terms/', checked: '2026-11-25' },
   { name: 'GorillaDesk home (trades served, team size)', url: 'https://gorilladesk.com/', checked: '2026-11-25' },
   { name: 'GorillaDesk Material Usage add-on', url: 'https://gorilladesk.com/academy/gorilladesk-training/add-ons/material-usage/', checked: '2026-11-23' },
-  { name: 'PestPac pricing: Small Business, Professional and Enterprise packages', url: 'https://www.pestpac.com/pricing', checked: '2026-11-29' },
+  { name: 'PestPac pricing: Essential, Pro, Premium and Platinum packages (per user, per year, five-user minimum)', url: 'https://www.pestpac.com/pricing', checked: '2026-12-10' },
   { name: 'PestPac home page (pricing FAQ, who it is for)', url: 'https://www.pestpac.com/', checked: '2026-11-29' },
   { name: 'WorkWave pest control software (integrations, features)', url: 'https://www.workwave.com/industries/pest-control-software', checked: '2026-11-29' },
   { name: 'WorkWave general terms and conditions (last updated January 1, 2025)', url: 'https://www.workwave.com/general-terms-and-conditions', checked: '2026-11-29' },
@@ -166,8 +166,8 @@ export default function GorillaDeskVsPestPacPage() {
           <p>
             <strong>GorillaDesk</strong> publishes its prices: $49, $99 or $149 a month for the first route (one
             technician’s schedule) in US dollars, free office users, a 14-day trial, no setup fees and no
-            contract. <strong>PestPac</strong>, from WorkWave, publishes none: its Small Business, Professional
-            and Enterprise packages are sold through a consultant. Its Master Services Agreement defaults to a
+            contract. <strong>PestPac</strong>, from WorkWave, publishes none: its Essential, Pro, Premium
+            and Platinum packages are sold through a consultant. Its Master Services Agreement defaults to a
             12-month term that renews automatically unless you email 30 days’ notice, allows renewal increases of
             up to 5% unless WorkWave gives 60 days’ notice of a different price, makes fees non-refundable and
             blocks cutting quantities mid-term. If you want to start small and keep the option to leave,
@@ -216,8 +216,9 @@ export default function GorillaDeskVsPestPacPage() {
             <Link href="/pricing/gorilladesk" className={A}>GorillaDesk pricing</Link> page.
           </p>
           <p>
-            PestPac’s pricing page shows Small Business, Professional and Enterprise packages with feature lists
-            and no prices, billing period or currency, and asks you to speak with a consultant. Its home page says
+            PestPac’s pricing page shows Essential, Pro, Premium and Platinum packages with feature lists
+            and no prices, says each is priced per user, per year, with a five-user minimum, and asks you to
+            speak with a consultant. Its home page says
             price depends on the size and needs of your business, including the number of users and the features
             you need. WorkWave’s agreement leaves the usage basis to your Order Form: concurrent users, named
             users, office locations, branches, technicians or devices. If it is concurrent users, only that many
@@ -301,10 +302,10 @@ export default function GorillaDeskVsPestPacPage() {
           <h2 id="features">Routing, accounting and pest records</h2>
           <p>
             GorillaDesk includes route optimization, online booking, a customer portal and QuickBooks Online sync
-            from Pro. PestPac’s Small Business package lists basic scheduling and routing, basic accounting and a
-            customer portal; Professional adds smart scheduling and route optimization, IPM and multi-unit
-            support, digital forms and advanced accounting with general ledger export; Enterprise adds
-            multi-branch, auditor reports and API integrations. WorkWave lists QuickBooks as an integration
+            from Pro. PestPac’s Essential package includes scheduling, accounting and a customer portal in its
+            core platform and sells Advanced Routing as an add-on; Pro includes Advanced Routing, Custom Forms
+            Manager and Commercial Management for multi-unit buildings; Premium, for growth and multi-branch
+            companies, adds Communication Center and Sales Center; the API is an add-on from Pro. WorkWave lists QuickBooks as an integration
             without saying Online or Desktop. If accounting sync matters, see{' '}
             <Link href="/quickbooks" className={A}>FSM software that works with QuickBooks</Link>.
           </p>
@@ -332,7 +333,7 @@ export default function GorillaDeskVsPestPacPage() {
             <li><strong>Owner-operator or a few trucks who want the price up front:</strong> GorillaDesk, from $49 a month per route with a 14-day trial.</li>
             <li><strong>No annual commitment or seasonal flexibility:</strong> GorillaDesk, with monthly plans, end-of-cycle downgrades and an account freeze.</li>
             <li><strong>California, Arizona or New York pesticide-use reports built in:</strong> PestPac, per our pest control guide.</li>
-            <li><strong>Several branches, franchise locations or an API:</strong> PestPac Enterprise lists multi-branch and API integrations; GorillaDesk Growth lists multi-branch too, so compare both.</li>
+            <li><strong>Several branches, franchise locations or an API:</strong> PestPac aims Premium at multi-branch companies and sells the API as an add-on from Pro; GorillaDesk Growth lists multi-branch too, so compare both.</li>
             <li><strong>If you sign with PestPac:</strong> get the term, usage basis, setup fees, card rate and any renewal cap in the Order Form, and diary the date 30 days before renewal.</li>
           </ul>
           <p>

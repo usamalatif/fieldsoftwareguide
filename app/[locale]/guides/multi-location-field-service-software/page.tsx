@@ -102,10 +102,10 @@ const tools: Tool[] = [
   {
     name: 'PestPac',
     href: '/pricing/pestpac',
-    feature: 'Enterprise package for employees across branches and locations; lists multi-branch; built for multi-location companies and franchisors',
+    feature: 'Premium package for growth and multi-branch companies; Platinum for enterprise and multi-brand companies; built for multi-location companies and franchisors',
     perLocation: 'Not documented',
-    reporting: 'Logbook and Auditor Reports on Enterprise; reporting by branch not documented',
-    plan: 'Enterprise',
+    reporting: 'Data Factory included on Platinum; reporting by branch not documented',
+    plan: 'Premium or Platinum',
     pricing: 'Quote only, based on users and features; usage basis set in your Order Form and may include office locations',
   },
   {
@@ -167,7 +167,7 @@ const faqs = [
   {
     question: 'Which field service software supports multiple locations or branches?',
     answer:
-      'In the sources we checked, GorillaDesk (Branch Manager, Growth), Workiz (parent and child accounts; franchise management on Ultimate), FieldRoutes (multi-branch management), PestPac (Enterprise), Service Autopilot (Elite), ServiceTrade (multi-brand and multi-region on Enterprise), FieldEdge (business units and locations) and Zuper (multi-entity, multi-location) document it. ServiceTitan’s pricing page targets contractors from four trucks in one shop to thousands across multiple locations. We found no branch feature for Jobber or Housecall Pro in the sources we could read.',
+      'In the sources we checked, GorillaDesk (Branch Manager, Growth), Workiz (parent and child accounts; franchise management on Ultimate), FieldRoutes (multi-branch management), PestPac (Premium and Platinum), Service Autopilot (Elite), ServiceTrade (multi-brand and multi-region on Enterprise), FieldEdge (business units and locations) and Zuper (multi-entity, multi-location) document it. ServiceTitan’s pricing page targets contractors from four trucks in one shop to thousands across multiple locations. We found no branch feature for Jobber or Housecall Pro in the sources we could read.',
   },
   {
     question: 'Which multi-location field service software publishes its prices?',
@@ -205,7 +205,7 @@ const sources = [
   { name: 'FieldRoutes enterprise (multiple branches, reporting across offices)', url: 'https://www.fieldroutes.com/solutions/enterprise', checked: '2026-12-01' },
   { name: 'FieldRoutes pricing: Growth and Corporate plans (active customers)', url: 'https://www.fieldroutes.com/company/pricing', checked: '2026-11-28' },
   { name: 'FieldRoutes Terms of Service (Marketing Pro fees per office or location)', url: 'https://www.fieldroutes.com/terms-of-service', checked: '2026-11-28' },
-  { name: 'PestPac pricing: Small Business, Professional and Enterprise packages', url: 'https://www.pestpac.com/pricing', checked: '2026-11-29' },
+  { name: 'PestPac pricing: Essential, Pro, Premium and Platinum packages (per user, per year, five-user minimum)', url: 'https://www.pestpac.com/pricing', checked: '2026-12-10' },
   { name: 'PestPac home page (pricing FAQ, multi-location companies and franchisors)', url: 'https://www.pestpac.com/', checked: '2026-11-29' },
   { name: 'WorkWave Master Services Agreement (usage basis, Rev Date 1/1/2025)', url: 'https://documents.workwave.com/workwave/general-terms-and-conditions/workwave-msa_1-1-25_v4.pdf', checked: '2026-11-29' },
   { name: 'ServiceTitan pricing (Core, Demand AI, Field AI, MAX; audience)', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-24' },
@@ -264,7 +264,7 @@ export default function MultiLocationFieldServiceSoftwarePage() {
             its own books, reports and controls, and cross-location reports; its pricing page puts franchise
             management on Ultimate. <strong>GorillaDesk</strong> is the only one with published prices: Branch
             Manager needs Growth ($149 a month for the first route) on the primary branch, and each branch is
-            billed separately on its own plan. <strong>FieldRoutes</strong>, <strong>PestPac</strong> (Enterprise),{' '}
+            billed separately on its own plan. <strong>FieldRoutes</strong>, <strong>PestPac</strong> (Premium),{' '}
             <strong>Service Autopilot</strong> (Elite), <strong>ServiceTrade</strong> (Enterprise),{' '}
             <strong>FieldEdge</strong>, <strong>Zuper</strong> and <strong>ServiceTitan</strong> name multiple
             locations or branches but are quote only.
@@ -385,8 +385,8 @@ export default function MultiLocationFieldServiceSoftwarePage() {
               <Link href="/pricing/fieldroutes" className={A}>FieldRoutes pricing</Link>.
             </li>
             <li>
-              <strong>PestPac</strong>: the Enterprise package is aimed at employees across branches and
-              locations and lists multi-branch, Logbook and Auditor Reports and API integrations. PestPac says it
+              <strong>PestPac</strong>: the Premium package is aimed at growth and multi-branch companies and
+              Platinum at enterprise and multi-brand companies, and the API is an add-on from Pro. PestPac says it
               is built for pest control businesses with growing teams, including multi-location companies and
               franchisors. Price depends on users and features, and WorkWave&rsquo;s agreement says the usage basis
               in your Order Form may include office locations, users, technicians or devices. See{' '}
@@ -443,7 +443,7 @@ export default function MultiLocationFieldServiceSoftwarePage() {
           <ul>
             <li><strong>Each location with its own books and a company-wide view</strong>: Workiz documents parent and child accounts with cross-location reports; confirm the plan.</li>
             <li><strong>Published prices for a small multi-branch pest or lawn business</strong>: GorillaDesk, Growth on the primary branch and Basic or Pro on the others.</li>
-            <li><strong>Pest control branches or franchises with a quote-based system</strong>: PestPac Enterprise or FieldRoutes; compare them in{' '}
+            <li><strong>Pest control branches or franchises with a quote-based system</strong>: PestPac Premium or Platinum, or FieldRoutes; compare them in{' '}
               <Link href="/compare/fieldroutes-vs-pestpac" className={A}>FieldRoutes vs PestPac</Link> and{' '}
               <Link href="/compare/gorilladesk-vs-pestpac" className={A}>GorillaDesk vs PestPac</Link>.</li>
             <li><strong>Large trade contractors across many locations</strong>: ServiceTitan or FieldEdge, both by quote; see{' '}

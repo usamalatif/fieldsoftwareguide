@@ -95,6 +95,16 @@ const faqs = [
       'The help center says your account is locked at the end of the month you cancel, and advises exporting what you need first. The Terms of Service say Fergus may remove all your material on termination and that you are responsible for keeping your own copy.',
   },
   {
+    question: 'Can I upgrade or downgrade my Fergus plan?',
+    answer:
+      'Yes. Fergus’s help center says it bills monthly in arrears: an upgrade starts immediately and is charged from that day, while a downgrade starts on the 1st of the next month. There is no annual plan and no lock-in contract, so you can change plans month to month.',
+  },
+  {
+    question: 'Are Fergus prices the same in every country?',
+    answer:
+      'No. Fergus has a US pricing page and a separate global pricing page with different prices; for example, the global page lists contractor users at $4 a day and the US page lists $2.50. Fergus says it serves Australia, New Zealand, the UK, Ireland, the US and Canada, so check the pricing page for your country before you compare.',
+  },
+  {
     question: 'What are Fergus Pay card fees?',
     answer:
       'The US pricing page lists credit card payments at 2.95% + $0.30 per transaction. The Fergus Pay page quotes 1.95% + $0.30 and 2-business-day payouts for Australia, and says there are no setup or monthly fees. It runs on Stripe and supports Tap to Pay in the Fergus Go app.',

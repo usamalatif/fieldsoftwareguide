@@ -153,11 +153,11 @@ const tools: Tool[] = [
   },
   {
     name: 'PestPac',
-    builtIn: 'Basic reporting on Small Business; Logbook and Auditor Reports on Enterprise; prices by quote',
-    custom: 'Custom reporting on Professional',
+    builtIn: 'Reporting in the core platform of every package; prices by quote',
+    custom: 'Decision Intelligence add-on from Pro; Data Factory exports data to your own tools (included on Platinum)',
     staff: 'Not documented',
     money: 'Not documented',
-    exports: 'General ledger export on Professional',
+    exports: 'Data Factory moves data into your own reporting tools (included on Platinum, an add-on on Pro and Premium)',
   },
   {
     name: 'Service Autopilot',
@@ -444,9 +444,9 @@ export default function FieldServiceReportingSoftwarePage() {
             reports. <strong>Tradify</strong> names profit, financial and productivity reports on its job costing
             page and lists job service reports and staff activity history on Plus ($61 per user a month).{' '}
             <strong>Synchroteam</strong> lists customizable reports on Standard ($39 per user a month billed
-            annually) and one-click data export on all plans. <strong>PestPac</strong> moves from basic
-            reporting on Small Business to custom reporting and general ledger export on Professional, with
-            Logbook and Auditor Reports on Enterprise. <strong>Service Autopilot</strong> lists custom reports on
+            annually) and one-click data export on all plans. <strong>PestPac</strong> puts reporting in
+            the core platform of every package, sells Decision Intelligence as an add-on from Pro, and includes
+            Data Factory, which moves PestPac data into your own reporting tools, on Platinum. <strong>Service Autopilot</strong> lists custom reports on
             Pro ($199 a month plus a sign-up fee). See{' '}
             <Link href="/pricing/workiz" className={A}>Workiz</Link>,{' '}
             <Link href="/pricing/tradify" className={A}>Tradify</Link>,{' '}

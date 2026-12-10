@@ -196,7 +196,7 @@ const sources = [
   { name: 'Workiz pricing plans (Genius Marketing sold separately)', url: 'https://www.workiz.com/pricing-plans/', checked: '2026-11-24' },
   { name: 'Workiz Genius Marketing (Reputation Manager)', url: 'https://www.workiz.com/features/genius-marketing/', checked: '2026-11-30' },
   { name: 'WorkWave pest control software (Online Reviews)', url: 'https://www.workwave.com/industries/pest-control-software', checked: '2026-11-29' },
-  { name: 'PestPac pricing: Small Business, Professional and Enterprise packages', url: 'https://www.pestpac.com/pricing', checked: '2026-11-29' },
+  { name: 'PestPac pricing: Essential, Pro, Premium and Platinum packages (per user, per year, five-user minimum)', url: 'https://www.pestpac.com/pricing', checked: '2026-12-10' },
   { name: 'Service Fusion pricing', url: 'https://www.servicefusion.com/pricing', checked: '2026-11-24' },
 ]
 
