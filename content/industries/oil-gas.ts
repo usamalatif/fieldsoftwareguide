@@ -22,6 +22,12 @@ import type { Industry } from '@/lib/industries'
  * 2026-11-11 (PR #13): added the generic-FSM vs oilfield-specific section and oilfieldTools
  * table. Enverus web pages return 403 to automated checks, so OpenTicket facts come only
  * from Enverus's own App Store listing (seller Drillinginfo, Inc). Recommendations unchanged.
+ * 2026-12-10 (owner approved; page-filtered GSC, 2026-11-10 to 12-07): "field service dispatch
+ * software for oil and gas" 904 impr @16.1, "oil and gas work order dispatch software" @15.2,
+ * "scheduling and ticketing apps for oil and gas industry" @26.3, "oil and gas field service
+ * management software comparison" @12.1. Dispatch section retitled and extended, three FAQs added,
+ * description now leads with dispatch. Title and H1 unchanged. No new facts: every claim reuses
+ * this page's sources (checked 2026-11-07 / 2026-11-11).
  */
 /** Oilfield-specific tools, from each vendor's own pages (checked 2026-11-11). Not tested or ranked. */
 export type OilfieldToolRow = {
@@ -72,7 +78,7 @@ export const oilGas: Industry = {
   icon: '🛢️',
   category: 'Specialized',
   metaDescription:
-    'Compare field service and dispatch software for oil and gas service contractors: offline mobile apps, safety inspection forms, and verified pricing.',
+    'Compare field service dispatch software for oil and gas crews: offline work orders, safety forms, field tickets, and vendor-published pricing.',
   datePublished: '2026-07-08',
 
   answer:
@@ -118,10 +124,12 @@ export const oilGas: Industry = {
   extraSections: [
     {
       id: 'oil-gas-dispatch',
-      heading: 'Dispatch software for oil and gas service crews',
+      heading: 'Field service dispatch software for oil and gas crews',
       paragraphs: [
         'Dispatching oil and gas crews differs from dispatching home-service technicians in one way that decides most shortlists: connectivity. Wellsites and pads often have no cell signal, so the dispatch tool has to let a crew open the job, record work offline, and sync when it reconnects. FieldPulse, Workiz, and ServiceTitan document offline use, and Jobber keeps timers, checklists (formerly called job forms), notes, and attachments working offline and syncs them later; checklists start on its Connect plan. Housecall Pro documents offline viewing only.',
         'In a demo, send a test job to a phone in airplane mode and check what the crew can still do: open the work order, complete a safety checklist, capture photos and signatures, and look up equipment by serial number. Then reconnect and confirm nothing is lost or duplicated. For a cross-trade view of scheduling and dispatch tools, see the [full FSM software comparison](/compare). If your crews also run trucking or fleet logistics, the [transportation guide](/by-industry/transportation) covers that side.',
+        'Work order dispatch is the other half of the job. A useful work order carries the site location, the equipment involved, and the safety checklist the crew must complete, and it turns the finished job into an invoice or a field ticket without retyping. When you compare field service dispatch software for oil and gas, check each of those steps, plus whether completed work syncs to your accounting system.',
+        'Here is what the shortlisted tools publish. ServiceTitan positions enterprise dispatch and reporting for large operators. Workiz pairs offline job updates with built-in calls and messaging. Commusoft documents service-contract (PPM) scheduling for recurring visits, and FieldPulse documents offline mode, custom forms, and asset records. Jobber publishes scheduling and work orders from $29/month billed annually. None of the six platforms we review documents an operator field-ticket approval workflow, which the next section covers. Among oilfield-specific tools, Cleargistix lists job management, dispatch, and crew management modules next to its digital tickets.',
       ],
     },
     {
@@ -168,13 +176,28 @@ export const oilGas: Industry = {
         'None of the six platforms we review documents a named JSA template or oil & gas regulatory compliance features, but you can build JSA-style safety checklists with their custom form builders. FieldPulse forms support signatures and image uploads and can be filled in offline; Commusoft forms capture photos and signatures and compile them into a PDF job report emailed to the client; ServiceTitan technician forms cover non-job events such as safety meetings and truck inspections. Confirm how completed forms are stored and exported before relying on them for compliance records.',
     },
     {
+      question: 'What should work order dispatch software for oil and gas include?',
+      answer:
+        'Work orders that carry the site location, equipment, and safety checklist; offline completion for no-signal sites; photo and signature capture; and a path from the finished job to an invoice or field ticket that syncs to accounting. FieldPulse documents offline mode and custom forms with signatures, and Workiz documents offline job updates. Test each step in a demo with the phone in airplane mode.',
+    },
+    {
+      question: 'Is there scheduling and ticketing software for oil and gas field crews?',
+      answer:
+        'Generic field service tools schedule and dispatch crews, but none of the six we review documents an operator field-ticket approval workflow. Oilfield-specific tools cover ticketing: Enverus OpenTicket Mobile creates field tickets, Pandell Jobutrax creates, approves, and submits tickets and works offline, and Cleargistix pairs digital tickets with dispatch and crew modules. None publishes a full price.',
+    },
+    {
+      question: 'How do you compare oil and gas field service management software?',
+      answer:
+        'Price the same number of users and modules with every vendor, since most are custom-quoted. Then test offline work in airplane mode, build one of your safety checklists in each form builder, and check how a finished job becomes an invoice or field ticket. We compare documented capabilities and published prices; we do not score tools with star ratings.',
+    },
+    {
       question: 'Is ServiceTitan or FieldPulse better for oil & gas?',
       answer:
         'Neither markets to oil & gas specifically. ServiceTitan is built for large, high-volume operators that need reporting and dispatch at scale, while FieldPulse documents asset management and custom forms that work offline, which suits growing service contractors. Both are custom-priced, so demo both against your workflows.',
     },
   ],
 
-  lastUpdated: '2026-11-11',
+  lastUpdated: '2026-12-10',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-07' },

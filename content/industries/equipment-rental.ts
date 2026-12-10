@@ -14,6 +14,11 @@ import type { Industry } from '@/lib/industries'
  * 2026-11-11: added the rental-platform comparison table (rentalPlatforms below), built only
  * from each vendor's own feature and pricing pages checked that day; "Not stated" means the
  * cited page does not say, not that the feature is missing. Opening answer shortened.
+ * 2026-12-10 (owner approved; page-filtered GSC, 2026-11-10 to 12-07): page ranks @9.3 for
+ * "field service management for equipment rental" (277 impr, 0 clicks) and @2.0 for "best repair
+ * management software for equipment rental companies". Light touch: new meta description and two
+ * repair-management FAQs built only from facts already on this page. Title, H1, answer, and the
+ * rental-platform table unchanged.
  */
 
 /** One row of the rental-platform comparison. Every cell comes from the cited vendor pages. */
@@ -76,7 +81,7 @@ export const equipmentRental: Industry = {
   icon: '🏗️',
   category: 'Specialized',
   metaDescription:
-    'Compare field service software for equipment rental maintenance, dispatch, and inspections. Know when dedicated rental software is required.',
+    'Field service management software for equipment rental compared: repair, maintenance, and delivery dispatch tools, and when a rental platform is enough.',
 
   answer:
     'Most equipment rental companies need rental management software first: Point of Rental, Booqable, EZRentOut, and Quipli handle reservations, availability, rental contracts, and billing, and many now include maintenance work orders. Field service management (FSM) software adds technician dispatch, delivery and pickup service work, equipment maintenance, and inspections. FieldPulse and ServiceTitan (custom pricing) are service-side options, and smaller rental-and-repair shops can compare Jobber (from $29/month) and Housecall Pro (from $59/month), both with annual billing as of November 2026. No FSM tool should be assumed to replace a rental platform, so confirm prices, rental features, and integrations with each vendor.',
@@ -196,6 +201,16 @@ export const equipmentRental: Industry = {
         'Often, especially if most service happens in your own shop. Point of Rental (Work Orders on its Advanced tier), EZRentOut, and Quipli all document maintenance work orders, and Booqable lets you schedule repair downtime. For customer-site work, check your rental platform’s own field tools first: Point of Rental handles external work orders for customer-owned equipment, and Wynne offers an offline mobile work-order app. Add separate field service software only if those tools fall short on dispatch, multi-stop routing, recurring service agreements, or payments collected on the job, and check whether the two systems sync.',
     },
     {
+      question: 'What is the best repair management software for equipment rental companies?',
+      answer:
+        'It depends on where repairs happen. For shop and yard repairs, start with your rental platform: Point of Rental offers Work Orders on its Advanced tier, EZRentOut schedules preventive maintenance by time or usage, and Quipli tracks work orders, repair costs, down status, and machine hours. For technicians at customer sites, FSM tools keep per-unit history: FieldPulse Asset Management, ServiceTitan Installed Equipment, and Commusoft asset maintenance, all custom-quoted.',
+    },
+    {
+      question: 'Should repair work orders live in the rental system or a field service tool?',
+      answer:
+        'Keep repair status where rental availability lives, because a unit in the shop cannot go back on rent; Quipli, for example, tracks soft-down and hard-down status. Add a field service tool for on-site breakdown calls, multi-stop routing, or payments collected on the job, and confirm its work orders sync back to the rental system so nothing is entered twice.',
+    },
+    {
       question: 'How much does equipment rental field service software cost?',
       answer:
         'Jobber Core starts at $29/month and Housecall Pro Basic at $59/month with annual billing (verified November 2026). FieldPulse uses custom quotes. Other vendor costs and rental-platform subscription fees are separate; compare the full cost before buying.',
@@ -207,7 +222,7 @@ export const equipmentRental: Industry = {
     },
   ],
 
-  lastUpdated: '2026-11-11',
+  lastUpdated: '2026-12-10',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-07' },
