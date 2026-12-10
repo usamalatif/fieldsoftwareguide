@@ -34,18 +34,20 @@ export function AdUnit({
 }) {
   const client = site.adsenseClient
   const { w, h } = dims[format]
+  const placeholder = /^0+\d?$/.test(slot)
 
   useEffect(() => {
-    if (!client) return
+    if (!client || placeholder) return
     try {
       ;(window.adsbygoogle = window.adsbygoogle || []).push({})
     } catch {
       /* not ready, safe to ignore */
     }
-  }, [client])
+  }, [client, placeholder])
 
-  // Pre-approval: render nothing (matches site.adsenseClient contract), so no empty boxes ship.
-  if (!client) return null
+  // Pre-approval, or a placeholder slot such as 0000000001: render nothing, so no empty
+  // boxes or invalid ad requests ship.
+  if (!client || placeholder) return null
 
   return (
     <div className={`mx-auto my-9 ${className}`} style={{ maxWidth: '100%', width: w }}>

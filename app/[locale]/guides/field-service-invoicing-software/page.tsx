@@ -5,6 +5,7 @@ import { AnswerBlock } from '@/components/AnswerBlock'
 import { FAQSection } from '@/components/FAQSection'
 import { CalloutBox } from '@/components/CalloutBox'
 import { AuthorBio } from '@/components/AuthorBio'
+import { RelatedPages } from '@/components/RelatedPages'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
 import { articleDates } from '@/content/articles'
 
@@ -102,7 +103,7 @@ const tools: Tool[] = [
   },
   {
     name: 'ServiceTitan',
-    price: 'Quote only, per technician; all three packages list invoicing',
+    price: 'Quote only; invoicing is in Core, so every package has it',
     fees: 'Not published: fees “vary” by method and your agreement',
     reminders: 'Payment links and reminders; automated membership billing and batch invoices',
     staged: 'Deposits; progress billing (AIA) needs account configuration',
@@ -139,7 +140,7 @@ const fees: { vendor: string; online: string; inPerson: string; other: string }[
   { vendor: 'Jobber', online: '2.9% + 30¢', inPerson: '2.7% + 30¢ (Tap to Pay)', other: 'ACH 1% (US only); instant payouts +1%; same rates shown for every plan' },
   { vendor: 'ServiceM8', online: 'From 3.10% + 30¢ (payments page); 3.05% + 30¢ US domestic (help center, current as of September 2024)', inPerson: 'Same table; Tap to Pay listed', other: 'International cards 4.60% + 30¢; next-business-day deposits' },
   { vendor: 'Service Fusion', online: '“As low as 2.90% + $0.30”', inPerson: 'Card reader through Service Fusion Payments', other: 'Bank transfers accepted; fee not published' },
-  { vendor: 'Kickserv', online: '3.9% (card not present)', inPerson: '2.9% (Tap to Pay)', other: 'Instant payouts +1%; ACH fee not published' },
+  { vendor: 'Kickserv', online: '3.9% (card not present)', inPerson: '2.9% (Tap to Pay)', other: 'ACH 1% + $0.30; instant payouts +1%' },
   { vendor: 'ServiceTitan, Workiz, FieldPulse, Commusoft', online: 'Not published', inPerson: 'Not published', other: 'Ask for the full fee schedule in writing before you sign' },
 ]
 
@@ -203,7 +204,8 @@ const sources = [
   { name: 'Service Fusion Payments', url: 'https://www.servicefusion.com/service-fusion-payments', checked: '2026-11-20' },
   { name: 'Kickserv pricing', url: 'https://www.kickserv.com/pricing', checked: '2026-11-20' },
   { name: 'Kickserv payments', url: 'https://www.kickserv.com/integrations/payments', checked: '2026-11-20' },
-  { name: 'ServiceTitan pricing', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-20' },
+  { name: 'Kickserv help: ACH payments (1% + $0.30)', url: 'https://help.kickserv.com/article/94-ach-payments', checked: '2026-11-24' },
+  { name: 'ServiceTitan pricing (Core, Demand AI, Field AI and MAX packages; Get Pricing)', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-21' },
   { name: 'ServiceTitan Payments', url: 'https://www.servicetitan.com/features/payments', checked: '2026-11-20' },
   { name: 'ServiceTitan accounting', url: 'https://www.servicetitan.com/features/accounting', checked: '2026-11-20' },
   { name: 'ServiceTitan help: accounting integrations overview', url: 'https://help.servicetitan.com/docs/accounting-integrations-overview', checked: '2026-11-19' },
@@ -252,7 +254,7 @@ export default function FieldServiceInvoicingSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Every field service tool here sends invoices and takes card payments. The differences are
             the processing fees and which plan unlocks reminders, deposits and accounting sync.{' '}
@@ -443,7 +445,7 @@ export default function FieldServiceInvoicingSoftwarePage() {
 
           <h3>Quote-only tools: ServiceTitan, Workiz, FieldPulse and Commusoft</h3>
           <p>
-            <strong>ServiceTitan</strong> lists invoicing on all three packages and says its payment
+            <strong>ServiceTitan</strong> lists invoicing in its Core platform, which every package includes, and says its payment
             fees vary by method, transaction type and your agreement. ServiceTitan Payments covers
             Tap to Pay and pay by bank in the US, payment links, automated membership billing and
             batch invoices, and its accounting integrations (QuickBooks Online and Desktop, Sage
@@ -516,6 +518,7 @@ export default function FieldServiceInvoicingSoftwarePage() {
             <Link href="/how-we-review" className={A}>review method</Link> explains why we show only
             prices vendors publish.
           </CalloutBox>
+          <RelatedPages path={PATH} />
           <AuthorBio />
           <div className="mt-8 flex flex-wrap gap-4 border-t border-slate-200 pt-6 text-sm font-semibold dark:border-slate-800">
             <Link href="/pricing" className="text-orange-600 hover:text-orange-800">FSM software pricing →</Link>

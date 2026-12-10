@@ -109,6 +109,8 @@ export interface Industry {
   sources?: FieldSource[]
   /** Page-specific meta description (falls back to the shared template). Keep <=160 chars. */
   metaDescription?: string
+  /** Page-specific <title> and Article headline (falls back to the shared template). Keep <=70 chars. */
+  metaTitle?: string
   /** Original publish date for Article schema; omit when unknown (falls back to lastUpdated). */
   datePublished?: string
   /** "Which software should you choose?" rows, by business size. Sourced claims only. */
@@ -135,6 +137,44 @@ import { transportation } from '@/content/industries/transportation'
 import { refrigeration } from '@/content/industries/refrigeration'
 import { telecom } from '@/content/industries/telecom'
 import { equipmentRental } from '@/content/industries/equipment-rental'
+import { landscaping } from '@/content/industries/landscaping'
+import { cleaning } from '@/content/industries/cleaning'
+import { roofing } from '@/content/industries/roofing'
+import { poolService } from '@/content/industries/pool-service'
+import { garageDoor } from '@/content/industries/garage-door'
+import { applianceRepair } from '@/content/industries/appliance-repair'
+import { locksmith } from '@/content/industries/locksmith'
+import { fireProtection } from '@/content/industries/fire-protection'
+import { solar } from '@/content/industries/solar'
+import { handyman } from '@/content/industries/handyman'
+import { securityAlarm } from '@/content/industries/security-alarm'
+import { pressureWashing } from '@/content/industries/pressure-washing'
+import { painting } from '@/content/industries/painting'
+import { windowCleaning } from '@/content/industries/window-cleaning'
+import { carpetCleaning } from '@/content/industries/carpet-cleaning'
+import { junkRemoval } from '@/content/industries/junk-removal'
+import { septic } from '@/content/industries/septic'
+import { chimneySweep } from '@/content/industries/chimney-sweep'
+import { airDuctCleaning } from '@/content/industries/air-duct-cleaning'
+import { gutter } from '@/content/industries/gutter'
+import { moving } from '@/content/industries/moving'
+import { treeCare } from '@/content/industries/tree-care'
+import { snowRemoval } from '@/content/industries/snow-removal'
+import { irrigation } from '@/content/industries/irrigation'
+import { waterTreatment } from '@/content/industries/water-treatment'
+import { siding } from '@/content/industries/siding'
+import { restoration } from '@/content/industries/restoration'
+import { generator } from '@/content/industries/generator'
+import { janitorial } from '@/content/industries/janitorial'
+import { mosquitoControl } from '@/content/industries/mosquito-control'
+import { flooring } from '@/content/industries/flooring'
+import { fencing } from '@/content/industries/fencing'
+import { generalContractor } from '@/content/industries/general-contractor'
+import { concrete } from '@/content/industries/concrete'
+import { propertyMaintenance } from '@/content/industries/property-maintenance'
+import { holidayLighting } from '@/content/industries/holiday-lighting'
+import { sealcoating } from '@/content/industries/sealcoating'
+import { gasService } from '@/content/industries/gas-service'
 
 export const industries: Industry[] = [
   hvac,
@@ -147,6 +187,44 @@ export const industries: Industry[] = [
   refrigeration,
   telecom,
   equipmentRental,
+  landscaping,
+  cleaning,
+  roofing,
+  poolService,
+  garageDoor,
+  applianceRepair,
+  locksmith,
+  fireProtection,
+  solar,
+  handyman,
+  securityAlarm,
+  pressureWashing,
+  painting,
+  windowCleaning,
+  carpetCleaning,
+  junkRemoval,
+  septic,
+  chimneySweep,
+  airDuctCleaning,
+  gutter,
+  moving,
+  treeCare,
+  snowRemoval,
+  irrigation,
+  waterTreatment,
+  siding,
+  restoration,
+  generator,
+  janitorial,
+  mosquitoControl,
+  flooring,
+  fencing,
+  generalContractor,
+  concrete,
+  propertyMaintenance,
+  holidayLighting,
+  sealcoating,
+  gasService,
 ]
 
 const bySlug = new Map(industries.map((i) => [i.slug, i]))

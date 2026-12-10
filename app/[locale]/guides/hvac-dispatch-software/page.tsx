@@ -5,6 +5,7 @@ import { AnswerBlock } from '@/components/AnswerBlock'
 import { FAQSection } from '@/components/FAQSection'
 import { CalloutBox } from '@/components/CalloutBox'
 import { AuthorBio } from '@/components/AuthorBio'
+import { RelatedPages } from '@/components/RelatedPages'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
 import { articleDates } from '@/content/articles'
 
@@ -85,7 +86,7 @@ const tools: Tool[] = [
   },
   {
     name: 'ServiceTitan',
-    price: 'Quote only, per technician; Starter, Essentials and The Works all say “Request Pricing”',
+    price: 'Quote only; Core, Demand AI, Field AI and MAX all use “Get Pricing”',
     dispatch: 'Drag-and-drop dispatch board; Adjust Capacity Planning books against technician hours per arrival window',
     routing: 'Map with route information and single-technician route optimization; Dispatch Pro add-on assigns techs by skill, location and performance',
     gps: 'Technician locations on the dispatch map; Fleet Pro add-on for real-time vehicle tracking',
@@ -125,7 +126,7 @@ const tools: Tool[] = [
     dispatch: 'Scheduling and dispatching on every plan',
     routing: 'Not stated on the pricing page',
     gps: 'GPS Fleet Tracking is an add-on on every plan (price not published)',
-    booking: 'ServiceCall.ai add-on listed on the pricing page',
+    booking: 'ZyraTalk AI call answering books into the schedule; ServiceCall.ai is a call tracking and VoIP add-on',
     maintenance: 'Progress billing and recurring invoicing: add-on on Starter and Plus, included on Pro',
   },
 ]
@@ -190,7 +191,7 @@ const faqs = [
   {
     question: 'Can dispatch software match technicians by EPA 608 certification?',
     answer:
-      'EPA requires technicians who maintain, service, repair or dispose of equipment that could release refrigerants to be Section 608 certified, with separate certification types by equipment. Dispatch tools match by skill rather than by an EPA field: ServiceTitan Dispatch Pro uses technician skill, and FieldEdge assigns by skill set and organizes boards by specialty. Ask in the demo whether you can tag techs by certification type and filter the board by it.',
+      'EPA’s Section 608 pages say technicians who maintain, service, repair or dispose of equipment that could release refrigerants must be certified, with separate certification types by equipment. Dispatch tools match by skill rather than by an EPA field: ServiceTitan Dispatch Pro uses technician skill, and FieldEdge assigns by skill set and organizes boards by specialty. Ask in the demo whether you can tag techs by certification type and filter the board by it.',
   },
   {
     question: 'How do I handle emergency no-heat or no-cool calls?',
@@ -214,7 +215,7 @@ const sources = [
   { name: 'Jobber help: GPS waypoint tracking (select plans)', url: 'https://help.getjobber.com/en/articles/gps-waypoint-tracking/', checked: '2026-11-19' },
   { name: 'Jobber help: day view of the schedule (drag and drop)', url: 'https://help.getjobber.com/en/articles/day-view-of-the-schedule-new-schedule/', checked: '2026-11-19' },
   { name: 'Jobber help: create a recurring job', url: 'https://help.getjobber.com/hc/en-us/articles/115009542848-Create-a-Recurring-Job', checked: '2026-11-19' },
-  { name: 'ServiceTitan pricing (packages, per-technician, request pricing)', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-19' },
+  { name: 'ServiceTitan pricing (Core, Demand AI, Field AI and MAX packages; Get Pricing)', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-21' },
   { name: 'ServiceTitan dispatch software (dispatch board, Map, capacity planning, Dispatch Pro)', url: 'https://www.servicetitan.com/features/dispatch-software', checked: '2026-11-19' },
   { name: 'ServiceTitan Dispatch Pro', url: 'https://www.servicetitan.com/features/pro/dispatch', checked: '2026-11-19' },
   { name: 'ServiceTitan Scheduling Pro', url: 'https://www.servicetitan.com/features/pro/scheduling', checked: '2026-11-19' },
@@ -234,6 +235,9 @@ const sources = [
   { name: 'FieldEdge pricing (plans and feature table)', url: 'https://fieldedge.com/pricing/', checked: '2026-11-19' },
   { name: 'FieldEdge scheduling and dispatching', url: 'https://fieldedge.com/field-service-software/scheduling-and-dispatching/', checked: '2026-11-19' },
   { name: 'Service Fusion pricing (plans, unlimited users, add-ons, month-to-month)', url: 'https://www.servicefusion.com/pricing', checked: '2026-11-19' },
+  { name: 'Service Fusion Subscription Agreement (auto-renewal, 30 days’ notice)', url: 'https://www.servicefusion.com/subscription-agreement', checked: '2026-11-24' },
+  { name: 'Service Fusion AI call answering service (ZyraTalk)', url: 'https://www.servicefusion.com/ai-call-answering-service', checked: '2026-11-24' },
+  { name: 'Service Fusion ServiceCall.ai (call tracking and VoIP)', url: 'https://www.servicefusion.com/servicecall-call-tracker', checked: '2026-11-24' },
   { name: 'EPA Section 608 technician certification', url: 'https://www.epa.gov/section608/section-608-technician-certification', checked: '2026-11-19' },
   { name: 'EPA Section 608 technician certification requirements (types)', url: 'https://www.epa.gov/section608/section-608-technician-certification-requirements', checked: '2026-11-19' },
 ]
@@ -270,7 +274,7 @@ export default function HvacDispatchSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Every HVAC dispatch tool here has a drag-and-drop schedule. What separates them is which
             plan or add-on unlocks the rest. For a small shop, <strong>Jobber</strong> (from $29/month
@@ -304,9 +308,9 @@ export default function HvacDispatchSoftwarePage() {
               themselves from the agreement and land in the slower weeks, not be booked by hand.
             </li>
             <li>
-              <strong>Certified technicians.</strong> EPA requires technicians who maintain, service,
-              repair or dispose of equipment that could release refrigerants to be Section 608
-              certified, by equipment type (Type I, II, III or Universal). Dispatchers need to know who
+              <strong>Certified technicians.</strong> EPA&rsquo;s Section 608 pages say technicians who maintain,
+              service, repair or dispose of equipment that could release refrigerants must be certified,
+              by equipment type (Type I, II, III or Universal). Dispatchers need to know who
               can take which job.
             </li>
             <li>
@@ -434,7 +438,7 @@ export default function HvacDispatchSoftwarePage() {
             technician skill, location and performance and can cap drive time between jobs. Scheduling
             Pro adds 24/7 online and SMS booking that follows your capacity rules, and Fleet Pro adds
             real-time vehicle tracking. Recurring service events for maintenance visits are scheduled
-            automatically up to 12 months ahead by default. ServiceTitan prices per technician by quote;
+            automatically up to 12 months ahead by default. ServiceTitan prices by quote;
             see <Link href="/compare/housecall-pro-vs-servicetitan" className={A}>Housecall Pro vs ServiceTitan</Link>{' '}
             for contract and onboarding terms.
           </p>
@@ -472,7 +476,7 @@ export default function HvacDispatchSoftwarePage() {
             Service Fusion is the only tool here that publishes prices with unlimited users: Starter
             $259, Plus $399 and Pro $649 per month, or $220, $339 and $552 billed annually as one
             payment. Scheduling and dispatching are on every plan, plans are month to month, and GPS
-            fleet tracking is an add-on with no published price.
+            fleet tracking is an add-on with no published price. Its Subscription Agreement renews the ordered term automatically for the same length unless you give 30 days’ written notice before it ends, so check the term on your order.
           </p>
 
           <h2 id="certification">Matching technicians by EPA 608 certification</h2>
@@ -547,6 +551,7 @@ export default function HvacDispatchSoftwarePage() {
             <Link href="/how-we-review" className={A}>review method</Link> explains why we show only
             prices vendors publish.
           </CalloutBox>
+          <RelatedPages path={PATH} />
           <AuthorBio />
           <div className="mt-8 flex flex-wrap gap-4 border-t border-slate-200 pt-6 text-sm font-semibold dark:border-slate-800">
             <Link href="/by-industry/hvac" className="text-orange-600 hover:text-orange-800">HVAC software guide →</Link>

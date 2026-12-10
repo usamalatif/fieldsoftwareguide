@@ -5,6 +5,7 @@ import { AnswerBlock } from '@/components/AnswerBlock'
 import { FAQSection } from '@/components/FAQSection'
 import { CalloutBox } from '@/components/CalloutBox'
 import { AuthorBio } from '@/components/AuthorBio'
+import { RelatedPages } from '@/components/RelatedPages'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
 import { articleDates } from '@/content/articles'
 
@@ -29,7 +30,7 @@ const { firstPublished, contentUpdated } = articleDates[PATH]
 
 const TITLE = 'Field Service Quoting Software: Plans, Prices and Features Compared'
 const DESCRIPTION =
-  'Which plan unlocks quote options, deposits, e-signature, follow-ups and financing in Jobber, Housecall Pro, ServiceTitan, Workiz and more, from vendor sites.'
+  'Service quoting software compared: which plan unlocks quote options, deposits, e-signature, follow-ups and financing in Jobber, Housecall Pro and more.'
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -75,7 +76,7 @@ const tools: Tool[] = [
   },
   {
     name: 'ServiceTitan',
-    price: 'Quote only, per technician',
+    price: 'Quote only; mobile estimates in Core, AI estimates on Field AI and MAX',
     options: 'Pricebook on every package; good/better/best proposal templates; Pricebook Pro add-on',
     approval: 'Customer signs on the tech’s device; deposits in online estimates are in private preview',
     followups: 'Unsold estimates worked from the Opportunities follow-up screen',
@@ -141,6 +142,11 @@ const gating: { feature: string; where: string }[] = [
 
 const faqs = [
   {
+    question: 'What is service quoting software?',
+    answer:
+      'Service quoting software builds a priced quote for a service job, often in front of the customer, sends it for approval and e-signature from the customer’s phone, and turns it into a job once approved. Most field service tools include it; the plan decides whether you get good-better-best options, deposits, follow-ups and financing.',
+  },
+  {
     question: 'What is the difference between a quote, an estimate and a proposal?',
     answer:
       'Field service tools use the words loosely. Jobber calls them quotes, Housecall Pro and ServiceTitan call them estimates, and a proposal is usually a dressed-up estimate with photos, reviews and several priced options side by side, such as Housecall Pro’s sales proposal tool or FieldPulse Dynamic Proposals.',
@@ -188,7 +194,7 @@ const sources = [
   { name: 'Housecall Pro help: Profit Rhino overview', url: 'https://help.housecallpro.com/en/articles/8754493-profit-rhino-overview', checked: '2026-11-20' },
   { name: 'Housecall Pro help: getting started with Pipeline', url: 'https://help.housecallpro.com/en/articles/6185127-getting-started-with-pipeline', checked: '2026-11-20' },
   { name: 'Housecall Pro help: conversion rate reporting', url: 'https://help.housecallpro.com/en/articles/6499730-conversion-rate-reporting', checked: '2026-11-20' },
-  { name: 'ServiceTitan pricing (Pricebook, Mobile Estimates, Field Pro)', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-20' },
+  { name: 'ServiceTitan pricing (Core, Demand AI, Field AI and MAX packages; Get Pricing)', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-21' },
   { name: 'ServiceTitan Field Pro (formerly Sales Pro)', url: 'https://www.servicetitan.com/features/pro/field', checked: '2026-11-20' },
   { name: 'ServiceTitan help: proposal templates', url: 'https://help.servicetitan.com/docs/proposal-templates', checked: '2026-11-20' },
   { name: 'ServiceTitan Pricebook Pro', url: 'https://www.servicetitan.com/features/pricebook-pro', checked: '2026-11-20' },
@@ -240,7 +246,7 @@ export default function FieldServiceQuotingSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Every tool here builds quotes on a phone and lets customers approve them online. The
             differences are in which plan adds the features that win bigger jobs.{' '}
@@ -366,7 +372,9 @@ export default function FieldServiceQuotingSoftwarePage() {
             plumbing, drain cleaning and electrical price books cost $199 a month extra. ServiceTitan
             lists its Pricebook on every package and sells Pricebook Pro, a flat-rate content service
             with one-click good, better and best templates, as an add-on. Workiz has a price book on
-            every plan but flat rate on Ultimate only, and FieldPulse sells its Pricebook as an add-on.
+            every plan but flat rate on Ultimate only, and FieldPulse sells its Pricebook as an add-on. Our{' '}
+            <Link href="/guides/flat-rate-pricing-software" className={A}>flat rate pricing software</Link> guide
+            compares price books, ready-made content and options in more detail.
           </p>
 
           <h2 id="approval">E-signature and deposits</h2>
@@ -401,8 +409,8 @@ export default function FieldServiceQuotingSoftwarePage() {
             integrates Service Finance into online estimates. Jobber’s help center says Wisetack costs
             the business a flat 3.9% of each financed amount, on residential quotes from $500 to
             $65,000 in the US, and is on every plan except Lite. Housecall Pro lists the same $500 to
-            $65,000 range with terms up to 120 months. Workiz says offers range from 0% to 35.9% APR
-            depending on credit.
+            $65,000 range. Workiz does not publish what financing costs the business. Rates and terms come
+            from the lender, so check them in the lender&rsquo;s offer.
           </p>
 
           <h2 id="pest-proposals">Pest control proposals</h2>
@@ -460,6 +468,7 @@ export default function FieldServiceQuotingSoftwarePage() {
             <Link href="/how-we-review" className={A}>review method</Link> explains why we show only
             prices vendors publish.
           </CalloutBox>
+          <RelatedPages path={PATH} />
           <AuthorBio />
           <div className="mt-8 flex flex-wrap gap-4 border-t border-slate-200 pt-6 text-sm font-semibold dark:border-slate-800">
             <Link href="/pricing" className="text-orange-600 hover:text-orange-800">FSM software pricing →</Link>

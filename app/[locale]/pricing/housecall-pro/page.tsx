@@ -16,8 +16,10 @@ import { articleDates } from '@/content/articles'
  * Every figure verified 2026-10-24 on Housecall Pro's own pages: pricing (plans, users,
  * features, add-ons, FAQ), the help-center payment processing article, and the QuickBooks
  * page. Annual totals and savings are arithmetic on those figures. The pricing page does
- * not name the plan required for QuickBooks Desktop, does not price add-ons, and lists an
- * extra-user price only for MAX; the article says so rather than guessing.
+ * not price add-ons and lists an extra-user price only for MAX; the article says so rather
+ * than guessing. 2026-11-21: the pricing page embeds plan data (copy saved 2026-11-19, not in
+ * the visible plan cards) listing "QuickBooks online and desktop" on Essentials, so Desktop is
+ * now described as listed on Essentials; its Desktop guide says US versions only.
  * Jobber figures for the short comparison: Core standard annual rate checked 2026-10-22;
  * Jobber QuickBooks gating from the July 2026 research (see /quickbooks).
  */
@@ -90,7 +92,7 @@ const faqs = [
   {
     question: 'Which Housecall Pro plan includes QuickBooks?',
     answer:
-      'QuickBooks Online sync is listed on Essentials ($149/month billed annually) and therefore MAX, not on Basic. Housecall Pro’s QuickBooks page says it also integrates with QuickBooks Desktop but does not name the plan required, so confirm Desktop support for your plan with Housecall Pro.',
+      'QuickBooks Online sync is listed on Essentials ($149/month billed annually) and therefore MAX, not on Basic. Housecall Pro’s QuickBooks page says it also integrates with QuickBooks Desktop, and the plan data on its pricing page lists QuickBooks Online and Desktop on Essentials. Its Desktop guide says only US versions of QuickBooks Desktop are supported.',
   },
   {
     question: 'Is Housecall Pro cheaper than Jobber?',
@@ -100,9 +102,12 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'Housecall Pro pricing (plans, users, features, add-ons, FAQ)', url: 'https://www.housecallpro.com/pricing/', checked: '2026-10-24' },
+  { name: 'Housecall Pro pricing (plans, users, features, add-ons, FAQ; plan data lists QuickBooks Online and Desktop on Essentials)', url: 'https://www.housecallpro.com/pricing/', checked: '2026-11-19' },
   { name: 'Housecall Pro payment processing options (help center)', url: 'https://help.housecallpro.com/en/articles/2046930-housecall-pro-payment-processing-options', checked: '2026-10-24' },
   { name: 'Housecall Pro QuickBooks integration', url: 'https://www.housecallpro.com/quickbooks/', checked: '2026-10-24' },
+  { name: 'Housecall Pro help: QuickBooks Desktop onboarding (US versions, single-user mode)', url: 'https://help.housecallpro.com/en/articles/4327479-quickbooks-desktop-integration-onboarding-guide', checked: '2026-11-20' },
+  { name: 'Housecall Pro help: Voice FAQs (pricing)', url: 'https://help.housecallpro.com/en/articles/6666356-voice-faqs', checked: '2026-11-21' },
+  { name: 'Housecall Pro help: vehicle GPS tracking (Force, $20 per vehicle a month)', url: 'https://help.housecallpro.com/en/articles/6060351-vehicle-gps-tracking-overview', checked: '2026-11-24' },
   { name: 'Jobber pricing (Core standard annual rate; QuickBooks Online-only gating checked 2026-07-08)', url: 'https://www.getjobber.com/pricing/', checked: '2026-10-22' },
 ]
 
@@ -139,7 +144,7 @@ export default function HousecallProPricingPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="October 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Housecall Pro has three plans. <strong>Basic</strong> costs $59/month billed annually
             or $79 month-to-month for one user. <strong>Essentials</strong> costs $149/month billed
@@ -246,8 +251,9 @@ export default function HousecallProPricingPage() {
           <p>
             Housecall Pro lists these add-ons on its pricing page without prices: CSR AI, Sales
             Proposal Tool, Pipeline, Payroll, Accounting, Business Coaching, Voice, Campaigns,
-            vehicle GPS and dashcams, Tap to Pay, and Websites. Because no add-on prices are
-            published there, get a written quote for any add-on you plan to use. The Sales Proposal
+            vehicle GPS and dashcams, Tap to Pay, and Websites. Its help center prices two of them:
+            Voice from $45 a month, and vehicle GPS through Force at $20 per vehicle a month. For the
+            rest, get a written quote for any add-on you plan to use. The Sales Proposal
             Tool is already included on MAX. QuickBooks itself is a separate subscription: Housecall
             Pro&rsquo;s QuickBooks page notes that QuickBooks is not included in a Housecall Pro
             subscription.
@@ -293,8 +299,9 @@ export default function HousecallProPricingPage() {
             Essentials and MAX but not on Basic. Housecall Pro&rsquo;s QuickBooks page says it
             integrates with both QuickBooks Online and QuickBooks Desktop, and that invoices,
             customers, line items, and payments push into QuickBooks automatically. That page does
-            not name the plan required for Desktop, so if you run QuickBooks Desktop, confirm it
-            with Housecall Pro for the plan you are buying. To see how other field service tools
+            not name a plan, but the plan data on Housecall Pro&rsquo;s pricing page lists QuickBooks
+            Online and Desktop on Essentials. Its Desktop onboarding guide says only US versions of
+            QuickBooks Desktop are supported and that setup is done in single-user mode. To see how other field service tools
             handle QuickBooks Online and Desktop, read our{' '}
             <Link href="/quickbooks">FSM software for QuickBooks</Link> guide.
           </p>

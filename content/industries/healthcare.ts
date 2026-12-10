@@ -29,6 +29,7 @@ export const healthcare: Industry = {
   name: 'Healthcare',
   icon: '🏥',
   category: 'Field Services',
+  metaTitle: 'Medical Equipment Management and Service Software (2026)',
 
   metaDescription:
     'Compare medical equipment field service management software for preventive maintenance, asset tracking and service history. Check privacy limits before you buy.',
@@ -233,8 +234,7 @@ export const healthcare: Industry = {
     },
   ],
 
-  // Set to the actual merge day (PR held until after the Dec 9 GSC review).
-  lastUpdated: '2026-11-20',
+  lastUpdated: '2026-12-10',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing', url: 'https://www.getjobber.com/pricing/', checked: '2026-10-27' },
