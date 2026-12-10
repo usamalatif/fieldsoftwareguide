@@ -264,7 +264,107 @@ export default function ComparePage() {
             <Link href="/compare/jobber-vs-housecall-pro" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Housecall Pro</Link>{' '}
             comparison. If you&rsquo;re considering moving away from FieldPulse, see our{' '}
             <Link href="/compare/fieldpulse-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">FieldPulse alternatives</Link>{' '}
-            comparison.
+            comparison, and for FieldEdge, our{' '}
+            <Link href="/compare/fieldedge-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">FieldEdge alternatives</Link>{' '}
+            page. We also compare alternatives to{' '}
+            <Link href="/compare/servicetitan-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan</Link>,{' '}
+            <Link href="/compare/jobber-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Jobber</Link>,{' '}
+            <Link href="/compare/housecall-pro-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro</Link> and{' '}
+            <Link href="/compare/workiz-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Workiz</Link>, plus{' '}
+            <Link href="/compare/jobber-vs-workiz" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Workiz</Link>,{' '}
+            <Link href="/compare/housecall-pro-vs-workiz" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs Workiz</Link>,{' '}
+            <Link href="/compare/servicetitan-vs-fieldedge" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs FieldEdge</Link> and{' '}
+            <Link href="/compare/servicetitan-vs-workiz" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs Workiz</Link>.
+            FieldPulse users can also read{' '}
+            <Link href="/compare/jobber-vs-fieldpulse" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs FieldPulse</Link>,{' '}
+            <Link href="/compare/housecall-pro-vs-fieldpulse" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs FieldPulse</Link> and{' '}
+            <Link href="/compare/fieldpulse-vs-workiz" className="font-semibold text-orange-600 dark:text-orange-400">FieldPulse vs Workiz</Link>, and Commusoft users our{' '}
+            <Link href="/compare/commusoft-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Commusoft alternatives</Link>{' '}
+            page. More head-to-heads:{' '}
+            <Link href="/compare/servicetitan-vs-fieldpulse" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs FieldPulse</Link>,{' '}
+            <Link href="/compare/jobber-vs-fieldedge" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs FieldEdge</Link>,{' '}
+            <Link href="/compare/housecall-pro-vs-fieldedge" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs FieldEdge</Link> and{' '}
+            <Link href="/compare/fieldedge-vs-fieldpulse" className="font-semibold text-orange-600 dark:text-orange-400">FieldEdge vs FieldPulse</Link>, plus{' '}
+            <Link href="/compare/service-fusion-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Service Fusion alternatives</Link>,{' '}
+            <Link href="/compare/servicem8-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">ServiceM8 alternatives</Link> and{' '}
+            <Link href="/compare/kickserv-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Kickserv alternatives</Link>.
+            Newer head-to-heads:{' '}
+            <Link href="/compare/jobber-vs-service-fusion" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Service Fusion</Link>,{' '}
+            <Link href="/compare/housecall-pro-vs-service-fusion" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs Service Fusion</Link>,{' '}
+            <Link href="/compare/jobber-vs-servicem8" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs ServiceM8</Link>,{' '}
+            <Link href="/compare/jobber-vs-kickserv" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Kickserv</Link> and{' '}
+            <Link href="/compare/housecall-pro-vs-kickserv" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs Kickserv</Link>.
+            Per-job, per-user and per-route pricing compared:{' '}
+            <Link href="/compare/servicem8-vs-tradify" className="font-semibold text-orange-600 dark:text-orange-400">ServiceM8 vs Tradify</Link>,{' '}
+            <Link href="/compare/tradify-vs-fergus" className="font-semibold text-orange-600 dark:text-orange-400">Tradify vs Fergus</Link>,{' '}
+            <Link href="/compare/servicem8-vs-fergus" className="font-semibold text-orange-600 dark:text-orange-400">ServiceM8 vs Fergus</Link>,{' '}
+            <Link href="/compare/jobber-vs-tradify" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Tradify</Link> and{' '}
+            <Link href="/compare/jobber-vs-gorilladesk" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs GorillaDesk</Link>.
+            More alternatives pages:{' '}
+            <Link href="/compare/tradify-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Tradify alternatives</Link>,{' '}
+            <Link href="/compare/fergus-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Fergus alternatives</Link>,{' '}
+            <Link href="/compare/gorilladesk-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">GorillaDesk alternatives</Link> and{' '}
+            <Link href="/compare/servicetrade-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTrade alternatives</Link>, plus{' '}
+            <Link href="/compare/housecall-pro-vs-gorilladesk" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs GorillaDesk</Link>.
+            Also compared:{' '}
+            <Link href="/compare/housecall-pro-vs-servicem8" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs ServiceM8</Link>,{' '}
+            <Link href="/compare/housecall-pro-vs-tradify" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs Tradify</Link>,{' '}
+            <Link href="/compare/jobber-vs-fergus" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Fergus</Link>,{' '}
+            <Link href="/compare/servicetitan-vs-service-fusion" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs Service Fusion</Link> and{' '}
+            <Link href="/compare/servicetitan-vs-servicetrade" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs ServiceTrade</Link>.
+            Quote-only vs published prices:{' '}
+            <Link href="/compare/workiz-vs-servicem8" className="font-semibold text-orange-600 dark:text-orange-400">Workiz vs ServiceM8</Link>,{' '}
+            <Link href="/compare/workiz-vs-kickserv" className="font-semibold text-orange-600 dark:text-orange-400">Workiz vs Kickserv</Link>,{' '}
+            <Link href="/compare/fieldpulse-vs-tradify" className="font-semibold text-orange-600 dark:text-orange-400">FieldPulse vs Tradify</Link> and{' '}
+            <Link href="/compare/service-fusion-vs-kickserv" className="font-semibold text-orange-600 dark:text-orange-400">Service Fusion vs Kickserv</Link>.
+            More pairs:{' '}
+            <Link href="/compare/workiz-vs-service-fusion" className="font-semibold text-orange-600 dark:text-orange-400">Workiz vs Service Fusion</Link>,{' '}
+            <Link href="/compare/fieldpulse-vs-service-fusion" className="font-semibold text-orange-600 dark:text-orange-400">FieldPulse vs Service Fusion</Link>,{' '}
+            <Link href="/compare/fieldedge-vs-service-fusion" className="font-semibold text-orange-600 dark:text-orange-400">FieldEdge vs Service Fusion</Link>,{' '}
+            <Link href="/compare/fieldedge-vs-workiz" className="font-semibold text-orange-600 dark:text-orange-400">FieldEdge vs Workiz</Link> and{' '}
+            <Link href="/compare/servicem8-vs-kickserv" className="font-semibold text-orange-600 dark:text-orange-400">ServiceM8 vs Kickserv</Link>.
+            Pest control, lawn care and quoting tools:{' '}
+            <Link href="/compare/gorilladesk-vs-fieldroutes" className="font-semibold text-orange-600 dark:text-orange-400">GorillaDesk vs FieldRoutes</Link>,{' '}
+            <Link href="/compare/fieldroutes-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">FieldRoutes alternatives</Link>,{' '}
+            <Link href="/compare/jobber-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs QuoteIQ</Link>,{' '}
+            <Link href="/compare/housecall-pro-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs QuoteIQ</Link> and{' '}
+            <Link href="/compare/quoteiq-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">QuoteIQ alternatives</Link>.
+            Synchroteam and Zuper:{' '}
+            <Link href="/compare/jobber-vs-synchroteam" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Synchroteam</Link>,{' '}
+            <Link href="/compare/servicetitan-vs-zuper" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs Zuper</Link>,{' '}
+            <Link href="/compare/gorilladesk-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">GorillaDesk vs QuoteIQ</Link>,{' '}
+            <Link href="/compare/synchroteam-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Synchroteam alternatives</Link> and{' '}
+            <Link href="/compare/zuper-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Zuper alternatives</Link>.
+            PestPac, Markate and Service Autopilot:{' '}
+            <Link href="/compare/gorilladesk-vs-pestpac" className="font-semibold text-orange-600 dark:text-orange-400">GorillaDesk vs PestPac</Link>,{' '}
+            <Link href="/compare/fieldroutes-vs-pestpac" className="font-semibold text-orange-600 dark:text-orange-400">FieldRoutes vs PestPac</Link>,{' '}
+            <Link href="/compare/pestpac-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">PestPac alternatives</Link>,{' '}
+            <Link href="/compare/jobber-vs-markate" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Markate</Link> and{' '}
+            <Link href="/compare/service-autopilot-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Service Autopilot alternatives</Link>.
+            Small-team pairs:{' '}
+            <Link href="/compare/housecall-pro-vs-markate" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs Markate</Link>,{' '}
+            <Link href="/compare/servicem8-vs-synchroteam" className="font-semibold text-orange-600 dark:text-orange-400">ServiceM8 vs Synchroteam</Link>,{' '}
+            <Link href="/compare/tradify-vs-synchroteam" className="font-semibold text-orange-600 dark:text-orange-400">Tradify vs Synchroteam</Link>,{' '}
+            <Link href="/compare/kickserv-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Kickserv vs QuoteIQ</Link> and{' '}
+            <Link href="/compare/markate-alternatives" className="font-semibold text-orange-600 dark:text-orange-400">Markate alternatives</Link>.
+            Service Autopilot, QuoteIQ and Zuper:{' '}
+            <Link href="/compare/jobber-vs-service-autopilot" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Service Autopilot</Link>,{' '}
+            <Link href="/compare/service-autopilot-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Service Autopilot vs QuoteIQ</Link>,{' '}
+            <Link href="/compare/fieldroutes-vs-service-autopilot" className="font-semibold text-orange-600 dark:text-orange-400">FieldRoutes vs Service Autopilot</Link>,{' '}
+            <Link href="/compare/markate-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Markate vs QuoteIQ</Link> and{' '}
+            <Link href="/compare/jobber-vs-zuper" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs Zuper</Link>.
+            Zuper, Markate, Service Autopilot and FieldRoutes pairs:{' '}
+            <Link href="/compare/housecall-pro-vs-zuper" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs Zuper</Link>,{' '}
+            <Link href="/compare/workiz-vs-markate" className="font-semibold text-orange-600 dark:text-orange-400">Workiz vs Markate</Link>,{' '}
+            <Link href="/compare/housecall-pro-vs-service-autopilot" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs Service Autopilot</Link>,{' '}
+            <Link href="/compare/servicetitan-vs-fieldroutes" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs FieldRoutes</Link> and{' '}
+            <Link href="/compare/gorilladesk-vs-markate" className="font-semibold text-orange-600 dark:text-orange-400">GorillaDesk vs Markate</Link>.
+            Pest control and lawn pairs, plus Workiz vs QuoteIQ:{' '}
+            <Link href="/compare/jobber-vs-fieldroutes" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs FieldRoutes</Link>,{' '}
+            <Link href="/compare/jobber-vs-pestpac" className="font-semibold text-orange-600 dark:text-orange-400">Jobber vs PestPac</Link>,{' '}
+            <Link href="/compare/housecall-pro-vs-fieldroutes" className="font-semibold text-orange-600 dark:text-orange-400">Housecall Pro vs FieldRoutes</Link>,{' '}
+            <Link href="/compare/servicetitan-vs-pestpac" className="font-semibold text-orange-600 dark:text-orange-400">ServiceTitan vs PestPac</Link> and{' '}
+            <Link href="/compare/workiz-vs-quoteiq" className="font-semibold text-orange-600 dark:text-orange-400">Workiz vs QuoteIQ</Link>.
           </p>
         </section>
 

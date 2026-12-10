@@ -78,7 +78,7 @@ const rows: Row[] = [
     price: '$59/mo (Basic, 1 user) billed annually; $79/mo month-to-month',
     trial: '14 days with MAX features, no credit card',
     offline: 'Job and schedule viewing only; no offline editing',
-    equipment: 'Equipment tracking on Essentials and MAX, not Basic',
+    equipment: 'Customer equipment tracking listed on Essentials; property profiles store make, model and serial',
     fit: 'Small teams that mostly work in cell coverage',
   },
   {
@@ -91,7 +91,7 @@ const rows: Row[] = [
   },
   {
     name: 'ServiceTitan',
-    price: 'Not published; per-technician pricing',
+    price: 'Not published; “Get Pricing” on every package',
     trial: 'Demo only',
     offline: 'Most job actions offline; directions, location history and Dynamic Pricing need signal (Static Pricing works offline)',
     equipment: 'Installed Equipment records',
@@ -119,12 +119,12 @@ const bySize: { size: string; options: string; note: string }[] = [
   {
     size: 'Solo operator',
     options: 'Jobber Core ($29/mo) or Housecall Pro Basic ($59/mo)',
-    note: 'Both are 1-user plans billed annually. Housecall Pro Basic does not include equipment tracking.',
+    note: 'Both are 1-user plans billed annually. Housecall Pro lists customer equipment tracking on Essentials, so confirm what Basic includes.',
   },
   {
     size: '2 to 5 users',
     options: 'Jobber Connect 5-user plan or Housecall Pro Essentials, both $149/mo',
-    note: 'Annual billing. Essentials covers up to 5 users and adds equipment tracking; Jobber checklists start on Connect.',
+    note: 'Annual billing. Essentials covers up to 5 users and lists customer equipment tracking; Jobber checklists start on Connect.',
   },
   {
     size: '6 to 15 users',
@@ -162,12 +162,12 @@ const faqs = [
   {
     question: 'Which FieldPulse alternatives track equipment?',
     answer:
-      'ServiceTitan keeps Installed Equipment records, Commusoft keeps asset maintenance records with QR or barcode lookup, Housecall Pro lists equipment tracking on its Essentials and MAX plans, and Workiz on its Ultimate plan. Jobber does not document built-in equipment records.',
+      'ServiceTitan keeps Installed Equipment records, Commusoft keeps asset maintenance records with QR or barcode lookup, Housecall Pro lists customer equipment tracking on Essentials and stores make, model and serial numbers in property profiles, and Workiz offers equipment tracking on its Ultimate plan. Jobber does not document built-in equipment records.',
   },
   {
     question: 'Is ServiceTitan or FieldPulse better for larger teams?',
     answer:
-      'Neither publishes prices. ServiceTitan prices per technician and is built for larger service operations; FieldPulse is seat-based, and its own guide says field-only seats for technicians who only need the mobile app cost less. Both document offline work and equipment records, so demo both against the same workflow and compare written quotes for the same seats and modules.',
+      'Neither publishes prices. ServiceTitan prices by quote and is built for larger service operations; FieldPulse is seat-based, and its own guide says field-only seats for technicians who only need the mobile app cost less. Both document offline work and equipment records, so demo both against the same workflow and compare written quotes for the same seats and modules.',
   },
 ]
 
@@ -180,12 +180,12 @@ const sources = [
   { name: 'FieldPulse custom forms', url: 'https://www.fieldpulse.com/features/custom-forms', checked: '2026-11-11' },
   { name: 'Jobber pricing (plans, team sizes, billing, trial)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-10' },
   { name: 'Jobber help: offline use (timers, checklists, notes, attachments)', url: 'https://help.getjobber.com/hc/en-us/articles/360037203234-Troubleshooting-Tips-How-to-Help-Us-Help-You', checked: '2026-11-07' },
-  { name: 'Housecall Pro pricing (plans, users, trial)', url: 'https://www.housecallpro.com/pricing/', checked: '2026-11-11' },
-  { name: 'Housecall Pro HVAC software (equipment tracking on Essentials and MAX)', url: 'https://www.housecallpro.com/industries/hvac-software/', checked: '2026-11-11' },
+  { name: 'Housecall Pro pricing (plans, users, trial; customer equipment tracking on Essentials)', url: 'https://www.housecallpro.com/pricing/', checked: '2026-11-19' },
+  { name: 'Housecall Pro property profiles (make, model, serial; no plan named)', url: 'https://help.housecallpro.com/en/articles/3703307-property-profile', checked: '2026-11-20' },
   { name: 'Housecall Pro mobile app (offline viewing only)', url: 'https://www.housecallpro.com/features/mobile-app/', checked: '2026-11-11' },
   { name: 'Workiz pricing (request pricing, 7-day trial, equipment tracking on Ultimate)', url: 'https://www.workiz.com/pricing-plans/', checked: '2026-11-11' },
   { name: 'Workiz mobile app (offline, calls and messaging)', url: 'https://www.workiz.com/features/mobile-app/', checked: '2026-11-11' },
-  { name: 'ServiceTitan pricing (per-technician, request pricing)', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-10' },
+  { name: 'ServiceTitan pricing (Core, Demand AI, Field AI and MAX packages; Get Pricing)', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-21' },
   { name: 'ServiceTitan Field Mobile App FAQ (offline)', url: 'https://help.servicetitan.com/faq/servicetitan-field-mobile-app-faq', checked: '2026-11-11' },
   { name: 'ServiceTitan installed equipment', url: 'https://help.servicetitan.com/docs/installed-equipment-landing-page', checked: '2026-07-08' },
   { name: 'Commusoft plans (designed for 6+ staff; 12-month contracted licences, annual renewal; no stated licence minimum)', url: 'https://www.commusoft.com/en-us/plans/', checked: '2026-11-11' },
@@ -226,7 +226,7 @@ export default function FieldPulseAlternativesPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             The closest FieldPulse alternatives are <strong>Jobber</strong>, <strong>Housecall Pro</strong>,{' '}
             <strong>Workiz</strong>, <strong>ServiceTitan</strong>, and <strong>Commusoft</strong>. Only
@@ -335,7 +335,8 @@ export default function FieldPulseAlternativesPage() {
             <strong>Best fit:</strong> small teams that mostly work in cell coverage. Basic costs
             $59/month for one user billed annually ($79 month-to-month), Essentials $149/month for up
             to five users, and MAX $299/month for eight users plus $35/month per extra user, with a
-            14-day free trial. Housecall Pro lists equipment tracking on Essentials and MAX.{' '}
+            14-day free trial. It lists customer equipment tracking on Essentials, and its property
+            profiles store make, model and serial numbers.{' '}
             <strong>Limitation:</strong> its mobile app documents offline viewing only, with no
             offline editing, so it is a weaker swap for crews used to FieldPulse’s offline mode. See{' '}
             <Link href="/pricing/housecall-pro" className={A}>Housecall Pro pricing</Link> or{' '}
@@ -353,8 +354,7 @@ export default function FieldPulseAlternativesPage() {
 
           <h3 id="servicetitan">ServiceTitan</h3>
           <p>
-            <strong>Best fit:</strong> larger service operations. ServiceTitan names three plans
-            (Starter, Essentials, and The Works), prices per technician without publishing the rate,
+            <strong>Best fit:</strong> larger service operations. ServiceTitan names four packages (Core, Demand AI, Field AI, and MAX), prices them by quote without publishing a rate,
             and offers demos rather than a trial. Its mobile app handles most job actions offline,
             including notes, photos, forms, and equipment, but directions, service location history,
             and Dynamic Pricing need a connection; Static Pricing works offline. It keeps Installed
@@ -447,8 +447,8 @@ export default function FieldPulseAlternativesPage() {
         <div className="mx-auto max-w-[820px]">
           <CalloutBox tone="verdict" title="Bottom line on FieldPulse alternatives">
             If you want a published price and a free trial, start with Jobber ($29/month) or Housecall
-            Pro ($59/month), billed annually for one user; Housecall Pro adds equipment tracking from
-            Essentials but documents offline viewing only. If offline work and equipment records are
+            Pro ($59/month), billed annually for one user; Housecall Pro lists customer equipment tracking
+            on Essentials but documents offline viewing only. If offline work and equipment records are
             why you chose FieldPulse, compare Workiz, ServiceTitan, and Commusoft, which document
             offline job work, and get written quotes for the same seats and modules. Our{' '}
             <Link href="/how-we-review" className={A}>review method</Link> explains why we show only
