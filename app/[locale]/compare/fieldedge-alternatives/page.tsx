@@ -5,6 +5,7 @@ import { AnswerBlock } from '@/components/AnswerBlock'
 import { FAQSection } from '@/components/FAQSection'
 import { CalloutBox } from '@/components/CalloutBox'
 import { AuthorBio } from '@/components/AuthorBio'
+import { RelatedPages } from '@/components/RelatedPages'
 import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
 import { articleDates } from '@/content/articles'
 
@@ -70,7 +71,7 @@ const rows: Row[] = [
   },
   {
     name: 'ServiceTitan',
-    price: 'Not published; per technician',
+    price: 'Not published; “Get Pricing” on every package',
     trial: 'Demo',
     quickbooks: 'QuickBooks Desktop and Online, Sage Intacct, Xero',
     pricebook: 'Pricebook on every package; Pricebook Pro add-on',
@@ -102,7 +103,7 @@ const rows: Row[] = [
     quickbooks: 'QuickBooks Online and Desktop',
     pricebook: 'Not stated per plan',
     agreements: 'Recurring invoicing on Pro, add-on below',
-    contract: 'Month to month; 15% off with annual billing',
+    contract: 'Pricing page: month to month, 15% off annual; agreement auto-renews the ordered term (30 days’ notice)',
   },
   {
     name: 'FieldPulse',
@@ -111,7 +112,7 @@ const rows: Row[] = [
     quickbooks: 'QuickBooks Online and Desktop (2024 or newer), two-way',
     pricebook: 'Pricebook is a paid add-on',
     agreements: 'Maintenance agreements on the same dispatch board',
-    contract: 'Not stated on the pages we read',
+    contract: 'One-year term, renews yearly; 60 days’ notice before the term ends',
   },
   {
     name: 'Workiz',
@@ -173,7 +174,7 @@ const sources = [
   { name: 'FieldEdge scheduling and dispatching', url: 'https://fieldedge.com/field-service-software/scheduling-and-dispatching/', checked: '2026-11-20' },
   { name: 'Xplor US SaaS terms, linked as FieldEdge’s Service Agreement (October 2023)', url: 'https://www.xplortechnologies.com/wp-content/uploads/sites/13/2024/05/231026-Xplor-US-SaaS-Terms-Online-v1-2.pdf', checked: '2026-11-20' },
   { name: 'ServiceTitan help: export your FieldEdge data', url: 'https://help.servicetitan.com/v1/docs/export-your-fieldedge-data', checked: '2026-11-20' },
-  { name: 'ServiceTitan pricing', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-20' },
+  { name: 'ServiceTitan pricing (Core, Demand AI, Field AI and MAX packages; Get Pricing)', url: 'https://www.servicetitan.com/pricing', checked: '2026-11-21' },
   { name: 'ServiceTitan help: accounting integrations overview', url: 'https://help.servicetitan.com/docs/accounting-integrations-overview', checked: '2026-11-19' },
   { name: 'ServiceTitan help: field mobile app FAQ (offline)', url: 'https://help.servicetitan.com/faq/servicetitan-field-mobile-app-faq', checked: '2026-11-20' },
   { name: 'ServiceTitan 10-K (contract terms)', url: 'https://www.sec.gov/Archives/edgar/data/1638826/000163882626000028/ttan-20260131.htm', checked: '2026-11-19' },
@@ -182,7 +183,10 @@ const sources = [
   { name: 'Jobber help: QuickBooks integration FAQs (Online only)', url: 'https://help.getjobber.com/en/articles/quickbooks-integration-faqs/', checked: '2026-11-20' },
   { name: 'Jobber help: offline use', url: 'https://help.getjobber.com/hc/en-us/articles/360037203234-Troubleshooting-Tips-How-to-Help-Us-Help-You', checked: '2026-11-20' },
   { name: 'Service Fusion pricing (plans, QuickBooks, month to month)', url: 'https://www.servicefusion.com/pricing', checked: '2026-11-20' },
+  { name: 'Service Fusion Subscription Agreement (auto-renewal, 30 days’ notice)', url: 'https://www.servicefusion.com/subscription-agreement', checked: '2026-11-24' },
+  { name: 'FieldPulse Terms of Service (one-year term, renewal, 60 days’ notice)', url: 'https://www.fieldpulse.com/terms-of-service', checked: '2026-11-24' },
   { name: 'Service Fusion blog: implementation and data import (June 2026)', url: 'https://www.servicefusion.com/blog/overview-of-implementation', checked: '2026-11-20' },
+  { name: 'Service Fusion blog: introducing offline mode (June 22, 2026)', url: 'https://www.servicefusion.com/blog/introducing-offline-mode', checked: '2026-11-24' },
   { name: 'FieldPulse pricing (seat-based, no trial, add-ons)', url: 'https://www.fieldpulse.com/pricing', checked: '2026-11-20' },
   { name: 'FieldPulse help: QuickBooks Desktop pre-sync', url: 'https://help.fieldpulse.com/en/articles/8292219-pre-sync-quickbooks-desktop', checked: '2026-11-20' },
   { name: 'FieldPulse help: offline mode', url: 'https://help.fieldpulse.com/en/articles/4063488-offline-mode', checked: '2026-11-20' },
@@ -226,7 +230,7 @@ export default function FieldEdgeAlternativesPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             FieldEdge does not publish prices or offer a free trial, and its published terms renew
             for 12-month periods. If you want published prices and a trial, start with{' '}
@@ -257,8 +261,8 @@ export default function FieldEdgeAlternativesPage() {
             <li><strong>Add-ons:</strong> Proposal Pro, MarketingEdge and the customer portal are included on Elite and priced on request below it.</li>
           </ul>
           <p>
-            FieldEdge’s roadmap lists offline mode for its Mobile 2.0 app as in rolling development,
-            and its 2026 app release notes describe offline support being added in stages. You can
+            FieldEdge’s roadmap lists offline mode for its Mobile 2.0 app as in rolling development.
+            You can
             upgrade at any time, but its FAQ says downgrades happen at the end of the contract period.
           </p>
 
@@ -339,7 +343,7 @@ export default function FieldEdgeAlternativesPage() {
           <h3>ServiceTitan</h3>
           <p>
             <strong>Best fit:</strong> larger residential and commercial shops with dispatchers and a
-            call center. ServiceTitan prices per technician by quote, lists its Pricebook on every
+            call center. ServiceTitan prices by quote, lists its Pricebook on every
             package, and makes accounting integrations with QuickBooks Desktop and Online, Sage
             Intacct and Xero available to all customers. Its mobile app lets techs take most job
             actions offline, though dynamic pricing does not show offline. It also documents importing
@@ -375,11 +379,12 @@ export default function FieldEdgeAlternativesPage() {
           <p>
             <strong>Best fit:</strong> growing teams that want unlimited users on a published price and
             QuickBooks Desktop. Plans are $220, $339 and $552 a month billed annually, or $259, $399
-            and $649 month to month, and Service Fusion says all plans are available month to month.
+            and $649 month to month, and Service Fusion says all plans are available month to month. Its Subscription Agreement renews the ordered term automatically for the same length unless you give 30 days’ written notice before it ends, so check the term on your order.
             It offers import templates for customers, locations, service agreements, estimates, jobs
             and equipment, and says data extraction services are available.{' '}
             <strong>Limitation:</strong> recurring invoicing for agreements is included only on Pro,
-            and offline behavior is not documented on the pages we read.
+            and its offline mode, added in June 2026, lets techs view jobs and edit notes, photos and
+            checklists but not take payments.
           </p>
 
           <h3>FieldPulse</h3>
@@ -458,6 +463,7 @@ export default function FieldEdgeAlternativesPage() {
             <Link href="/how-we-review" className={A}>review method</Link> explains why we show only
             prices vendors publish.
           </CalloutBox>
+          <RelatedPages path={PATH} />
           <AuthorBio />
           <div className="mt-8 flex flex-wrap gap-4 border-t border-slate-200 pt-6 text-sm font-semibold dark:border-slate-800">
             <Link href="/compare" className="text-orange-600 hover:text-orange-800">Compare all FSM software →</Link>

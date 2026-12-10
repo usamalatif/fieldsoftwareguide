@@ -24,6 +24,7 @@ function PersonJsonLd() {
         __html: JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'Person',
+          '@id': `${site.url}/author/usama-latif#person`,
           name: 'Usama Latif',
           url: `${site.url}/author/usama-latif`,
           sameAs: ['https://www.usamalatif.com'],
@@ -74,11 +75,12 @@ export default function AuthorPage() {
             custom-priced tool is labelled as such, and rankings are set on merit — see{' '}
             <Link href="/how-we-review">how we review</Link> for the full method.
           </p>
-          <h2>Recent guides</h2>
+          <h2>Research on this site</h2>
           <ul>
-            <li><Link href="/by-industry/hvac">Best FSM software for HVAC (2026)</Link></li>
-            <li><Link href="/compare">Best field service management software 2026</Link></li>
-            <li><Link href="/by-industry">FSM software by industry</Link></li>
+            <li><Link href="/by-industry">FSM software by industry</Link>: picks and published prices for each trade</li>
+            <li><Link href="/compare">Software comparisons</Link>: head-to-head pages and alternatives</li>
+            <li><Link href="/pricing">Field service software pricing</Link>: each vendor&rsquo;s plans, fees and contract terms</li>
+            <li><Link href="/guides">Guides</Link>: features compared across tools, such as quoting, scheduling and invoicing</li>
           </ul>
           <p>
             Reach Usama via the <Link href="/contact">contact page</Link>, or see more of his work

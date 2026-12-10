@@ -227,8 +227,7 @@ export const pestControl: Industry = {
     },
   ],
 
-  // Set to the actual merge day (PR held until after the Dec 9 GSC review).
-  lastUpdated: '2026-11-20',
+  lastUpdated: '2026-12-10',
   dataVerified: true,
   sources: [
     { name: 'Jobber pest control software', url: 'https://www.getjobber.com/industries/pest-control-software/', checked: '2026-07-08' },
