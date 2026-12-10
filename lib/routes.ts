@@ -14,7 +14,7 @@ import { articleDates } from '@/content/articles'
 export const staticRouteLastmod: Record<string, string> = {
   '/': '2026-12-02',
   '/by-industry': '2026-12-02',
-  '/by-size': '2026-11-10',
+  '/by-size': '2026-12-10',
   '/compare': '2026-12-01',
   '/compare/jobber-vs-housecall-pro': '2026-12-10',
   '/compare/fieldpulse-alternatives': articleDates['/compare/fieldpulse-alternatives'].contentUpdated,

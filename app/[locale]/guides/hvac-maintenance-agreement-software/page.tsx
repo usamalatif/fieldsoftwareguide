@@ -81,7 +81,7 @@ const tools: Tool[] = [
   },
   {
     name: 'ServiceTitan',
-    plan: 'Quote only; all three packages list customizable memberships',
+    plan: 'Quote only; customizable memberships are in Core, so every package lists them',
     visits: 'Recurring service events created up to 12 months ahead; booked from a follow-up screen',
     billing: 'Billing runs charge stored cards; for memberships it tries each stored card until one works',
     renewals: 'Service agreements can auto-renew 90 days before the end date (needs configuration)',
@@ -251,7 +251,7 @@ export default function HvacMaintenanceAgreementSoftwarePage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Among tools that publish prices, <strong>Housecall Pro</strong> documents the most
             complete membership feature: plan templates, autopay, member discounts, a due-visit list
