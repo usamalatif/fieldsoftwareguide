@@ -232,8 +232,7 @@ export const hvac: Industry = {
     },
   ],
 
-  // Set to the actual merge day (PR held until after the Dec 9 GSC review).
-  lastUpdated: '2026-11-19',
+  lastUpdated: '2026-12-10',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-19' },
