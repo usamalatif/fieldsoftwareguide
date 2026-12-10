@@ -19,7 +19,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/commercial-hvac-software': { firstPublished: '2026-11-19', contentUpdated: '2026-12-10' },
   '/compare/servicetitan-vs-jobber': { firstPublished: '2026-11-19', contentUpdated: '2026-12-10' },
   '/guides/field-service-invoicing-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-10' },
-  '/guides/field-service-quoting-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-10' }, // Near-page-1 PR: set to the merge day.
+  '/guides/field-service-quoting-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-10' },
   '/guides/hvac-maintenance-agreement-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-10' },
   '/guides/open-source-field-service-software': { firstPublished: '2026-11-21', contentUpdated: '2026-11-21' },
   '/compare/fieldedge-alternatives': { firstPublished: '2026-11-21', contentUpdated: '2026-12-10' },

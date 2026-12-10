@@ -200,7 +200,6 @@ export const securityAlarm: Industry = {
     },
   ],
 
-  // Near-page-1 PR: set to the merge day.
   lastUpdated: '2026-12-10',
   dataVerified: true,
   sources: [
