@@ -18,7 +18,8 @@ import { articleDates } from '@/content/articles'
  * trial), Terms of Service (last updated June 13, 2025), payments page, Right to Your Data page, pest
  * control page (add-ons) and lawn care page. PestPac facts reuse /pricing/pestpac and the b26 PestPac
  * research notes, all checked 2026-11-29: pestpac.com home page (pricing FAQ, audience), pricing page
- * (Small Business, Professional, Enterprise), WorkWave pest control page, WorkWave general terms
+ * (then Small Business, Professional, Enterprise; rechecked 2026-12-10: now Essential, Pro, Premium,
+ * Platinum, per user per year, five-user minimum), WorkWave pest control page, WorkWave general terms
  * index, the WorkWave Master Services Agreement PDF (Rev Date 1/1/2025, file named v4) and the
  * WorkWave Payments FAQ. Conflicts, stated on the page: FieldRoutes' pricing page lists Sentricon, the
  * tech mobile app and the customer payment portal on both plans while its pest control page lists
@@ -59,7 +60,7 @@ const crumbs = [
 
 const rows: { feature: string; fr: string; pp: string }[] = [
   { feature: 'Price', fr: 'Not published: both plans say “Request Pricing”', pp: 'Not published: the pricing page asks you to speak with a consultant' },
-  { feature: 'Plans or packages', fr: 'Growth (“Ideal for small businesses”) and Corporate (“Perfect for scaling”), with the same listed features', pp: 'Small Business, Professional and Enterprise, each with its own feature list' },
+  { feature: 'Plans or packages', fr: 'Growth (“Ideal for small businesses”) and Corporate (“Perfect for scaling”), with the same listed features', pp: 'Essential, Pro, Premium and Platinum, each per user per year with a five-user minimum and its own feature list' },
   { feature: 'What it says drives the price', fr: 'The number of active customers', pp: 'The number of users and the features you need; the MSA lets the Order Form use users, locations, technicians or devices' },
   { feature: 'Who it targets', fr: 'Pest control first, with a lawn care page', pp: 'Residential and commercial pest control with growing teams, including multi-location companies and franchisors' },
   { feature: 'Free trial', fr: 'No; its pricing page says the software is too customizable for one', pp: 'None on the pages we checked; the MSA allows a trial only if an Order Form sets one' },
@@ -78,7 +79,7 @@ const faqs = [
   {
     question: 'Is FieldRoutes cheaper than PestPac?',
     answer:
-      'We cannot say, because neither publishes subscription prices. FieldRoutes shows “Request Pricing” on its Growth and Corporate plans, and PestPac asks you to speak with a consultant about its Small Business, Professional and Enterprise packages. Get written quotes for the same customer count, users, features and term, then compare totals over the full term.',
+      'We cannot say, because neither publishes subscription prices. FieldRoutes shows “Request Pricing” on its Growth and Corporate plans, and PestPac asks you to speak with a consultant about its Essential, Pro, Premium and Platinum packages. Get written quotes for the same customer count, users, features and term, then compare totals over the full term.',
   },
   {
     question: 'How do FieldRoutes and PestPac price their software?',
@@ -119,7 +120,7 @@ const sources = [
   { name: 'FieldRoutes right to your data', url: 'https://www.fieldroutes.com/company/right-to-your-data', checked: '2026-11-28' },
   { name: 'FieldRoutes pest control software (add-ons)', url: 'https://www.fieldroutes.com/solutions/pest-control-software', checked: '2026-11-28' },
   { name: 'FieldRoutes lawn care software', url: 'https://www.fieldroutes.com/solutions/lawn-care-software', checked: '2026-11-28' },
-  { name: 'PestPac pricing: Small Business, Professional and Enterprise packages', url: 'https://www.pestpac.com/pricing', checked: '2026-11-29' },
+  { name: 'PestPac pricing: Essential, Pro, Premium and Platinum packages (per user, per year, five-user minimum)', url: 'https://www.pestpac.com/pricing', checked: '2026-12-10' },
   { name: 'PestPac home page (pricing FAQ, audience)', url: 'https://www.pestpac.com/', checked: '2026-11-29' },
   { name: 'WorkWave pest control software (QuickBooks integration, sales form)', url: 'https://www.workwave.com/industries/pest-control-software', checked: '2026-11-29' },
   { name: 'WorkWave general terms and conditions (last updated January 1, 2025)', url: 'https://www.workwave.com/general-terms-and-conditions', checked: '2026-11-29' },
@@ -160,7 +161,7 @@ export default function FieldRoutesVsPestPacPage() {
       </section>
 
       <div className="mx-auto max-w-[1000px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Neither publishes prices, so the real difference is in the contract.{' '}
             <strong>FieldRoutes</strong> prices by <strong>active customers</strong>, defaults to a{' '}
@@ -235,19 +236,22 @@ export default function FieldRoutesVsPestPacPage() {
             <Link href="/pricing/fieldroutes" className={A}>FieldRoutes pricing</Link>.
           </p>
           <p>
-            PestPac’s three packages step up in features. <strong>Small Business</strong> has customer
-            management, basic scheduling and routing, termite inspection, the mobile app, billing and payments,
-            basic accounting and reporting, and a customer portal. <strong>Professional</strong> adds smart
-            scheduling and route optimization, IPM and multi-unit support, digital forms, general ledger export,
-            custom reporting, customer communications, lead management, eCommerce, Logbook and marketing
-            automation. <strong>Enterprise</strong> is aimed at employees across branches and locations, with
-            multi-branch, Logbook and Auditor Reports and API integrations. PestPac says it is built for
+            PestPac’s four packages step up in features, and its pricing page says each is priced per user, per
+            year, with a five-user minimum. <strong>Essential</strong> has the core platform and mobile app
+            (customer management, scheduling, the technician app, termite inspection, billing and payments,
+            accounting, reporting and a customer portal) with payment processing, and sells Advanced Routing
+            and Commercial Management as add-ons. <strong>Pro</strong> includes Advanced Routing, Technician
+            Tracker, Custom Forms Manager and Commercial Management for commercial accounts and multi-unit
+            buildings. <strong>Premium</strong>, for growth and multi-branch companies, adds Communication
+            Center and Sales Center. <strong>Platinum</strong>, for enterprise and multi-brand companies, adds
+            Platinum Support, Data Factory, a migration lead, a sandbox and corporate SSO. The API is an add-on
+            from Pro. PestPac says it is built for
             residential and commercial pest control businesses with growing teams, including multi-location
             companies and franchisors. See <Link href="/pricing/pestpac" className={A}>PestPac pricing</Link>.
           </p>
           <p>
             One practical difference: route optimization is on both FieldRoutes plans but billed per use (below),
-            while PestPac puts it in Professional, not Small Business. Our{' '}
+            while PestPac includes Advanced Routing from Pro and sells it as an add-on on Essential. Our{' '}
             <Link href="/guides/route-optimization-software" className={A}>route optimization guide</Link> covers
             what to compare.
           </p>
@@ -374,7 +378,7 @@ export default function FieldRoutesVsPestPacPage() {
             <li><strong>A large recurring customer base with a small team:</strong> PestPac’s user and feature basis may suit you better; ask which usage basis your Order Form uses.</li>
             <li><strong>You want a shorter commitment and a shorter notice window:</strong> PestPac’s 12-month default and 30 days’ notice, against FieldRoutes’ two years and 90 days.</li>
             <li><strong>You want usage costs known before you sign, or free payment token extraction:</strong> FieldRoutes, which publishes both.</li>
-            <li><strong>Multiple branches or a franchise:</strong> PestPac names that audience and an Enterprise package for it.</li>
+            <li><strong>Multiple branches or a franchise:</strong> PestPac names that audience, aims Premium at multi-branch companies and Platinum at multi-brand ones.</li>
           </ul>
           <p>
             Want published prices instead? Compare{' '}

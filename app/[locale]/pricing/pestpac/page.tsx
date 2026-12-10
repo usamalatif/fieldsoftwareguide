@@ -15,7 +15,8 @@ import { articleDates } from '@/content/articles'
  *
  * PestPac publishes no prices (its pricing page says to speak with a consultant), so this page shows
  * none. Checked 2026-11-29: pestpac.com home page (FAQ on how price is set), pestpac.com/pricing
- * (Small Business, Professional and Enterprise packages), WorkWave pest control software page,
+ * (then Small Business, Professional and Enterprise; rechecked 2026-12-10, now Essential, Pro, Premium
+ * and Platinum, each per user per year with a five-user minimum, plus add-ons and usage tiers), WorkWave pest control software page,
  * WorkWave general terms index (last updated January 1, 2025), the WorkWave Master Services
  * Agreement PDF (Rev Date 1/1/2025, file named v4), the WorkWave Payments FAQ and the WorkWave
  * Marketplace PestPac licenses page (no price shown). www.workwave.com/pestpac returned 404 and was
@@ -34,7 +35,7 @@ const { firstPublished, contentUpdated } = articleDates[PATH]
 
 const TITLE = 'PestPac Pricing (2026): Packages, Contract Terms & Costs'
 const DESCRIPTION =
-  'PestPac does not publish prices. See its three packages, how the WorkWave contract renews, when renewal prices can rise over 5%, and payment fees.'
+  'PestPac does not publish prices. See its four packages, the five-user minimum, how the WorkWave contract renews and when renewal prices can rise.'
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -53,19 +54,24 @@ const crumbs = [
 
 const packages: { pkg: string; includes: string }[] = [
   {
-    pkg: 'Small Business',
+    pkg: 'Essential',
     includes:
-      'Customer management, basic scheduling and routing, termite inspection, mobile app, billing and payments, basic accounting, basic reporting, customer portal',
+      'For emerging operators. The core platform and mobile app (customer management, scheduling, the technician app, termite inspection, billing and payments, accounting, reporting and the customer portal) with Payment Processing. Advanced Routing and Commercial Management are add-ons.',
   },
   {
-    pkg: 'Professional',
+    pkg: 'Pro',
     includes:
-      'Adds smart scheduling and route optimization, IPM and multi-unit support, digital forms, advanced accounting with general ledger export, custom reporting, customer communications, lead management, eCommerce, Logbook, marketing automation',
+      'For multi-route operators. Adds Advanced Routing, Technician Tracker, Custom Forms Manager and Commercial Management for commercial accounts and multi-unit buildings. Add-ons: Communication Center, Sales Center, Data Factory, Decision Intelligence and the API.',
   },
   {
-    pkg: 'Enterprise',
+    pkg: 'Premium',
     includes:
-      'Aimed at managing employees across branches and locations; lists multi-branch, Logbook and Auditor Reports, and API integrations',
+      'For growth and multi-branch companies. Everything in Pro plus Communication Center and Sales Center. Add-ons: Data Factory, Decision Intelligence, Corporate SSO, Sandbox Environment, Virtual Private Cloud and the API.',
+  },
+  {
+    pkg: 'Platinum',
+    includes:
+      'For enterprise and multi-brand companies, with Platinum and Platinum+ options. Adds Platinum Support, Data Factory, a migration lead, Sandbox Environment and Corporate SSO. Add-ons: Decision Intelligence, Virtual Private Cloud and the API.',
   },
 ]
 
@@ -96,12 +102,12 @@ const faqs = [
   {
     question: 'How much does PestPac cost?',
     answer:
-      'PestPac does not publish prices. Its pricing page lists three packages, Small Business, Professional and Enterprise, each with a Get Started button, and asks you to speak with a consultant to build a package. Its home page says price is based on the size and needs of your business, including the number of users and the features you need.',
+      'PestPac does not publish prices. Its pricing page lists four packages, Essential, Pro, Premium and Platinum, and says every package is priced per user, per year, with a five-user minimum. Your price depends on the package, the number of users and any add-ons or usage tiers you choose, and a PestPac consultant gives you a quote.',
   },
   {
     question: 'Does PestPac charge per user?',
     answer:
-      'PestPac says the number of users is one of the things that sets its price, but it does not publish a per-user price or say how users are counted. WorkWave’s Master Services Agreement says the usage basis is set in your Order Form and can be concurrent users, named users, office locations, technicians or devices, so ask which one applies to you.',
+      'Yes. PestPac’s pricing page says every package is priced per user, per year, with a five-user minimum, but it does not publish the per-user rate. WorkWave’s Master Services Agreement says the usage basis is set in your Order Form and can be concurrent users, named users, office locations, technicians or devices, so ask how users are counted in your quote.',
   },
   {
     question: 'Is PestPac an annual contract?',
@@ -116,7 +122,22 @@ const faqs = [
   {
     question: 'Can I reduce PestPac users during the contract?',
     answer:
-      'Not without cost. The agreement says quantities cannot be decreased during the subscription term, and early termination fees apply if you decrease services mid-term. You can add users mid-term at your existing pricing, prorated to the end of the term.',
+      'Not without cost. The agreement says quantities cannot be decreased during the subscription term, and early termination fees apply if you decrease services mid-term. PestPac’s pricing page says its contract changes team handles reductions and cancellations through your account rep. You can add users, add-ons or a higher package at any time, charged through your contract anniversary.',
+  },
+  {
+    question: 'Is there a minimum number of users for PestPac?',
+    answer:
+      'Yes. PestPac’s pricing page says every package has a five-user minimum, so even a smaller team is quoted for at least five users.',
+  },
+  {
+    question: 'How do PestPac add-ons and usage tiers work?',
+    answer:
+      'Add-ons are optional features you can add when your package does not include them. PestPac says that if you would add two or more add-ons, the next package up usually costs less and includes more. Text credits and API calls are priced by usage instead of by user: you pick a tier that sets a prepaid yearly allowance, larger tiers cost less per unit, the allowance resets each contract year, and you can move up a tier before you run out.',
+  },
+  {
+    question: 'What kind of business is PestPac built for?',
+    answer:
+      'Pest control companies. Its pricing page aims Essential at emerging operators, Pro at multi-route operators, Premium at growth and multi-branch companies and Platinum at enterprise and multi-brand companies, and Commercial Management covers commercial accounts and multi-unit buildings. Its home page says it is built for residential and commercial pest control businesses with growing teams, including multi-location companies and franchisors.',
   },
   {
     question: 'What does WorkWave Payments cost with PestPac?',
@@ -126,7 +147,7 @@ const faqs = [
 ]
 
 const sources = [
-  { name: 'PestPac pricing: Small Business, Professional and Enterprise packages', url: 'https://www.pestpac.com/pricing', checked: '2026-11-29' },
+  { name: 'PestPac pricing: Essential, Pro, Premium and Platinum packages (per user, per year, five-user minimum)', url: 'https://www.pestpac.com/pricing', checked: '2026-12-10' },
   { name: 'PestPac home page (pricing FAQ)', url: 'https://www.pestpac.com/', checked: '2026-11-29' },
   { name: 'WorkWave pest control software', url: 'https://www.workwave.com/industries/pest-control-software', checked: '2026-11-29' },
   { name: 'WorkWave general terms and conditions (last updated January 1, 2025)', url: 'https://www.workwave.com/general-terms-and-conditions', checked: '2026-11-29' },
@@ -164,19 +185,20 @@ export default function PestPacPricingPage() {
             PestPac pricing (2026): <span className="text-orange-400">packages, terms &amp; costs</span>
           </h1>
           <p className="mt-5 max-w-[660px] text-[17px] leading-[1.6] text-slate-300 md:text-[19px]">
-            How PestPac by WorkWave charges, what its three packages include, and what the WorkWave contract
-            commits you to, from its own pages on November 29, 2026. PestPac publishes no prices, so we show none.
+            How PestPac by WorkWave charges, what its four packages include, and what the WorkWave contract
+            commits you to, from its own pages (pricing page rechecked December 10, 2026). PestPac publishes no
+            prices, so we show none.
           </p>
         </div>
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
-            PestPac does not publish prices. Its pricing page lists three packages,{' '}
-            <strong>Small Business</strong>, <strong>Professional</strong> and <strong>Enterprise</strong>, and
-            asks you to speak with a consultant. It says price depends on the size and needs of your business,
-            including <strong>the number of users and the features you need</strong>. WorkWave&rsquo;s Master
+            PestPac does not publish prices. Its pricing page lists four packages, <strong>Essential</strong>,{' '}
+            <strong>Pro</strong>, <strong>Premium</strong> and <strong>Platinum</strong>, and says each is priced{' '}
+            <strong>per user, per year, with a five-user minimum</strong>. Your price depends on the package,
+            your number of users and any add-ons or usage tiers, and a consultant gives you a quote. WorkWave&rsquo;s Master
             Services Agreement defaults to a 12-month first term, renews automatically unless you give 30
             days&rsquo; notice, limits renewal increases to 5% unless it gives 60 days&rsquo; notice of a different
             price, and makes fees non-refundable with no mid-term reductions.
@@ -186,8 +208,8 @@ export default function PestPacPricingPage() {
         <section className="mt-12">
           <h2 className={H2}>What each PestPac package includes</h2>
           <p className={SUB}>
-            From PestPac&rsquo;s pricing page on November 29, 2026. No package shows a price, a billing period or a
-            currency.
+            From PestPac&rsquo;s pricing page on December 10, 2026. Every package is priced per user, per year,
+            with a five-user minimum; no package shows a price.
           </p>
           <div className={TABLE_WRAP}>
             <table className="w-full min-w-[520px] border-collapse text-left">
@@ -341,14 +363,14 @@ export default function PestPacPricingPage() {
           <h2>Pros and cons of PestPac&rsquo;s pricing</h2>
           <p><strong>Pros</strong></p>
           <ul>
-            <li>Three named packages with published feature lists, so you can see what each tier adds.</li>
+            <li>Four named packages with published feature lists and add-ons, so you can see what each tier adds.</li>
             <li>Renewal increases are limited to 5% unless WorkWave gives 60 days&rsquo; notice of a different price.</li>
             <li>Users added mid-term are charged at your existing pricing, prorated.</li>
             <li>Payment processing built in, with one flat card rate.</li>
           </ul>
           <p><strong>Cons</strong></p>
           <ul>
-            <li>No published prices, billing basis or free trial on the pages we checked.</li>
+            <li>No published per-user rate or free trial on the pages we checked, and a five-user minimum on every package.</li>
             <li>Fees are non-refundable, quantities cannot drop mid-term, and decreasing services brings early termination fees.</li>
             <li>Automatic renewals, with notice that only counts once WorkWave acknowledges it.</li>
             <li>Setup, training, data backups on exit and card processing rates are not published.</li>
@@ -367,7 +389,7 @@ export default function PestPacPricingPage() {
 
         <div className="mx-auto max-w-[820px]">
           <CalloutBox tone="verdict" title="Bottom line on PestPac pricing">
-            PestPac is quote-only, with three packages and a price set by users and features. It is aimed at
+            PestPac is quote-only, with four packages priced per user, per year, with a five-user minimum. It is aimed at
             growing and multi-location pest control companies. Expect a 12-month default term that renews
             automatically, fees in advance that cannot be reduced mid-term, and setup and card processing priced
             separately, and get the usage basis and every fee in writing.

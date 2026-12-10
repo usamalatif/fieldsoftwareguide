@@ -67,13 +67,13 @@ const crumbs = [
 
 const rows: { feature: string; st: string; pp: string }[] = [
   { feature: 'Price', st: 'Not published: Core, Demand AI, Field AI and MAX each say “Get Pricing”', pp: 'Not published: the pricing page asks you to speak with a consultant' },
-  { feature: 'Packages', st: 'Four packages built on Core, plus Pro products sold on top', pp: 'Small Business, Professional and Enterprise, each with its own feature list' },
+  { feature: 'Packages', st: 'Four packages built on Core, plus Pro products sold on top', pp: 'Essential, Pro, Premium and Platinum, each per user per year with a five-user minimum and its own feature list' },
   { feature: 'What the price is based on', st: 'Package features; contracts “generally based on the number of users” (10-K)', pp: 'Size and needs of the business, including users and features; the MSA lets the Order Form count users, office locations, technicians or devices' },
   { feature: 'Who it is built for', st: 'Residential and commercial trades; its pest page is aimed at established multi-truck and multi-branch operations', pp: 'Residential and commercial pest control businesses with growing teams, including multi-location companies and franchisors' },
-  { feature: 'Multiple branches', st: 'Pricing page targets contractors from four trucks in a single shop to thousands across multiple locations; package for this not stated in our sources', pp: 'Enterprise package, aimed at employees across branches and locations: multi-branch, Logbook and Auditor Reports, API integrations' },
+  { feature: 'Multiple branches', st: 'Pricing page targets contractors from four trucks in a single shop to thousands across multiple locations; package for this not stated in our sources', pp: 'Premium is for growth and multi-branch companies and Platinum for enterprise and multi-brand companies; the API is an add-on from Pro' },
   { feature: 'Chemical records', st: 'Product, amount, dilution and technician license number in the mobile app; limited rollout, needs the Purchasing module; no registration-number field listed', pp: 'EPA registration number, concentration and undiluted quantity for every chemical; EPA numbers fill in on the mobile app; package not stated' },
   { feature: 'State reports', st: 'Not documented', pp: 'Its FAQ names California Material, California Cal-Ag and Arizona TARF reports as built in' },
-  { feature: 'Routing', st: 'Dispatch page lists single-technician route optimization; Dispatch Pro sold as a Pro product', pp: 'Basic scheduling and routing on Small Business; smart scheduling and route optimization from Professional' },
+  { feature: 'Routing', st: 'Dispatch page lists single-technician route optimization; Dispatch Pro sold as a Pro product', pp: 'Scheduling in every package; Advanced Routing and Technician Tracker from Pro, Advanced Routing an add-on on Essential' },
   { feature: 'Free trial', st: 'No; personalized and interactive demos', pp: 'None on the pages we checked; demo instead. The MSA allows a trial only if an Order Form sets one' },
   { feature: 'First term', st: 'Set in the Order Form; the 10-K says new customers typically sign 12 to 36 months', pp: 'Set in the Order Form; 12 months if it says nothing' },
   { feature: 'Renewal and notice', st: 'Renews automatically unless cancelled in advance; without an Order Form, month to month with 30 days’ written notice', pp: 'Renews for the expiring term or 12 months, whichever is shorter; email cancel@workwave.com at least 30 days before the end, effective once acknowledged' },
@@ -86,7 +86,7 @@ const faqs = [
   {
     question: 'Is ServiceTitan or PestPac cheaper for a pest control company?',
     answer:
-      'We cannot say, because neither publishes prices. ServiceTitan shows “Get Pricing” on all four packages, and PestPac asks you to speak with a consultant about its Small Business, Professional and Enterprise packages. Ask both for a written quote for the same team, branches, features and term, with onboarding and payment processing included, and compare the total over the full term.',
+      'We cannot say, because neither publishes prices. ServiceTitan shows “Get Pricing” on all four packages, and PestPac asks you to speak with a consultant about its Essential, Pro, Premium and Platinum packages. Ask both for a written quote for the same team, branches, features and term, with onboarding and payment processing included, and compare the total over the full term.',
   },
   {
     question: 'How does each one price its software?',
@@ -96,7 +96,7 @@ const faqs = [
   {
     question: 'Which handles several pest control branches?',
     answer:
-      'PestPac names it: its Enterprise package is aimed at managing employees across branches and locations and lists multi-branch, Logbook and Auditor Reports and API integrations. ServiceTitan’s pricing page targets contractors from four trucks in one shop to thousands across multiple locations, and its pest page is aimed at multi-truck and multi-branch operations, but the sources we used do not say which package covers multiple locations.',
+      'PestPac names it: its Premium package is aimed at growth and multi-branch companies, Platinum at enterprise and multi-brand companies, and the API is an add-on from Pro. ServiceTitan’s pricing page targets contractors from four trucks in one shop to thousands across multiple locations, and its pest page is aimed at multi-truck and multi-branch operations, but the sources we used do not say which package covers multiple locations.',
   },
   {
     question: 'Which documents pesticide records and state reports?',
@@ -131,7 +131,7 @@ const sources = [
   { name: 'ServiceTitan chemical tracking overview (limited rollout, Purchasing module required)', url: 'https://help.servicetitan.com/v1/docs/chemical-tracking-overview', checked: '2026-11-07' },
   { name: 'ServiceTitan dispatch software (single-technician route optimization)', url: 'https://www.servicetitan.com/features/dispatch-software', checked: '2026-11-19' },
   { name: 'ServiceTitan Dispatch Pro (assignments by skill, location and performance)', url: 'https://www.servicetitan.com/features/pro/dispatch', checked: '2026-11-19' },
-  { name: 'PestPac pricing: Small Business, Professional and Enterprise packages', url: 'https://www.pestpac.com/pricing', checked: '2026-11-29' },
+  { name: 'PestPac pricing: Essential, Pro, Premium and Platinum packages (per user, per year, five-user minimum)', url: 'https://www.pestpac.com/pricing', checked: '2026-12-10' },
   { name: 'PestPac home page (pricing FAQ, audience, request a demo)', url: 'https://www.pestpac.com/', checked: '2026-11-29' },
   { name: 'PestPac chemical tracking (EPA numbers, California and Arizona reports)', url: 'https://www.pestpac.com/features/chemical-tracking-software', checked: '2026-11-30' },
   { name: 'PestPac accounting, billing and payments features (auto-pay, payment plans)', url: 'https://www.pestpac.com/features/accounting-software', checked: '2026-12-01' },
@@ -181,9 +181,9 @@ export default function ServiceTitanVsPestPacPage() {
             serves many trades with four packages (Core, Demand AI, Field AI and MAX); its 10-K says contracts
             are generally based on the number of users and new customers typically sign for 12 to 36 months,
             and its pest page is aimed at established multi-truck and multi-branch operations.{' '}
-            <strong>PestPac</strong> is built for pest control, with Small Business, Professional and
-            Enterprise packages priced on users and features. It documents EPA numbers on chemical records,
-            names California and Arizona reports, and puts multi-branch on Enterprise. WorkWave’s agreement
+            <strong>PestPac</strong> is built for pest control, with Essential, Pro, Premium and
+            Platinum packages priced on users and features. It documents EPA numbers on chemical records,
+            names California and Arizona reports, and aims Premium at multi-branch companies. WorkWave’s agreement
             defaults to 12 months with 30 days’ notice. Leaving ServiceTitan early costs all the remaining
             payments.
           </p>
@@ -230,8 +230,9 @@ export default function ServiceTitanVsPestPacPage() {
             accounts should ask which package applies.
           </p>
           <p>
-            PestPac’s pricing page lists <strong>Small Business</strong>, <strong>Professional</strong> and{' '}
-            <strong>Enterprise</strong> with no prices, and its home page says price depends on the size and
+            PestPac’s pricing page lists <strong>Essential</strong>, <strong>Pro</strong>,{' '}
+            <strong>Premium</strong> and <strong>Platinum</strong> with no prices and says each is priced per
+            user, per year, with a five-user minimum, and its home page says price depends on the size and
             needs of your business, including the number of users and the features you need. WorkWave’s Master
             Services Agreement (Rev Date 1/1/2025) leaves the billing unit to your Order Form: concurrent users,
             named users, office locations, technicians or devices. You can add users mid-term at your existing
@@ -258,15 +259,15 @@ export default function ServiceTitanVsPestPacPage() {
             guide compares what each vendor documents.
           </p>
           <p>
-            <strong>Pest workflows by package.</strong> PestPac lists termite inspection and a customer portal
-            on Small Business, and adds IPM and multi-unit support, digital forms, lead management and marketing
-            automation on Professional. ServiceTitan’s pest page is aimed at established multi-truck and
+            <strong>Pest workflows by package.</strong> PestPac puts termite inspection and a customer portal
+            in the core platform of every package, adds Commercial Management for multi-unit buildings and
+            Custom Forms Manager on Pro, and adds Sales Center for leads and Communication Center on Premium. ServiceTitan’s pest page is aimed at established multi-truck and
             multi-branch operations; our sources do not list its pest features by package.
           </p>
           <p>
-            <strong>Routing.</strong> PestPac puts basic scheduling and routing on Small Business and smart
-            scheduling with route optimization on Professional, and WorkWave’s pest page also lists GPS vehicle
-            tracking without naming a package. ServiceTitan’s dispatch page lists single-technician route
+            <strong>Routing.</strong> PestPac includes scheduling in every package, and Advanced Routing
+            and Technician Tracker (live vehicle locations) from Pro, with Advanced Routing an add-on on
+            Essential. ServiceTitan’s dispatch page lists single-technician route
             optimization, and Dispatch Pro, a Pro product, recommends assignments by skill, location and
             performance.
           </p>
@@ -280,8 +281,8 @@ export default function ServiceTitanVsPestPacPage() {
 
           <h2 id="branches">Running several branches</h2>
           <p>
-            PestPac is explicit: its Enterprise package is aimed at managing employees across branches and
-            locations and lists multi-branch, Logbook and Auditor Reports and API integrations, and its home page
+            PestPac is explicit: its Premium package is aimed at growth and multi-branch companies, Platinum at
+            enterprise and multi-brand companies, and the API is an add-on from Pro, and its home page
             names multi-location companies and franchisors among the businesses it is built for. Because WorkWave’s agreement can
             count office locations, a new branch may change the price directly. ServiceTitan’s pricing page
             targets contractors “with four trucks in a single shop, to thousands across multiple locations”, but
@@ -324,7 +325,7 @@ export default function ServiceTitanVsPestPacPage() {
           <p>
             ServiceTitan’s help center lists QuickBooks Online and Desktop, Sage Intacct and Xero as available
             to all customers. WorkWave’s pest page lists QuickBooks without saying Online or Desktop, and PestPac
-            lists advanced accounting with general ledger export on Professional; see our{' '}
+            includes accounting in the core platform of every package; see our{' '}
             <Link href="/quickbooks" className={A}>QuickBooks guide</Link>. At exit, ServiceTitan exports your
             data on request, fees may apply, and it need not keep the data more than 60 days after termination.
             WorkWave provides a backup on request within 30 days after termination at its then-current fee.
@@ -334,7 +335,7 @@ export default function ServiceTitanVsPestPacPage() {
           <h2 id="which-to-choose">Which should you choose?</h2>
           <ul>
             <li><strong>Pest control company that files California or Arizona reports:</strong> PestPac names those reports; ServiceTitan documents none.</li>
-            <li><strong>Pest company with several branches or franchise locations:</strong> PestPac Enterprise names multi-branch; ask ServiceTitan which package covers your locations, and get both quotes for the same branch count.</li>
+            <li><strong>Pest company with several branches or franchise locations:</strong> PestPac aims Premium at multi-branch companies; ask ServiceTitan which package covers your locations, and get both quotes for the same branch count.</li>
             <li><strong>Company running pest work alongside other trades:</strong> ServiceTitan covers many trades in one system; PestPac is built for pest control.</li>
             <li><strong>Want the shortest default commitment:</strong> PestPac’s agreement defaults to 12 months if the Order Form is silent; ServiceTitan’s typical range is 12 to 36 months. Get the term in writing from both.</li>
             <li><strong>Want published prices and a trial:</strong> see <Link href="/compare/servicetitan-alternatives" className={A}>ServiceTitan alternatives</Link>, <Link href="/compare/pestpac-alternatives" className={A}>PestPac alternatives</Link>, <Link href="/compare/gorilladesk-vs-pestpac" className={A}>GorillaDesk vs PestPac</Link> or <Link href="/compare/jobber-vs-pestpac" className={A}>Jobber vs PestPac</Link>.</li>
@@ -355,8 +356,8 @@ export default function ServiceTitanVsPestPacPage() {
         <div className="mx-auto max-w-[820px]">
           <CalloutBox tone="verdict" title="Bottom line: ServiceTitan vs PestPac">
             Both are quote only, with no published price or free trial. PestPac is the pest specialist: it
-            documents EPA numbers on chemical records, names California and Arizona reports, and puts
-            multi-branch on Enterprise, under a WorkWave agreement that defaults to 12 months with 30 days’
+            documents EPA numbers on chemical records, names California and Arizona reports, and aims
+            Premium at multi-branch companies, under a WorkWave agreement that defaults to 12 months with 30 days’
             notice. ServiceTitan serves many trades, prices generally by users, typically signs new customers for
             12 to 36 months and charges all remaining payments if you leave early. Get written quotes for the
             same team and branches, and diary each renewal notice date. Our{' '}

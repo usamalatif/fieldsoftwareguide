@@ -70,7 +70,7 @@ const tools: Tool[] = [
     epa: 'Every chemical carries its EPA registration number; auto-fills in the mobile app',
     weather: 'Not documented',
     reports: 'California Material, California Cal-Ag and Arizona TARF reports built in; other state exports mentioned without naming states',
-    plan: 'Package not stated (Small Business, Professional, Enterprise); quote only',
+    plan: 'Package not stated (Essential, Pro, Premium, Platinum); quote only',
   },
   {
     name: 'GorillaDesk',
@@ -177,11 +177,21 @@ const faqs = [
     answer:
       'PestPac auto-fills EPA numbers when technicians log materials in its mobile app, GorillaDesk syncs service templates to its app for recording in the field, and ServiceTitan logs chemicals in its mobile app. QuoteIQ queues saves on the device when offline. Jobber is the exception: its help center says chemical tracking is entered on jobber.com, not the mobile app.',
   },
+  {
+    question: 'Which apps track pesticide usage for pest control companies?',
+    answer:
+      'Among the tools we checked, PestPac, GorillaDesk, QuoteIQ and Jobber document chemical records with EPA registration numbers, and a FieldRoutes blog post says technicians document chemical usage in its mobile app. PestPac and GorillaDesk are built mainly for pest control, and PestPac is the only one that names built-in state reports. Service Autopilot, ServiceTitan and FieldPulse track chemicals with fewer documented fields.',
+  },
+  {
+    question: 'Can I export pesticide records for an inspector?',
+    answer:
+      'Some tools document it. PestPac names built-in California Material, California Cal-Ag and Arizona TARF reports, QuoteIQ exports a PDF for inspectors and a 40-column CSV, and GorillaDesk says it can generate pesticide usage logs for states that require them, without naming states. Ask your state’s pesticide agency which format it accepts before you rely on any export.',
+  },
 ]
 
 const sources = [
   { name: 'PestPac chemical tracking (EPA numbers, rates, California and Arizona reports)', url: 'https://www.pestpac.com/features/chemical-tracking-software', checked: '2026-11-30' },
-  { name: 'PestPac pricing (packages, no prices)', url: 'https://www.pestpac.com/pricing', checked: '2026-11-29' },
+  { name: 'PestPac pricing (Essential, Pro, Premium and Platinum packages, no prices)', url: 'https://www.pestpac.com/pricing', checked: '2026-12-10' },
   { name: 'GorillaDesk chemical tracking (EPA numbers, targets, areas, state logs)', url: 'https://gorilladesk.com/features/chemical-tracking-software/', checked: '2026-11-30' },
   { name: 'GorillaDesk Material Usage add-on', url: 'https://gorilladesk.com/academy/gorilladesk-training/add-ons/material-usage/', checked: '2026-11-23' },
   { name: 'GorillaDesk mosquito control software', url: 'https://gorilladesk.com/industries/mosquito-control-software/', checked: '2026-11-23' },
@@ -320,7 +330,7 @@ export default function PesticideApplicationRecordSoftwarePage() {
             it says it helps keep every technician within labeled rates. Its FAQ names California Material
             Reports, California Cal-Ag reports and Arizona TARF reports as built in and mentions other
             state-specific exports without naming states. The page does not mention weather or applicator
-            licenses, or say which of the Small Business, Professional and Enterprise packages includes
+            licenses, or say which of the Essential, Pro, Premium and Platinum packages includes
             chemical tracking. See <Link href="/pricing/pestpac" className={A}>PestPac pricing</Link>.
           </p>
 

@@ -110,6 +110,16 @@ const faqs = [
     answer:
       'None of the ServiceTrade pages we checked mention a free trial. They offer a demo and a pricing request instead.',
   },
+  {
+    question: 'What is the difference between ServiceTrade Select, Premium and Enterprise?',
+    answer:
+      'Each suite includes everything in the one below. Select covers the core: unlimited office users, the technician app, dispatch and scheduling, equipment history, online quotes and a QuickBooks integration. Premium adds AI features, project management, advanced quoting and invoicing and a customer portal, and for fire protection, digital inspection and compliance workflows. Enterprise adds multi-brand and multi-region operations, a tech capacity planner and inventory management. The pricing page lists no separate add-ons.',
+  },
+  {
+    question: 'Does ServiceTrade charge extra for accounting integrations or card payments?',
+    answer:
+      'Select includes a QuickBooks integration, and the integrations page also lists Sage, NetSuite, Acumatica, Viewpoint Vista, Trimble Spectrum, Foundation and Microsoft Dynamics 365, but says additional setup, subscription, implementation or third-party fees may apply. Tap to Pay in the technician app came at no additional cost when ServiceTrade announced it on July 21, 2026, but card processing rates are not published.',
+  },
 ]
 
 const sources = [
@@ -157,7 +167,7 @@ export default function ServiceTradePricingPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             ServiceTrade does not publish prices. Its three suites, <strong>Select</strong>,{' '}
             <strong>Premium</strong> and <strong>Enterprise</strong>, each sit behind &ldquo;Request

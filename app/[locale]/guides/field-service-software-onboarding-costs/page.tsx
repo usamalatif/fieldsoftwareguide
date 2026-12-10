@@ -95,7 +95,7 @@ const tools: Tool[] = [
   {
     name: 'PestPac',
     href: '/pricing/pestpac',
-    subscription: 'No prices; Small Business, Professional and Enterprise packages built with a consultant',
+    subscription: 'No prices; Essential, Pro, Premium and Platinum packages built with a consultant',
     setup: 'Quote only: one-time initial fees set in the Order Form and billed at signing with the first month',
     onboarding: 'Quote only: Professional Services, including training, set in the Order Form; remote unless it says otherwise; travel costs where the Order Form specifies',
     migration: 'Not published; ask for it on the Order Form',
