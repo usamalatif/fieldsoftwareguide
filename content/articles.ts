@@ -75,7 +75,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/jobber-vs-kickserv': { firstPublished: '2026-11-25', contentUpdated: '2026-11-25' },
   '/compare/housecall-pro-vs-kickserv': { firstPublished: '2026-11-25', contentUpdated: '2026-11-25' },
   '/pricing/tradify': { firstPublished: '2026-11-25', contentUpdated: '2026-12-02' },
-  '/pricing/fergus': { firstPublished: '2026-11-25', contentUpdated: '2026-12-10' }, // Phase 3 PR: set to the merge day (this and the 13 other contentUpdated values dated 2026-12-10 by that PR).
+  '/pricing/fergus': { firstPublished: '2026-11-25', contentUpdated: '2026-12-10' },
   '/pricing/gorilladesk': { firstPublished: '2026-11-25', contentUpdated: '2026-12-03' },
   '/pricing/servicetrade': { firstPublished: '2026-11-25', contentUpdated: '2026-12-10' },
   '/pricing/synchroteam': { firstPublished: '2026-11-28', contentUpdated: '2026-11-28' },
