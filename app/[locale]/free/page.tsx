@@ -21,7 +21,7 @@ import { ArticleJsonLd, BreadcrumbJsonLd, FAQJsonLd } from '@/components/JsonLd'
  * on trials could not be read, so current trial terms are unconfirmed. Commusoft's plans page
  * advertises a free trial without stating signup, length or eligibility.
  * 2026-12-07: Workiz, Commusoft, Zoho FSM, ServiceM8, Odoo, Connecteam, Fieldwire, MaintainX and Square
- * rechecked once each (all unchanged; Connecteam now shows a 14-day trial); Joist removed (site rule).
+ * rechecked once each (all unchanged; Connecteam now shows a 14-day trial); one excluded vendor removed (site rule).
  * 2026-11-19: all rows rechecked; added Zoho FSM and ServiceM8 free plans (the "only Odoo"
  * claim no longer holds), FieldPulse now says it has no free trial, added adjacent free tools
  * (Fieldwire, MaintainX, Square Appointments). Held until after the Dec 9 GSC review.
@@ -115,7 +115,7 @@ export default function FreePage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             Free field service software does exist in 2026, but every free plan has a cap.{' '}
             <strong>Zoho FSM</strong> is free for up to 20 users and 30 appointments a month, with

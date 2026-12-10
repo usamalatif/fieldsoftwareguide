@@ -24,7 +24,7 @@ export const metadata = buildMetadata({
     'The best field service management software for small businesses in 2026: verified entry pricing from $29 per month, what small teams need, and what to skip.',
   slug: 'for-small-business',
   type: 'article',
-  modifiedTime: '2026-10-24',
+  modifiedTime: '2026-12-10',
   // 54-char keyword title; template suffix would exceed Bing's 70-char limit.
   brandSuffix: false,
 })
@@ -80,8 +80,7 @@ export default function ForSmallBusinessPage() {
         description="The best field service management software for small businesses, with verified entry pricing, five-user pricing, and what small teams actually need."
         slug="for-small-business"
         datePublished="2026-07-16"
-        // Set to the actual merge day, matching /for-small-business in lib/routes.ts.
-        dateModified="2026-12-07"
+        dateModified="2026-12-10"
         authorName="Usama Latif"
       />
       <BreadcrumbJsonLd items={crumbs} />
@@ -101,7 +100,7 @@ export default function ForSmallBusinessPage() {
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="October 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
             The best field service management software for small businesses in 2026 is{' '}
             <strong>Jobber</strong> (from $29/month billed annually; $49 month-to-month) or{' '}
