@@ -5,6 +5,7 @@ import { getIndustryData, getAllIndustrySlugs, getPublishedIndustries, isPricePu
 import { getProvider } from '@/lib/providers'
 import { rentalPlatforms, rentalPlatformsChecked, type RentalPlatformRow } from '@/content/industries/equipment-rental'
 import { oilfieldTools, oilfieldToolsChecked, type OilfieldToolRow } from '@/content/industries/oil-gas'
+import { hvacTeamCosts, type HvacTeamCostRow } from '@/content/industries/hvac'
 import { Breadcrumb } from '@/components/Breadcrumb'
 import { IndustryHero } from '@/components/IndustryHero'
 import { AnswerBlock } from '@/components/AnswerBlock'
@@ -216,6 +217,7 @@ export default async function IndustryPage({ params }: { params: Promise<Params>
               </p>
             ))}
             {sec.id === 'oilfield-specific-software' && <OilfieldToolsTable />}
+            {sec.id === 'hvac-small-business' && <HvacTeamCostTable />}
           </section>
         ))}
 
@@ -423,6 +425,63 @@ function OilfieldToolsTable() {
         Checked {oilfieldToolsChecked} against the vendor pages listed in the sources. Features vary
         by subscription, so confirm what your plan includes and which systems your operator
         customers require.
+      </p>
+    </div>
+  )
+}
+
+function HvacTeamCostTable() {
+  const cols: { key: keyof Omit<HvacTeamCostRow, 'team'>; label: string }[] = [
+    { key: 'jobber', label: 'Jobber' },
+    { key: 'housecallPro', label: 'Housecall Pro' },
+    { key: 'note', label: 'What changes' },
+  ]
+  return (
+    <div className="mt-6">
+      <h3 className="text-[19px] font-bold text-slate-900 dark:text-white">
+        Small HVAC software cost by team size
+      </h3>
+
+      {/* Desktop table */}
+      <div className="mt-4 hidden overflow-x-auto rounded-xl border border-slate-200 lg:block dark:border-slate-800">
+        <table className="w-full border-collapse text-left text-[13.5px] leading-[1.5]">
+          <thead className="bg-slate-900 text-white">
+            <tr>
+              <th scope="col" className="p-3">Team size</th>
+              {cols.map((c) => <th key={c.key} scope="col" className="p-3">{c.label}</th>)}
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-slate-200 text-slate-700 dark:divide-slate-800 dark:text-slate-300">
+            {hvacTeamCosts.map((r) => (
+              <tr key={r.team} className="align-top">
+                <th scope="row" className="p-3 font-semibold text-slate-900 dark:text-white">{r.team}</th>
+                {cols.map((c) => <td key={c.key} className="p-3">{r[c.key]}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      {/* Mobile cards */}
+      <div className="mt-4 space-y-3.5 lg:hidden">
+        {hvacTeamCosts.map((r) => (
+          <article key={r.team} className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+            <h4 className="text-[17px] font-bold text-slate-900 dark:text-white">{r.team}</h4>
+            <dl className="mt-2 space-y-2 text-[14px] leading-[1.55]">
+              {cols.map((c) => (
+                <div key={c.key}>
+                  <dt className="text-[12px] font-bold uppercase tracking-[0.06em] text-slate-400">{c.label}</dt>
+                  <dd className="text-slate-700 dark:text-slate-300">{r[c.key]}</dd>
+                </div>
+              ))}
+            </dl>
+          </article>
+        ))}
+      </div>
+
+      <p className="mt-3 text-[13.5px] leading-[1.7] text-slate-500 dark:text-slate-400">
+        USD per month, billed annually, from each vendor’s main pricing page (sources below). Prices
+        exclude tax and add-ons. Confirm the total for your exact user count before you sign.
       </p>
     </div>
   )
