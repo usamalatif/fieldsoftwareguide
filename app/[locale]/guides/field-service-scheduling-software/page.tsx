@@ -21,7 +21,7 @@ import { articleDates } from '@/content/articles'
  * software pricing 42. HVAC-specific dispatch stays on /guides/hvac-dispatch-software and routing
  * detail on /guides/route-optimization-software; free tools on /free.
  *
- * 2026-12-10: added a "service scheduler software" section and three FAQs for the service
+ * 2026-12-11: added a "service scheduler software" section and three FAQs for the service
  * scheduling queries this page already shows for in GSC (2026-11-10 to 2026-12-07, site level):
  * service scheduler software 51 impressions at 25.6; service planning software 23 at 25.0; service
  * scheduling software 103 at 51.3; technician scheduling software 12 at 30.7; service call
