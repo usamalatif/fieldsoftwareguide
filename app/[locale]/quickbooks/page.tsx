@@ -33,7 +33,7 @@ export const metadata = buildMetadata({
     'Which FSM tools sync with QuickBooks Online and Desktop, verified July 2026: Jobber, Housecall Pro, ServiceTitan, Workiz, FieldPulse, and Commusoft.',
   slug: 'quickbooks',
   type: 'article',
-  modifiedTime: '2026-12-07', // set to the merge day (held until after the Dec 9 GSC review)
+  modifiedTime: '2026-12-10',
   // 61-char keyword title; the template suffix would push it past Bing's 70-char limit.
   brandSuffix: false,
 })
@@ -104,7 +104,7 @@ export default function QuickBooksPage() {
         description="Which FSM tools sync with QuickBooks Online and Desktop, verified July 2026, including the minimum plan each vendor requires for the sync."
         slug="quickbooks"
         datePublished="2026-07-16"
-        dateModified="2026-12-07"
+        dateModified="2026-12-10"
         authorName="Usama Latif"
       />
       <BreadcrumbJsonLd items={crumbs} />
