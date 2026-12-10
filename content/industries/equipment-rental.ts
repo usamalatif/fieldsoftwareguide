@@ -222,7 +222,6 @@ export const equipmentRental: Industry = {
     },
   ],
 
-  // Oil/Rental PR: set to the merge day.
   lastUpdated: '2026-12-10',
   dataVerified: true,
   sources: [
