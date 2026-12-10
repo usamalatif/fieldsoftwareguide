@@ -45,7 +45,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/pricing/fieldpulse': { firstPublished: '2026-11-24', contentUpdated: '2026-11-24' },
   '/pricing/fieldedge': { firstPublished: '2026-11-24', contentUpdated: '2026-11-30' },
   '/pricing/service-fusion': { firstPublished: '2026-11-24', contentUpdated: '2026-12-02' },
-  '/guides/field-service-scheduling-software': { firstPublished: '2026-11-24', contentUpdated: '2026-12-05' },
+  '/guides/field-service-scheduling-software': { firstPublished: '2026-11-24', contentUpdated: '2026-12-11' },
   '/guides/route-optimization-software': { firstPublished: '2026-11-24', contentUpdated: '2026-11-24' },
   '/guides/offline-field-service-app': { firstPublished: '2026-11-24', contentUpdated: '2026-11-24' },
   '/guides/ai-answering-service-for-contractors': { firstPublished: '2026-11-24', contentUpdated: '2026-11-24' },

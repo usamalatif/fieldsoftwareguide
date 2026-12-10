@@ -21,6 +21,13 @@ import { articleDates } from '@/content/articles'
  * software pricing 42. HVAC-specific dispatch stays on /guides/hvac-dispatch-software and routing
  * detail on /guides/route-optimization-software; free tools on /free.
  *
+ * 2026-12-11: added a "service scheduler software" section and three FAQs for the service
+ * scheduling queries this page already shows for in GSC (2026-11-10 to 2026-12-07, site level):
+ * service scheduler software 51 impressions at 25.6; service planning software 23 at 25.0; service
+ * scheduling software 103 at 51.3; technician scheduling software 12 at 30.7; service call
+ * scheduling software 10 at 28.5; field service scheduling software quickbooks 21 at 78.5.
+ * New text reuses facts already on this page and on /quickbooks; nothing new was fetched.
+ *
  * Sources: each vendor's own pricing pages, feature pages and help centers (dates in `sources`).
  * Jobber and Housecall Pro marketing sites are not refetched; their facts reuse the site's verified
  * pages plus help.housecallpro.com articles read 2026-11-24. "Plan not stated" is used where the
@@ -33,7 +40,7 @@ const { firstPublished, contentUpdated } = articleDates[PATH]
 
 const TITLE = 'Field Service Scheduling and Dispatch Software (2026): 10 Tools'
 const DESCRIPTION =
-  'Compare field service scheduling and dispatch software by plan: dispatch boards, online booking, recurring jobs, on-my-way texts and technician GPS.'
+  'Compare field service and service scheduler software by plan: dispatch boards, online booking, recurring jobs, on-my-way texts and technician GPS.'
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -169,6 +176,11 @@ const faqs = [
       'It is the calendar and dispatch board of a field service management tool. It assigns jobs to technicians, moves them when plans change, books customers online, repeats recurring visits, texts customers when a tech is on the way, and shows where your team is.',
   },
   {
+    question: 'What is service scheduler software?',
+    answer:
+      'Service scheduler software is another name for the same tools: software a service business uses to book service calls, assign each one to a technician and plan recurring visits. In field service it usually comes inside a field service management tool, so the booked job also holds the customer details, notes and the record you invoice from.',
+  },
+  {
     question: 'What is dispatch software, and is it different from scheduling software?',
     answer:
       'Dispatch software is the part of scheduling software that assigns each job to a technician and moves jobs when the day changes, usually on a drag-and-drop board or map. In field service tools the two are one feature set. Some vendors put more dispatch tools on higher plans: FieldEdge has Advanced Dispatching on Premier and Elite, Kickserv adds dispatch mapping on Run and Scale, and Service Fusion sells batch assign as an add-on.',
@@ -192,6 +204,16 @@ const faqs = [
     question: 'Which tools send on-my-way texts?',
     answer:
       'ServiceM8 sends an automatic on-my-way SMS with an ETA on every plan. Housecall Pro sends a text when the tech taps On my way, Workiz sends On My Way texts with live location, ServiceTitan notifies the customer when the first technician is dispatched, and FieldEdge advertises automated ETA notifications by text, call or email.',
+  },
+  {
+    question: 'What is the best technician scheduling software?',
+    answer:
+      'It depends on team size. For one person, ServiceM8’s $0 plan (one user, 30 jobs a month) includes scheduling, online booking, on-my-way texts and staff GPS. For small crews, Jobber Connect ($99 a month billed annually) adds reminders and GPS tracking, and Housecall Pro Essentials ($149 billed annually for up to 5 users) adds phone-based GPS. For teams with dispatchers and arrival windows, ServiceTitan documents capacity planning and a Dispatch Pro add-on that recommends technicians by skill, location and performance; it is quote only.',
+  },
+  {
+    question: 'Which field service scheduling software works with QuickBooks?',
+    answer:
+      'ServiceM8’s free plan, Kickserv Start ($60 a month for up to 5 users) and Jobber from Connect ($99 a month billed annually) list QuickBooks Online sync. Housecall Pro lists QuickBooks Online and Desktop on Essentials ($149 a month billed annually), and Service Fusion lists both, with Desktop on Windows only, on every plan from $220 a month billed annually. ServiceTitan, Workiz and FieldPulse also sync with both but quote their pricing. Our QuickBooks guide has the details.',
   },
   {
     question: 'What is capacity planning in scheduling software?',
@@ -430,6 +452,40 @@ export default function FieldServiceSchedulingSoftwarePage() {
             availability and prior job location, automated reminders with confirmation links, and planned
             maintenance jobs generated when due. Its plans page lists real-time vehicle locations. Prices are
             not published.
+          </p>
+
+          <h2 id="service-scheduler">Service scheduler software for service calls and technicians</h2>
+          <p>
+            Many service businesses look for these tools as service scheduler software, service
+            scheduling software or technician scheduling software. They are the same products compared
+            above, and they do three jobs:
+          </p>
+          <ul>
+            <li>
+              <strong>Scheduling service calls.</strong> A phone call or online request becomes a job with a
+              time and a technician. ServiceM8, Jobber, Housecall Pro and Workiz list online booking on
+              every plan. ServiceTitan books calls in every package and sells 24/7 online booking as
+              Scheduling Pro.
+            </li>
+            <li>
+              <strong>Scheduling technicians.</strong> Seeing who is free and nearby, and reassigning
+              when a job runs long. ServiceM8&rsquo;s dispatch map shows staff proximity and availability,
+              Jobber Grow adds Find a Time suggestions, Workiz has Genius Scheduling on Pro and Ultimate,
+              and ServiceTitan Dispatch Pro and Commusoft suggest a technician by skills.
+            </li>
+            <li>
+              <strong>Service planning.</strong> Recurring maintenance visits planned months ahead.
+              ServiceTitan schedules recurring service events up to 12 months ahead by default,
+              FieldPulse keeps a rolling 12 months of visits for a recurring job with no end date, and
+              Commusoft generates planned maintenance jobs when they fall due.
+            </li>
+          </ul>
+          <p>
+            If you only take appointments at your own premises, a general booking app may be enough.
+            Field service scheduling software adds what happens after the booking: the technician, the
+            drive, the on-my-way text and the job record. If you invoice from QuickBooks, check which
+            plan syncs in our{' '}
+            <Link href="/quickbooks" className={A}>field service software for QuickBooks</Link> guide.
           </p>
 
           <h2 id="choose">How to choose</h2>
