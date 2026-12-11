@@ -17,6 +17,8 @@ import type { Industry } from '@/lib/industries'
  * 2026-12-10 near-page-1 PR (GSC 2026-11-10 to 12-07): "refrigeration service management" @13.2, "field service
  * management software refrigeration" @27.7, "smart commercial refrigeration fleet management" @25.8. metaTitle
  * added (H1 unchanged), description and two FAQs. No new vendor facts.
+ * 2026-12-11 (MERGE-DAY): fact fix only. The TRU leak repair exemption is now a final rule (Federal Register
+ * 2026-24939, published 2026-12-09); the page called it proposed. Title and FAQs unchanged.
  */
 export const refrigeration: Industry = {
   slug: 'refrigeration',
@@ -74,7 +76,7 @@ export const refrigeration: Industry = {
       heading: 'Refrigeration service software vs refrigerant tracking',
       paragraphs: [
         'Field service software runs the service side: dispatching a technician to a down cooler, recording the work, and invoicing. Refrigerant compliance is a separate job, and the rules depend on the refrigerant. For ozone-depleting refrigerants, EPA Section 608 leak repair rules apply to appliances with a full charge of 50 pounds or more. Owners and operators keep servicing records showing the date, type of service, and refrigerant added, and technicians must give the owner an invoice showing the amount added. For HFCs and HFC substitutes with a global warming potential above 53, EPA’s AIM Act Emissions Reduction and Reclamation rule has applied leak repair requirements since January 1, 2026 to appliances with a full charge of 15 pounds or more; residential and light commercial air conditioning and heat pumps are excluded. Under both programs the leak-rate threshold for commercial refrigeration is 20%. Commercial and industrial process refrigeration systems with a full charge of 1,500 pounds or more of those refrigerants must also install and use automatic leak detection: new systems within 30 days of installation (starting January 1, 2026), and existing systems installed on or after January 1, 2017 and before January 1, 2026 by January 1, 2027.',
-        'An FSM tool can capture much of the record on the work order and invoice through asset records and custom fields: refrigerant type, full charge, and the amount added on each visit. What none of the major FSM tools ships is a named EPA compliance module that calculates leak rates across a fleet. If you manage many covered systems, ask in the demo how refrigerant added per appliance is reported over 12 months, or run a [dedicated refrigerant tracking system](/guides/refrigerant-tracking-software) alongside the FSM tool. In 2026 EPA finalized changes to its HFC Technology Transitions rule and proposed exempting road and intermodal transport refrigeration units from HFC leak repair, so check the current requirements for your equipment; this is general information, not compliance advice. If your team also does heating and comfort cooling, see our [HVAC field service management software](/by-industry/hvac) guide.',
+        'An FSM tool can capture much of the record on the work order and invoice through asset records and custom fields: refrigerant type, full charge, and the amount added on each visit. What none of the major FSM tools ships is a named EPA compliance module that calculates leak rates across a fleet. If you manage many covered systems, ask in the demo how refrigerant added per appliance is reported over 12 months, or run a [dedicated refrigerant tracking system](/guides/refrigerant-tracking-software) alongside the FSM tool. In 2026 EPA finalized changes to its HFC Technology Transitions rule and, in a final rule published December 9, 2026, exempted road and intermodal container transport refrigeration units from HFC leak repair, so check the current requirements for your equipment; this is general information, not compliance advice. If your team also does heating and comfort cooling, see our [HVAC field service management software](/by-industry/hvac) guide.',
       ],
     },
   ],
@@ -130,7 +132,7 @@ export const refrigeration: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-10',
+  lastUpdated: '2026-12-11', // MERGE-DAY
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-07' },
