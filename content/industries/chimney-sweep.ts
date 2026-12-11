@@ -182,7 +182,7 @@ export const chimneySweep: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-11', // Scheduling sections PR: set to the merge day (tree-care, generator, air-duct-cleaning, chimney-sweep).
+  lastUpdated: '2026-12-11',
   dataVerified: true,
   sources: [
     { name: 'ServiceTitan chimney sweep software', url: 'https://www.servicetitan.com/industries/chimney-sweep-software', checked: '2026-11-23' },

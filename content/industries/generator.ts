@@ -181,7 +181,7 @@ export const generator: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-11', // Scheduling sections PR: set to the merge day (tree-care, generator, air-duct-cleaning, chimney-sweep).
+  lastUpdated: '2026-12-11',
   dataVerified: true,
   sources: [
     { name: 'Commusoft generator installation and maintenance software', url: 'https://www.commusoft.com/en-us/industries/generator-installation-and-maintenance-software/', checked: '2026-11-23' },

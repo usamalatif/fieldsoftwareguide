@@ -183,7 +183,7 @@ export const treeCare: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-11', // Scheduling sections PR: set to the merge day (tree-care, generator, air-duct-cleaning, chimney-sweep).
+  lastUpdated: '2026-12-11',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing (plans, quotes, routes, QuickBooks)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-21' },
