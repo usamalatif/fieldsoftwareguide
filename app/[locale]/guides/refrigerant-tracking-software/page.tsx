@@ -25,7 +25,7 @@ import { articleDates } from '@/content/articles'
  * 2026-11-17). Vendor facts: each vendor's own pages, checked 2026-11-17. Only FMHero and
  * Ref LeakLog publish prices; no third-party estimates. Nothing was tested hands-on.
  *
- * 2026-12-11 (MERGE-DAY): GSC (2026-11-10..12-07) showed 693 impressions at position 22, led by
+ * 2026-12-11: GSC (2026-11-10..12-07) showed 693 impressions at position 22, led by
  * "refrigerant compliance management software" (180 at 36.6) and "best software for refrigerant
  * log tracking and epa reporting" (39 at 4.0). Added "compliance" to title, description and H1,
  * a compliance management section built from the vendor facts already on the page, and three

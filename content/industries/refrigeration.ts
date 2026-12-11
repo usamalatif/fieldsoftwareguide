@@ -17,7 +17,7 @@ import type { Industry } from '@/lib/industries'
  * 2026-12-10 near-page-1 PR (GSC 2026-11-10 to 12-07): "refrigeration service management" @13.2, "field service
  * management software refrigeration" @27.7, "smart commercial refrigeration fleet management" @25.8. metaTitle
  * added (H1 unchanged), description and two FAQs. No new vendor facts.
- * 2026-12-11 (MERGE-DAY): fact fix only. The TRU leak repair exemption is now a final rule (Federal Register
+ * 2026-12-11: fact fix only. The TRU leak repair exemption is now a final rule (Federal Register
  * 2026-24939, published 2026-12-09); the page called it proposed. Title and FAQs unchanged.
  */
 export const refrigeration: Industry = {
@@ -132,7 +132,7 @@ export const refrigeration: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-11', // MERGE-DAY
+  lastUpdated: '2026-12-11',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-07' },
