@@ -17,6 +17,9 @@ import type { Industry } from '@/lib/industries'
  * five-user minimum. GenService Pro: $39 (2 users), $75 (5), $149 (10) a month, $10 per extra user;
  * young product. QuoteIQ generator page price conflicts with its pricing page, so its price is not used.
  * No vendor names remote monitoring integrations or permit tracking.
+ * 2026-12-11: added an install and maintenance scheduling section and FAQ from facts already on
+ * this page and the scheduling guide. GSC (2026-11-10 to 2026-12-07): field service management
+ * software generator installation scheduling 73 impressions at 61.2. Nothing new fetched.
  */
 export const generator: Industry = {
   slug: 'generator',
@@ -123,6 +126,14 @@ export const generator: Industry = {
         'Then set up a maintenance agreement and a test. Smart Service generates agreement visits ahead of time and sends renewal reminders, and Commusoft automates recurring maintenance through service contracts and puts load bank test results into handover packs. No tool we checked connects to generator remote monitoring, so alerts still reach you outside the software. Compare published plans in our [field service software pricing](/pricing) guide.',
       ],
     },
+    {
+      id: 'generator-scheduling',
+      heading: 'Generator installation and maintenance scheduling',
+      paragraphs: [
+        'Generator work runs on two schedules. An install takes several visits, from site survey to startup, and each unit then needs maintenance visits every year or six months. Commusoft manages multi-stage installs from site survey to final commissioning and automates recurring maintenance through service contracts, with SLA clocks for urgent calls. Smart Service keeps a multi-visit install as one job and generates maintenance agreement visits ahead of time with renewal reminders. GenService Pro uses service schedules that book the next visit automatically, from $39 a month for 2 users.',
+        'Among general tools with published prices, Housecall Pro includes drag-and-drop scheduling and dispatch on every plan and Recurring Service Plans on MAX ($299 a month billed annually), and Jobber repeats maintenance visits as recurring jobs and adds route optimization from Connect. In the demo, book a three-visit install and an emergency call during an outage, and check that the next maintenance visit appears on its own. For scheduling across trades, see our [field service scheduling software](/guides/field-service-scheduling-software) guide.',
+      ],
+    },
   ],
 
   mistakes: [
@@ -154,6 +165,11 @@ export const generator: Industry = {
         'Commusoft’s handover packs gather load bank test results, site photos and equipment spec sheets. Smart Service captures inspection and test results on custom forms stored with each unit.',
     },
     {
+      question: 'Which software schedules generator installs and maintenance visits?',
+      answer:
+        'Commusoft manages multi-stage installs from site survey to commissioning and automates recurring maintenance through service contracts (quote only). Smart Service keeps a multi-visit install as one job and generates agreement visits ahead of time, from $129 per user a month with a five-user minimum. GenService Pro books the next service visit automatically, from $39 a month for 2 users.',
+    },
+    {
       question: 'Does generator software connect to remote monitoring?',
       answer:
         'Not in any tool we checked. Commusoft, Smart Service, GenService Pro and the generalist tools do not name a remote monitoring integration on their pages.',
@@ -165,7 +181,7 @@ export const generator: Industry = {
     },
   ],
 
-  lastUpdated: '2026-11-24',
+  lastUpdated: '2026-12-11',
   dataVerified: true,
   sources: [
     { name: 'Commusoft generator installation and maintenance software', url: 'https://www.commusoft.com/en-us/industries/generator-installation-and-maintenance-software/', checked: '2026-11-23' },

@@ -17,6 +17,9 @@ import type { Industry } from '@/lib/industries'
  * verified). Service Fusion duct page: self-service web booking, photos, GPS fleet tracking add-on,
  * QuickBooks; $220/$339/$552 billed annually or $259/$399/$649 monthly, unlimited users. No vendor
  * offers a NADCA-format report or names a sanitizing upsell. Workiz promotion ignored.
+ * 2026-12-11: added a scheduling section and FAQ from facts already on this page and the
+ * scheduling guide. GSC (2026-11-10 to 2026-12-07): air duct cleaning scheduling software 29
+ * impressions at 40.5. Nothing new fetched.
  */
 export const airDuctCleaning: Industry = {
   slug: 'air-duct-cleaning',
@@ -124,6 +127,14 @@ export const airDuctCleaning: Industry = {
         'Then test the proof. QuoteIQ Cam keeps before and after photos on the job and texts the customer a link, and Vent & Duct Pro records before and after airflow readings and leaves a fire-risk report. No tool we checked produces a NADCA-format report or names a sanitizing upsell, so ask how you would add your own. Compare published plans in our [field service software pricing](/pricing) guide.',
       ],
     },
+    {
+      id: 'duct-scheduling',
+      heading: 'Air duct cleaning scheduling software: booking, routes and repeat cleanings',
+      paragraphs: [
+        'Scheduling for a duct cleaning business comes down to three things: letting customers book, sending the right team, and bringing each home back for the next cleaning. Service Fusion’s duct page offers self-service web booking, and Housecall Pro, Jobber and Workiz include online booking on every plan; QuoteIQ adds its InstaSchedule booking link on Elite. ServiceTitan’s duct page lists booking confirmations and reminders, a drag-and-drop dispatch board and a route map, and Workiz assigns teams by jobs, traffic and expertise.',
+        'For repeat cleanings, Vent & Duct Pro sells annual and semi-annual subscriptions, Workiz includes service plans on Ultimate, ServiceTitan offers memberships and service contracts, and Housecall Pro includes Recurring Service Plans and route optimization on MAX. In the demo, book a job online, move it to another tech and check that next year’s visit is already on the calendar. For scheduling across trades, see our [field service scheduling software](/guides/field-service-scheduling-software) guide.',
+      ],
+    },
   ],
 
   mistakes: [
@@ -155,6 +166,11 @@ export const airDuctCleaning: Industry = {
         'QuoteIQ Cam keeps before and after photos on the job and texts the customer a link, from the Beginner plan. Vent & Duct Pro records before and after photos and airflow readings on every plan.',
     },
     {
+      question: 'Which air duct cleaning software has online booking and scheduling?',
+      answer:
+        'Service Fusion’s duct page offers self-service web booking, Housecall Pro, Jobber and Workiz include online booking on every plan, and QuoteIQ adds InstaSchedule on Elite. ServiceTitan lists booking confirmations, reminders and a drag-and-drop dispatch board on its duct page, and Workiz assigns teams by jobs, traffic and expertise.',
+    },
+    {
       question: 'Is there duct cleaning software with NADCA reports?',
       answer:
         'Not that we found. QuoteIQ mentions NADCA only as the trade association, and no other tool we checked names a NADCA-format report. QuoteIQ and Vent & Duct Pro offer their own customer reports.',
@@ -166,7 +182,7 @@ export const airDuctCleaning: Industry = {
     },
   ],
 
-  lastUpdated: '2026-11-23',
+  lastUpdated: '2026-12-11',
   dataVerified: true,
   sources: [
     { name: 'ServiceTitan air duct cleaning software', url: 'https://www.servicetitan.com/industries/air-duct-cleaning-software', checked: '2026-11-23' },

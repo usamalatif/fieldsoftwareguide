@@ -18,6 +18,11 @@ import type { Industry } from '@/lib/industries'
  * sets on its pricing page). Multi-day jobs
  * not confirmed for any tree tool; ArboStar PHC and SingleOps tree inventory tier from snippets, not used.
  * Promotions (SingleOps, ArboStar struck-through prices) ignored.
+ * 2026-12-11: added a tree scheduling section and FAQ from facts already on this page. GSC
+ * (2026-11-10 to 2026-12-07): tree care scheduling software 101 impressions at 61.3; tree service
+ * scheduling software 50 at 65.7; tree care business crm and scheduling platform for field teams 48 at
+ * 57.6; arborist scheduling software 34 at 53.9; job scheduling software for tree care businesses 31
+ * at 57.1. Nothing new fetched.
  */
 export const treeCare: Industry = {
   slug: 'tree-care',
@@ -123,6 +128,14 @@ export const treeCare: Industry = {
         'Then check plant health care and equipment. ArborNote has a PHC module for proposals, equipment scheduling and billing, and multi-year maintenance plans on Enterprise. ArboStar includes fleet and equipment management on Enterprise. No tool we checked documents multi-day job scheduling on its own pages, so test a two-day removal in the demo. Compare published plans in our [field service software pricing](/pricing) guide.',
       ],
     },
+    {
+      id: 'tree-scheduling',
+      heading: 'Tree care scheduling software: crews, equipment and repeat visits',
+      paragraphs: [
+        'A tree job needs the right crew and the right equipment on the same day, and plant health care brings clients back on a cycle. ArborNote schedules crews and equipment to prevent double-booking, with a crew app at $75 per crew leader. SingleOps does not charge for crew users, adds map-based scheduling on Plus ($350 a month billed annually) and route optimization on Premier ($500). ArboStar includes fleet and equipment management on Enterprise.',
+        'Among general field service tools, Jobber includes online booking on every plan and route optimization from Connect, and Workiz includes recurring jobs and team location tracking on every plan, with multi-day jobs and equipment tracking on Ultimate. None of the three arborist tools documents multi-day job scheduling on its own pages, so test a two-day removal in the demo. If you sell from tree inventories, an arborist tool keeps the property map, the estimate and the schedule in one system; if most jobs are one-off removals and pruning, a general tool covers booking and scheduling at a lower published price. For scheduling across trades, see our [field service scheduling software](/guides/field-service-scheduling-software) guide.',
+      ],
+    },
   ],
 
   mistakes: [
@@ -159,13 +172,18 @@ export const treeCare: Industry = {
         'ArborNote schedules equipment to prevent double-booking, ArboStar includes fleet and equipment management on Enterprise. Workiz tracks equipment on Ultimate.',
     },
     {
+      question: 'What is the best scheduling software for a tree care business?',
+      answer:
+        'For crews and equipment, ArborNote schedules both to prevent double-booking ($240 a month for one user), SingleOps adds map-based scheduling on Plus ($350 a month billed annually) with free crew users, and ArboStar includes fleet and equipment management on Enterprise. For simple booking and scheduling at a lower price, Jobber starts at $29 a month billed annually, with route optimization from Connect.',
+    },
+    {
       question: 'Which tree care software works with QuickBooks?',
       answer:
         'ArboStar includes QuickBooks sync on US plans, ArborNote syncs with QuickBooks Online and Desktop, and SingleOps lists QuickBooks Online and Desktop. Jobber offers QuickBooks Online from Connect, and Housecall Pro lists Online and Desktop on Essentials.',
     },
   ],
 
-  lastUpdated: '2026-12-03',
+  lastUpdated: '2026-12-11',
   dataVerified: true,
   sources: [
     { name: 'Jobber pricing (plans, quotes, routes, QuickBooks)', url: 'https://www.getjobber.com/pricing/', checked: '2026-11-21' },
