@@ -16,6 +16,9 @@ import type { Industry } from '@/lib/industries'
  * 211-style workflow with a disclaimer that it makes no code compliance judgments, photos, branded
  * reports, offline, repeat reminders on Pro, QuickBooks (Team plan still "coming", not used). Zoho FSM
  * has a chimney page; its prices did not render, so not used. Workiz promotion ignored.
+ * 2026-12-11: added a busy-season scheduling section and FAQ from facts already on this page and
+ * the scheduling guide. GSC (2026-11-10 to 2026-12-07): chimney sweep scheduling software 13
+ * impressions at 33.2; software for scheduling chimney sweep technicians 8 at 53.6. Nothing new fetched.
  */
 export const chimneySweep: Industry = {
   slug: 'chimney-sweep',
@@ -124,6 +127,14 @@ export const chimneySweep: Industry = {
         'Then rebook before you leave. QuoteIQ suggests setting the job to repeat yearly so next fall’s sweep is already booked, ServiceTitan automates recurring services, and Workiz pitches maintenance work for slow months. If you clean dryer vents, QuoteIQ is the only tool here that mentions them on its chimney page. Compare published plans in our [field service software pricing](/pricing) guide.',
       ],
     },
+    {
+      id: 'chimney-scheduling',
+      heading: 'Chimney sweep scheduling software for the busy season',
+      paragraphs: [
+        'Most chimney work lands in fall and winter, so the schedule fills fast and every booked sweep can turn into a repair visit. QuoteIQ gives customers an InstaSchedule booking link and sets jobs to repeat yearly on every plan. Workiz includes online booking and recurring jobs on every plan and pitches team planning and maintenance work for slow months. ServiceTitan sends online booking notifications, dispatches techs and automates recurring services. Housecall Pro includes online booking from Basic and drag-and-drop scheduling on every plan.',
+        'SweepNspect is an inspection and reporting app with repeat reminders on Pro, not full scheduling and dispatch software, so pair it with a scheduling tool if you run more than one tech. In the demo, book a sweep online, turn the inspection into a repair quote and schedule the repair visit, then check that next year’s sweep is already booked. For scheduling across trades, see our [field service scheduling software](/guides/field-service-scheduling-software) guide.',
+      ],
+    },
   ],
 
   mistakes: [
@@ -160,13 +171,18 @@ export const chimneySweep: Industry = {
         'Yes. QuoteIQ lets you set a job to repeat yearly on every plan, ServiceTitan automates recurring services and service agreements, and SweepNspect includes repeat reminders on Pro.',
     },
     {
+      question: 'Which chimney sweep software handles scheduling and dispatch?',
+      answer:
+        'QuoteIQ offers an InstaSchedule booking link and yearly repeat jobs, Workiz includes online booking, recurring jobs and team planning, and ServiceTitan handles online booking notifications, dispatch and recurring services (quote only). Housecall Pro includes online booking and drag-and-drop scheduling from $59 a month billed annually. SweepNspect is an inspection app, not dispatch software.',
+    },
+    {
       question: 'Which chimney sweep software works with QuickBooks?',
       answer:
         'ServiceTitan integrates with QuickBooks Online, Workiz says it fully integrates with QuickBooks, and QuoteIQ includes QuickBooks Online on Pro and up. SweepNspect lists a QuickBooks integration, and Housecall Pro lists Online and Desktop on Essentials.',
     },
   ],
 
-  lastUpdated: '2026-11-23',
+  lastUpdated: '2026-12-11', // Scheduling sections PR: set to the merge day (tree-care, generator, air-duct-cleaning, chimney-sweep).
   dataVerified: true,
   sources: [
     { name: 'ServiceTitan chimney sweep software', url: 'https://www.servicetitan.com/industries/chimney-sweep-software', checked: '2026-11-23' },
