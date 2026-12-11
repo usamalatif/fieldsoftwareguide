@@ -24,15 +24,25 @@ import { articleDates } from '@/content/articles'
  * sheet, and Federal Register document 2026-10388 (proposed TRU exemption, not final as of
  * 2026-11-17). Vendor facts: each vendor's own pages, checked 2026-11-17. Only FMHero and
  * Ref LeakLog publish prices; no third-party estimates. Nothing was tested hands-on.
+ *
+ * 2026-12-11: GSC (2026-11-10..12-07) showed 693 impressions at position 22, led by
+ * "refrigerant compliance management software" (180 at 36.6) and "best software for refrigerant
+ * log tracking and epa reporting" (39 at 4.0). Added "compliance" to title, description and H1,
+ * a compliance management section built from the vendor facts already on the page, and three
+ * FAQs. EPA recheck: the TRU exemption is now final (Federal Register 2026-24939, published
+ * 2026-12-09, effective 30 days after publication; rail TRUs not exempt; it only adds
+ * 84.106(a)(3)(iii)). EPA's HFC regulatory actions page (updated 2026-12-09) lists no other 2026
+ * change to the leak repair program. eCFR redirected to a bot check, so it was not refetched.
+ * Vendor facts were not rechecked and keep their 2026-11-17 dates.
  */
 
 const PATH = '/guides/refrigerant-tracking-software'
 // firstPublished stays unset until the first production publish, then never changes.
 const { firstPublished, contentUpdated } = articleDates[PATH]
 
-const TITLE = 'Refrigerant Tracking Software (2026): 7 Tools Compared'
+const TITLE = 'Refrigerant Tracking and Compliance Software (2026): 7 Tools'
 const DESCRIPTION =
-  'Compare 7 refrigerant tracking and compliance tools on leak-rate math, cylinder tracking, EPA and CARB reports, mobile use and published pricing.'
+  'Compare 7 refrigerant tracking and compliance management tools on leak-rate math, refrigerant logs, EPA and CARB reporting, mobile use and pricing.'
 
 export const metadata = buildMetadata({
   title: TITLE,
@@ -40,7 +50,7 @@ export const metadata = buildMetadata({
   slug: 'guides/refrigerant-tracking-software',
   type: 'article',
   modifiedTime: contentUpdated,
-  // 54-char keyword title; the template suffix would push it past the 70-char limit.
+  // 61-char keyword title; the template suffix would push it past the 70-char limit.
   brandSuffix: false,
 })
 
@@ -171,6 +181,16 @@ const faqs = [
       'It records how much refrigerant each appliance holds, how much is added or removed at every service, and calculates the leak rate after each addition. Specialist tools then flag appliances above the EPA leak rate threshold, track repair deadlines and verification tests, and produce reports such as EPA Section 608 records or California CARB exports. Field service software runs dispatch and invoicing and usually only logs the amount added.',
   },
   {
+    question: 'What is refrigerant compliance management software?',
+    answer:
+      'It is software that keeps the records EPA and state refrigerant rules require and tracks the deadlines that follow from them: the full charge of each appliance, every addition and recovery, the leak rate after each addition, repair deadlines, verification tests and chronic-leaker reports. Fexa Trakref, Sphera, Accruent Sustain, MSA Parasense and ServiceChannel sell it by quote; FMHero and Ref LeakLog publish prices. The owner or operator stays responsible for compliance.',
+  },
+  {
+    question: 'What is the best software for refrigerant log tracking and EPA reporting?',
+    answer:
+      'It depends on the reports you file. Fexa Trakref exports EPA 608, CARB and GreenChill reports, MSA Parasense produces an EPA compliance report and CARB XML, and ServiceChannel names EPA, AIM Act and state reporting; none of the three publishes a price. For a small contractor, Ref LeakLog ($29/month for one user) produces PDF compliance reports and FMHero offers a free technician app, though FMHero does not name its report formats.',
+  },
+  {
     question: 'Which refrigerant systems need leak repair tracking in 2026?',
     answer:
       'Under EPA rules, appliances with 50 or more pounds of an ozone-depleting refrigerant (Section 608, 40 CFR 82.157), and since January 1, 2026, appliances with 15 or more pounds of an HFC or a substitute with a global warming potential above 53 (AIM Act, 40 CFR 84.106). Residential and light commercial air conditioning and heat pumps are excluded from the HFC rule. State rules, such as California’s Refrigerant Management Program, can add requirements.',
@@ -191,6 +211,11 @@ const faqs = [
       'Partly. ServiceTitan documents a custom Refrigerant Tracking form that logs pounds added, recovered, recycled or disposed of per equipment and job, and says the workflow does not guarantee compliance. BuildOps tracks refrigerant type, amount and activity by asset, and Commusoft logs refrigerant type and amount per asset. None of them documents an automatic leak rate calculation across appliances like the specialist tools here.',
   },
   {
+    question: 'Are transport refrigeration units exempt from the HFC leak repair rule?',
+    answer:
+      'Road and intermodal container transport refrigeration units are, under a final EPA rule published in the Federal Register on December 9, 2026 that takes effect 30 days after publication. The exemption applies whatever their charge size. Rail TRUs are not exempt, and the rule does not change any other leak repair requirement.',
+  },
+  {
     question: 'Is there free refrigerant tracking software?',
     answer:
       'FMHero’s technician mobile app is free, and its web and office users are free on paid plans. Ref LeakLog offers a 14-day free trial. The enterprise tools in this guide do not publish prices.',
@@ -209,7 +234,9 @@ const sources = [
   { name: 'EPA Section 608 leak repair requirements', url: 'https://www.epa.gov/section608/stationary-refrigeration-leak-repair-requirements', checked: '2026-11-17' },
   { name: 'EPA ER&R leak repair fact sheet (January 2026)', url: 'https://www.epa.gov/system/files/documents/2026-01/er-r-fact-sheet-leak-repair-2026-01-13_1.pdf', checked: '2026-11-17' },
   { name: 'EPA Technology Transitions final rule fact sheet (May 2026)', url: 'https://www.epa.gov/system/files/documents/2026-05/fact-sheet-san-12166-technology-transitions-frm.pdf', checked: '2026-11-17' },
-  { name: 'Federal Register 2026-10388: proposed TRU exemption from HFC leak repair (proposed rule)', url: 'https://www.federalregister.gov/documents/2026/05/26/2026-10388/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration', checked: '2026-11-17' },
+  { name: 'Federal Register 2026-24939: final rule exempting road and intermodal container TRUs from HFC leak repair (published 2026-12-09)', url: 'https://www.federalregister.gov/d/2026-24939', checked: '2026-12-11' },
+  { name: 'Federal Register 2026-10388: proposed TRU exemption (May 2026)', url: 'https://www.federalregister.gov/documents/2026/05/26/2026-10388/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration', checked: '2026-12-11' },
+  { name: 'EPA: regulatory actions managing HFC use and reuse (updated 2026-12-09)', url: 'https://www.epa.gov/hfcs/regulatory-actions-managing-hfc-use-and-reuse', checked: '2026-12-11' },
   { name: 'California Air Resources Board: Refrigerant Management Program', url: 'https://ww2.arb.ca.gov/our-work/programs/refrigerant-management-program', checked: '2026-11-17' },
   { name: 'Fexa Trakref product page', url: 'https://fexa.io/fexa-trakref/', checked: '2026-11-17' },
   { name: 'Fexa pricing and Trakref features', url: 'https://fexa.io/pricing/', checked: '2026-11-17' },
@@ -251,20 +278,20 @@ export default function RefrigerantTrackingSoftwarePage() {
         <div className="mx-auto max-w-[1100px] px-5 py-16 md:px-10 md:py-20">
           <Breadcrumb items={crumbs} />
           <h1 className="mt-4 max-w-[860px] text-[34px] font-extrabold leading-[1.08] tracking-[-0.03em] text-white md:text-[46px]">
-            Refrigerant tracking software: <span className="text-orange-400">7 tools compared for EPA leak rules</span>
+            Refrigerant tracking and compliance software: <span className="text-orange-400">7 tools compared for EPA leak rules</span>
           </h1>
           <p className="mt-5 max-w-[680px] text-[17px] leading-[1.6] text-slate-300 md:text-[19px]">
             Leak-rate math, cylinder tracking, EPA and CARB reports, mobile use and pricing for seven
-            dedicated refrigerant compliance tools, from each vendor’s own pages and the current EPA
-            regulations, checked November 2026.
+            dedicated refrigerant compliance tools, from each vendor’s own pages (checked November
+            2026) and the current EPA regulations (rechecked December 2026).
           </p>
         </div>
       </section>
 
       <div className="mx-auto max-w-[900px] px-5 py-14 md:px-10">
-        <AnswerBlock lastUpdated="November 2026">
+        <AnswerBlock lastUpdated="December 2026">
           <p>
-            Dedicated refrigerant tracking software calculates an appliance’s leak rate each time
+            Dedicated refrigerant tracking and compliance management software calculates an appliance’s leak rate each time
             refrigerant is added, flags units over the EPA threshold, tracks repair deadlines and
             verification tests, and produces audit records. Seven tools document that work:{' '}
             <strong>Fexa Trakref</strong>, <strong>Sphera</strong>, <strong>Accruent Sustain</strong>,{' '}
@@ -299,6 +326,47 @@ export default function RefrigerantTrackingSoftwarePage() {
             system of record for refrigerant. If you are choosing the FSM side, see our{' '}
             <Link href="/by-industry/refrigeration" className={A}>refrigeration service management software</Link>{' '}
             guide or the <Link href="/by-industry/hvac" className={A}>HVAC software guide</Link>.
+          </p>
+
+          <h2 id="compliance-management">What refrigerant compliance management software covers</h2>
+          <p>
+            Vendors use “refrigerant tracking” and “refrigerant compliance management” for the same
+            kind of tool. What matters is which compliance jobs a tool documents. From the vendor
+            pages behind the comparison below:
+          </p>
+          <ul>
+            <li>
+              <strong>A refrigerant log for every appliance.</strong> Full charge, refrigerant type and
+              every addition or recovery per unit. Ref LeakLog adds QR tags and audited full-charge
+              changes; FMHero and Fexa Trakref also track cylinders.
+            </li>
+            <li>
+              <strong>Leak rate calculation.</strong> Accruent Sustain, MSA Parasense,
+              ServiceChannel, Sphera, FMHero and Ref LeakLog document automatic leak rate
+              calculations; Ref LeakLog names both the annualizing and rolling average methods.
+            </li>
+            <li>
+              <strong>Repair deadlines and verification tests.</strong> Fexa Trakref, FMHero and Ref
+              LeakLog track repair deadlines; Accruent, ServiceChannel, Sphera and Ref LeakLog
+              document follow-up verification.
+            </li>
+            <li>
+              <strong>Chronic leakers.</strong> Ref LeakLog runs the 125% test, Fexa Trakref tracks
+              chronically leaking systems and ServiceChannel has chronic leak fields.
+            </li>
+            <li>
+              <strong>EPA and state reporting.</strong> Fexa Trakref exports EPA 608, CARB and
+              GreenChill reports; MSA Parasense produces an EPA compliance report and CARB XML;
+              ServiceChannel names EPA, AIM Act, GreenChill and state-level reporting. Ref LeakLog
+              produces PDF compliance reports, and FMHero does not name its report formats.
+            </li>
+          </ul>
+          <p>
+            For a small contractor whose main need is refrigerant log tracking and EPA records, the
+            two tools with published prices are Ref LeakLog ($29/month for one user) and FMHero (free
+            technician app). Owners who must file California CARB reports should shortlist the tools
+            that name CARB output: Fexa Trakref and MSA Parasense. The records each log must hold
+            are listed in the next section.
           </p>
 
           <h2 id="epa-rules-2026">What EPA rules require you to record in 2026</h2>
@@ -387,11 +455,12 @@ export default function RefrigerantTrackingSoftwarePage() {
           </ul>
           <p>
             <strong>What changed in 2026.</strong> In May 2026 EPA finalized changes to its
-            Technology Transitions rule, which governs the refrigerants allowed in new equipment, and
-            proposed exempting road and intermodal transport refrigeration units from the HFC leak
-            repair rule. As of November 17, 2026, the Federal Register shows that exemption as a
-            proposed rule only, and we found no final amendment to the leak repair section itself.
-            States can go further: California’s Refrigerant Management Program covers systems with
+            Technology Transitions rule, which governs the refrigerants allowed in new equipment. In
+            December 2026 EPA finalized an exemption for road and intermodal container transport
+            refrigeration units (TRUs) from the HFC leak repair rule, whatever their charge size. It
+            was published in the Federal Register on December 9, 2026 and takes effect 30 days after
+            publication. Rail TRUs are not exempt. The final rule only adds this exemption; it does
+            not change the thresholds, records or deadlines above. States can go further: California’s Refrigerant Management Program covers systems with
             more than 50 pounds of high-GWP refrigerant and has its own reporting through CARB’s R3
             tool.
           </p>
