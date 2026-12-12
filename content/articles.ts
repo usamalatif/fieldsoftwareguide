@@ -162,7 +162,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/field-service-technician': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/preventive-maintenance-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/construction-estimating-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/construction-scheduling-software': { firstPublished: '2026-12-12', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/construction-scheduling-software': { firstPublished: '2026-12-12', contentUpdated: '2026-12-12' },
   '/guides/free-estimating-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/roofing-estimating-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/painting-estimating-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
