@@ -109,6 +109,26 @@ const firstYear: { users: string; jobber: string; hcp: string }[] = [
   { users: '15 users', jobber: '$3,588 vs $4,788 (Connect)', hcp: '$6,528 vs $6,888 (MAX + 7, estimate*)' },
 ]
 
+/**
+ * Cross-tool team-size table (added 2026-12-12). Every figure is arithmetic on the published
+ * prices already verified on this site's vendor pricing pages (check dates in `sources`); no new
+ * vendor fetches. Team size = people who need a login. Assumptions are footnoted on the page:
+ * Housecall Pro extra users (estimate), Markate owner login, GorillaDesk Basic route steps
+ * (pricing page vs help center conflict), Kickserv billing basis not labelled.
+ */
+const allTools: { tool: string; href: string; basis: string; one: string; five: string; ten: string; fifteen: string; billing: string }[] = [
+  { tool: 'Jobber', href: '/pricing/jobber', basis: 'Plans for 1, 5, 10 or 15 users', one: '$29 (Core)', five: '$149 (Connect)', ten: '$229 (Connect)', fifteen: '$299 (Connect)', billing: 'Billed annually' },
+  { tool: 'Housecall Pro', href: '/pricing/housecall-pro', basis: 'Plans for 1, up to 5 and up to 8 users; $35 per extra user on MAX', one: '$59 (Basic)', five: '$149 (Essentials)', ten: '$369 (MAX + 2)*', fifteen: '$544 (MAX + 7)*', billing: 'Billed annually' },
+  { tool: 'Kickserv', href: '/pricing/kickserv', basis: 'Plans for 5, 10 and 20 users', one: '$60 (Start)', five: '$60 (Start)', ten: '$119 (Run)', fifteen: '$199 (Scale)', billing: 'Not labelled§' },
+  { tool: 'Markate', href: '/pricing/markate', basis: 'Base price plus $5 per active employee', one: '$49.95', five: '$69.95†', ten: '$94.95†', fifteen: '$119.95†', billing: 'Monthly billing' },
+  { tool: 'QuoteIQ', href: '/pricing/quoteiq', basis: 'Plans with set users; $25 per extra user', one: '$29.99 (Essentials)', five: '$129.99 (Essentials + 4)', ten: '$254.99 (Essentials + 9)', fifteen: '$379.99 (Essentials + 14)', billing: 'Billed monthly' },
+  { tool: 'Synchroteam', href: '/pricing/synchroteam', basis: 'Per user login; first admin free with one paid mobile worker', one: '$39 (Standard)', five: '$156', ten: '$351', fifteen: '$546', billing: 'Billed annually' },
+  { tool: 'GorillaDesk', href: '/pricing/gorilladesk', basis: 'Per route (one technician’s schedule); office users free', one: '$49 (Basic)', five: '$209‡', ten: '$359‡', fifteen: '$509‡', billing: 'Monthly' },
+  { tool: 'Service Fusion', href: '/pricing/service-fusion', basis: 'Flat plans with unlimited users', one: '$220 (Starter)', five: '$220', ten: '$220', fifteen: '$220', billing: 'Billed annually' },
+  { tool: 'Tradify', href: '/pricing/tradify', basis: 'Per user', one: '$47 (Lite)', five: '$235', ten: '$470', fifteen: '$705', billing: 'Monthly; no annual option shown' },
+  { tool: 'Dynamics 365 Field Service', href: '/pricing/dynamics-365-field-service', basis: 'Per user', one: '$105', five: '$525', ten: '$1,050', fifteen: '$1,575', billing: 'Paid yearly' },
+]
+
 /** Fee on one $1,000 card or bank payment at the published standard rate. */
 const invoice: { method: string; jobber: string; hcp: string }[] = [
   { method: 'Card tapped on a phone in the field (Tap to Pay)', jobber: '$27.30 (2.7% + 30¢)', hcp: '$25.90 (2.59%)' },
@@ -129,6 +149,11 @@ const faqs = [
     question: 'How much does field service software cost per user?',
     answer:
       'Jobber and Housecall Pro price by plan and team size rather than a flat per-user rate, so the cost per user falls as the team grows. On annual billing, a 10-user team works out to about $22.90 per user per month on Jobber Connect ($229) and an estimated $36.90 on Housecall Pro MAX with two extra users ($369, assuming its listed $35 extra-user rate applies to annual billing). Extra users cost $29/month each at Jobber and $35/month each on Housecall Pro MAX. ServiceTitan does not publish a rate.',
+  },
+  {
+    question: 'Which field service software costs the least for a team of five?',
+    answer:
+      'Among the tools that publish prices, Kickserv Start lists $60 a month for 5 users, though its pricing page does not say whether that is the monthly or the annual rate. Markate works out at $69.95 a month for an owner plus four employees on monthly billing, QuoteIQ at $129.99, and Jobber Connect and Housecall Pro Essentials at $149 each, billed annually. The plans include different features, so compare QuickBooks sync, scheduling and payments before you pick on price.',
   },
   {
     question: 'Why doesn’t ServiceTitan publish its prices?',
@@ -165,6 +190,15 @@ const sources = [
   { name: 'FieldPulse pricing (seat-based, premium products)', url: 'https://www.fieldpulse.com/pricing', checked: '2026-11-10' },
   { name: 'FieldPulse help: FieldPulse Payments (processing fee and monthly cost)', url: 'https://help.fieldpulse.com/using-fieldpulse/payments/start-here/fieldpulse-payments', checked: '2026-11-07' },
   { name: 'Commusoft plans (licence types, 12-month contract, 6+ staff, modules)', url: 'https://www.commusoft.com/en-us/plans/', checked: '2026-11-10' },
+  { name: 'Kickserv pricing (plans, users, annual saving)', url: 'https://www.kickserv.com/pricing', checked: '2026-11-24' },
+  { name: 'Markate pricing (base price, per-employee fee, billing)', url: 'https://www.markate.com/pricing', checked: '2026-11-29' },
+  { name: 'QuoteIQ pricing (plans, included users, extra users)', url: 'https://myquoteiq.com/pricing/', checked: '2026-11-28' },
+  { name: 'Synchroteam pricing (per user login, annual and monthly prices)', url: 'https://www.synchroteam.com/pricing.php', checked: '2026-11-28' },
+  { name: 'GorillaDesk pricing (US plans, per-route prices)', url: 'https://gorilladesk.com/pricing/', checked: '2026-12-03' },
+  { name: 'Service Fusion pricing (plans, unlimited users)', url: 'https://www.servicefusion.com/pricing', checked: '2026-11-24' },
+  { name: 'Tradify pricing (per-user plans)', url: 'https://www.tradifyhq.com/pricing', checked: '2026-12-02' },
+  { name: 'Microsoft Dynamics 365 Field Service pricing', url: 'https://www.microsoft.com/en-us/dynamics-365/products/field-service/pricing', checked: '2026-12-05' },
+  { name: 'ServiceM8 pricing (US plans, job limits)', url: 'https://www.servicem8.com/us/pricing', checked: '2026-11-24' },
 ]
 
 const H2 = 'text-[26px] font-extrabold tracking-[-0.02em] text-slate-900 dark:text-white'
@@ -222,7 +256,8 @@ export default function PricingHubPage() {
           </h1>
           <p className="mt-5 max-w-[660px] text-[17px] leading-[1.6] text-slate-300 md:text-[19px]">
             Official prices, team-size costs, billing terms, add-ons, and payment fees for six field
-            service platforms, checked on each vendor&rsquo;s own site in November 2026.
+            service platforms, checked on each vendor&rsquo;s own site in November 2026, plus 1 to 15
+            user costs for 10 tools that publish prices.
           </p>
         </div>
       </section>
@@ -238,7 +273,9 @@ export default function PricingHubPage() {
             <strong>Workiz</strong>, <strong>FieldPulse</strong>, and <strong>Commusoft</strong> do
             not publish prices and quote on request. Payment processing comes on top of any
             subscription: a $1,000 card payment made online costs $29.30 in fees at Jobber and $29.90
-            at Housecall Pro, and a $1,000 bank payment costs $10 at both.
+            at Housecall Pro, and a $1,000 bank payment costs $10 at both. Across 10 tools that
+            publish prices, a five-user team pays from $60 a month (Kickserv Start) to $525 (Dynamics
+            365 Field Service); the team-size table below shows each one.
           </p>
         </AnswerBlock>
 
@@ -358,6 +395,71 @@ export default function PricingHubPage() {
             head={['Team size', 'Jobber', 'Housecall Pro']}
             rows={firstYear.map((r) => [r.users, r.jobber, r.hcp])}
           />
+        </section>
+
+        <section className="mt-12" id="team-size-all-tools">
+          <h2 className={H2}>Team-size cost across 10 tools that publish prices</h2>
+          <p className={SUB}>
+            Monthly price in USD for the lowest-priced plan that covers each headcount, worked out from
+            each vendor&rsquo;s published prices. Team size counts everyone who needs a login. Plan
+            features differ, so the cheapest row is not always the right one.
+          </p>
+          <Table
+            minWidth="min-w-[860px]"
+            head={['Software', 'How it charges', '1 user', '5 users', '10 users', '15 users', 'Billing shown']}
+            rows={allTools.map((r) => [
+              <Link key={r.href} href={r.href} className="text-orange-600 hover:text-orange-800 dark:text-orange-400">{r.tool}</Link>,
+              r.basis,
+              r.one,
+              r.five,
+              r.ten,
+              r.fifteen,
+              r.billing,
+            ])}
+          />
+          <div className="prose-body mt-4">
+            <p>
+              * Estimate, as in the Housecall Pro tables above: it assumes the $35 extra-user rate on
+              MAX applies to annual billing. † Owner plus 4, 9 or 14 employees at $5 each. Markate does
+              not say whether the owner login counts as a paid employee; if it does, add $5. ‡ All
+              staff on their own route, using the route steps on GorillaDesk&rsquo;s pricing page ($50
+              for routes 2 and 3, then $30 each). Its help center says $50 per added schedule, which
+              would make it $249, $499 and $749, and office users who do not run a route are free.
+              § Kickserv shows one price per plan next to &ldquo;Save 20% with annual
+              subscription&rdquo; and does not say which billing option that price is.
+            </p>
+            <p>
+              <strong>What the table shows.</strong> At five users, the lowest published prices are
+              Kickserv Start ($60) and Markate ($69.95), then QuoteIQ ($129.99), and Jobber Connect and
+              Housecall Pro Essentials (both $149 billed annually). Per-user pricing grows in a straight
+              line: Tradify costs $235 for five users and $705 for fifteen, and Dynamics 365 Field
+              Service costs $525 and $1,575. Service Fusion goes the other way. Its $220 Starter plan
+              costs more than most tools for a small crew but stays $220 at any size because every plan
+              includes unlimited users.
+            </p>
+            <p>
+              <strong>Two tools do not fit a per-user table.</strong>{' '}
+              <Link href="/pricing/servicem8">ServiceM8</Link> charges by jobs a month with unlimited
+              users on paid plans: $29 for 50 jobs up to $349 for 1,500 or more, so job volume sets the
+              price, not headcount.{' '}
+              <Link href="/pricing/fergus">Fergus</Link> lists Essentials from $28 a month, but its
+              pricing page does not say whether that is per user while its terms charge per user, so we
+              do not total it. Service Autopilot bundles a fixed number of licenses per plan and adds a
+              sign-up fee it does not publish (see{' '}
+              <Link href="/pricing/service-autopilot">Service Autopilot pricing</Link>), and{' '}
+              <Link href="/pricing/salesforce-field-service">Salesforce Field Service</Link> needs a
+              Service Cloud license on top of its $175 field licenses. ServiceTitan, Workiz,
+              FieldPulse, Commusoft, FieldEdge, ServiceTrade, Zuper, FieldRoutes and PestPac quote on
+              request.
+            </p>
+            <p>
+              <strong>Check the features before the price.</strong> The lowest-priced plan at each size
+              is not equal across tools. QuickBooks Online sync, for example, is on Kickserv Start,
+              Tradify Lite, both Synchroteam plans and every Service Fusion plan, but not on Jobber Core
+              or GorillaDesk Basic, where it starts on Jobber Connect and GorillaDesk Pro. Open each
+              tool&rsquo;s pricing guide from the table for what its plans include.
+            </p>
+          </div>
         </section>
 
         <div className="prose-body mt-12">

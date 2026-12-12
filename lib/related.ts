@@ -78,7 +78,7 @@ const guideLabels: Record<string, string> = {
   'technician-commission-software': 'Technician commission',
   'flat-rate-pricing-software': 'Flat-rate price books',
   'landscape-design-software': 'Landscape design software',
-  'how-to-start-a-lawn-care-business': 'Starting a lawn care business',
+  'how-to-start-a-lawn-care-business': 'Starting a lawn care or landscaping business',
   'how-to-start-a-field-service-business': 'How to start a field service business',
   'what-is-a-work-order': 'What is a work order',
   'work-order-template': 'Work order template',

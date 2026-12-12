@@ -9,7 +9,7 @@
  * for a redeploy.
  */
 export const articleDates: Record<string, { firstPublished?: string; contentUpdated: string }> = {
-  '/pricing': { firstPublished: '2026-11-10', contentUpdated: '2026-12-10' },
+  '/pricing': { firstPublished: '2026-11-10', contentUpdated: '2026-12-12' }, // MERGE-DAY
   '/pricing/housecall-pro': { firstPublished: '2026-10-26', contentUpdated: '2026-12-10' },
   '/pricing/jobber': { firstPublished: '2026-11-03', contentUpdated: '2026-11-03' },
   '/compare/fieldpulse-alternatives': { firstPublished: '2026-11-11', contentUpdated: '2026-12-10' },
@@ -158,7 +158,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/technician-commission-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
   '/guides/flat-rate-pricing-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-07' },
   '/guides/landscape-design-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/how-to-start-a-lawn-care-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-12' },
+  '/guides/how-to-start-a-lawn-care-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-12' }, // MERGE-DAY
   '/guides/field-service-technician': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/preventive-maintenance-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/construction-estimating-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
