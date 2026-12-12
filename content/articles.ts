@@ -158,7 +158,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/guides/technician-commission-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-02' },
   '/guides/flat-rate-pricing-software': { firstPublished: '2026-12-02', contentUpdated: '2026-12-07' },
   '/guides/landscape-design-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/how-to-start-a-lawn-care-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
+  '/guides/how-to-start-a-lawn-care-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-12' }, // MERGE-DAY
   '/guides/field-service-technician': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/preventive-maintenance-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/construction-estimating-software': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
@@ -173,31 +173,31 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/pricing/dynamics-365-field-service': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/what-is-a-work-order': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/guides/work-order-template': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/how-to-start-a-cleaning-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/cleaning-business-plan': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/how-to-start-a-pressure-washing-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/how-to-start-an-hvac-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/how-to-start-a-plumbing-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/how-to-start-a-handyman-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/how-to-start-a-pest-control-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/how-to-start-a-window-cleaning-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
-  '/guides/landscaping-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/handyman-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/hvac-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/pressure-washing-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/roofing-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/plumbing-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/how-to-start-an-electrical-business': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/how-to-start-a-roofing-business': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/how-to-start-a-pool-cleaning-business': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/how-to-start-a-cleaning-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/cleaning-business-plan': { firstPublished: '2026-12-05', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/how-to-start-a-pressure-washing-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/how-to-start-an-hvac-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/how-to-start-a-plumbing-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/how-to-start-a-handyman-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/how-to-start-a-pest-control-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/how-to-start-a-window-cleaning-business': { firstPublished: '2026-12-05', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/landscaping-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/handyman-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/hvac-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/pressure-washing-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/roofing-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/plumbing-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/how-to-start-an-electrical-business': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/how-to-start-a-roofing-business': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/how-to-start-a-pool-cleaning-business': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
   '/guides/cleaning-business-equipment': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/pest-control-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/electrical-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/pool-cleaning-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/window-cleaning-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/roofing-marketing': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/plumbing-marketing': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
-  '/guides/pest-control-marketing': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
+  '/guides/pest-control-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/electrical-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/pool-cleaning-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/window-cleaning-business-plan': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/roofing-marketing': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/plumbing-marketing': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/pest-control-marketing': { firstPublished: '2026-12-08', contentUpdated: '2026-12-12' }, // MERGE-DAY
   '/guides/pressure-washing-business-equipment': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
   '/guides/landscaping-business-equipment': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
   '/guides/handyman-business-equipment': { firstPublished: '2026-12-08', contentUpdated: '2026-12-08' },
@@ -213,4 +213,5 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/reviews/jobber': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/reviews/housecall-pro': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
   '/reviews/servicetitan': { firstPublished: '2026-12-05', contentUpdated: '2026-12-05' },
+  '/guides/how-to-start-a-field-service-business': { firstPublished: '2026-12-12', contentUpdated: '2026-12-12' }, // MERGE-DAY
 }

@@ -11,6 +11,7 @@ import { articleDates } from '@/content/articles'
  * landscapers stays on /by-industry/landscaping. Sources: SBA business guide pages, the IRS EIN page
  * and EPA's pesticide applicator certification page, read 2026-12-05. No startup cost or job price
  * figures are given (no official source). General information, not legal or tax advice.
+ * 2026-12-12 (MERGE-DAY): AdSense review. The SBA and IRS paragraphs repeated across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its lawn care steps and links there. No new facts.
  */
 
 const PATH = '/guides/how-to-start-a-lawn-care-business'
@@ -63,28 +64,29 @@ const g: GuideData = {
       id: 'plan',
       heading: 'Step 2: Write a business plan',
       paragraphs: [
-        'The SBA describes two formats. A traditional plan uses a standard structure and goes into detail in each section; a lean startup plan is typically one page and can take as little as an hour. For a one-truck lawn business, a lean plan that covers your services, customers, costs and revenue is usually enough to start, and a traditional plan helps if you will ask a lender for money.',
+        'For a one-truck lawn business, a one-page lean plan is usually enough to start: your services, the neighborhoods you will cover, what you charge per visit and what equipment and fuel cost. Write a fuller plan if you will ask a lender to finance a mower, truck or trailer, and plan for the months when mowing slows down.',
       ],
     },
     {
       id: 'register',
       heading: 'Step 3: Pick a structure and name, and register',
       paragraphs: [
-        'The SBA says that if you do business as yourself under your legal name, you will not need to register anywhere, and that most states require you to register a DBA (“doing business as”) name if you use one, with the state, county or city. LLCs and corporations register with the state where they do business. Which structure suits you depends on liability and taxes, so ask an accountant or attorney.',
+        'Decide whether to work under your own name, register a DBA for a business name, or form an LLC. Which structure suits you depends on liability and taxes, so ask an accountant or attorney before you buy equipment in the business name.',
       ],
+      more: { text: 'The SBA and IRS details behind these steps are the same for every trade, so they are in our', href: '/guides/how-to-start-a-field-service-business', label: 'guide to starting a field service business' },
     },
     {
       id: 'ein',
       heading: 'Step 4: Get an EIN',
       paragraphs: [
-        'The IRS says you never have to pay a fee for an Employer Identification Number and that you can get one online directly from the IRS in minutes. It says you generally need an EIN to hire employees, operate a partnership or corporation, or pay certain taxes, and that an LLC or corporation should be formed through the Secretary of State before applying.',
+        'Get a free EIN from the IRS if you will hire a crew or operate as a partnership or corporation. If you form an LLC, register it with your state first, then apply.',
       ],
     },
     {
       id: 'licenses',
       heading: 'Step 5: Licenses, permits and pesticide rules',
       paragraphs: [
-        'The SBA says states regulate a broader range of activities than the federal government and suggests checking your Secretary of State’s website, plus county and city rules, for the licenses and permits you need. Some licenses must be renewed, so note expiration dates.',
+        'Check state, county and city business licenses for the areas you mow, and note renewal dates.',
         'Pesticides need extra care. EPA says anyone who applies or supervises the use of restricted use pesticides must be certified, and that state pesticide agencies issue those certifications. EPA also says many states require applicator certification to use any pesticide commercially, restricted or not. Before you offer weed control or insect treatments to customers, ask your state pesticide agency what you need.',
       ],
     },
@@ -92,7 +94,7 @@ const g: GuideData = {
       id: 'insurance',
       heading: 'Step 6: Insurance',
       paragraphs: [
-        'The SBA lists general liability insurance for claims such as bodily injury and property damage, which matters when you work on other people’s property. It says the federal government requires every business with employees to carry workers’ compensation, unemployment and disability insurance, and that some states require more. Get quotes from a licensed agent and ask about your truck and trailer too.',
+        'Get liability quotes before your first job, since you work on other people’s property every day. Ask the agent about your truck and trailer too, and about the coverage employers must carry once you hire a crew.',
       ],
     },
     {

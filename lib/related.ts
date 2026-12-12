@@ -79,6 +79,7 @@ const guideLabels: Record<string, string> = {
   'flat-rate-pricing-software': 'Flat-rate price books',
   'landscape-design-software': 'Landscape design software',
   'how-to-start-a-lawn-care-business': 'Starting a lawn care business',
+  'how-to-start-a-field-service-business': 'How to start a field service business',
   'what-is-a-work-order': 'What is a work order',
   'work-order-template': 'Work order template',
   'how-to-start-a-cleaning-business': 'Starting a cleaning business',
@@ -223,6 +224,7 @@ const guideClusters: { title: string; slugs: string[] }[] = [
   {
     title: 'Starting a service business',
     slugs: [
+      'how-to-start-a-field-service-business',
       'how-to-start-a-lawn-care-business',
       'how-to-start-a-cleaning-business',
       'cleaning-business-plan',
@@ -241,6 +243,7 @@ const guideClusters: { title: string; slugs: string[] }[] = [
   {
     title: 'Business plans by trade',
     slugs: [
+      'how-to-start-a-field-service-business',
       'cleaning-business-plan',
       'landscaping-business-plan',
       'handyman-business-plan',
@@ -266,6 +269,7 @@ const guideClusters: { title: string; slugs: string[] }[] = [
   {
     title: 'Marketing a service business',
     slugs: [
+      'how-to-start-a-field-service-business',
       'roofing-marketing',
       'plumbing-marketing',
       'pest-control-marketing',

@@ -7,6 +7,7 @@ import { articleDates } from '@/content/articles'
  * start an electrical business" variants; from keyword-research/round2_2026-12-05/page-plan-round2.csv (DataForSEO US data via treg round 2, 2026-12-05).
  * Sources: BLS electricians page (read 2026-12-08); SBA and IRS pages (read 2026-12-05). State electrical
  * contractor licensing is not described (varies by state). Not legal or tax advice.
+ * 2026-12-12 (MERGE-DAY): AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
  */
 
 const PATH = '/guides/how-to-start-an-electrical-business'
@@ -116,12 +117,14 @@ const g: GuideData = { path: PATH, ...{
       "id": "setup",
       "heading": "Steps 3 to 6: Plan, register, license and insure",
       "paragraphs": [
-        "The SBA describes two formats. A traditional plan uses a standard structure and goes into detail in each section; a lean startup plan is typically one page and can take as little as an hour. A lean plan that covers your services, customers, costs and revenue is enough to start, and a traditional plan helps if you will ask a lender for money.",
-        "The SBA says that if you do business as yourself under your legal name, you will not need to register anywhere, and that most states require you to register a DBA (“doing business as”) name if you use one. LLCs and corporations register with the state where they do business. Which structure suits you depends on liability and taxes, so ask an accountant or attorney.",
-        "The IRS says you never have to pay a fee for an Employer Identification Number and that you can get one online directly from the IRS in minutes. It says you generally need an EIN to hire employees, operate a partnership or corporation, or pay certain taxes.",
-        "The SBA says states regulate a broader range of activities than the federal government and suggests checking your Secretary of State’s website, plus county and city rules, for the licenses and permits you need. Some licenses must be renewed, so note expiration dates.",
-        "The SBA lists general liability insurance for claims such as bodily injury and property damage, which matters when you work in other people’s homes and buildings. It says the federal government requires every business with employees to carry workers’ compensation, unemployment and disability insurance, and that some states require more. Get quotes from a licensed agent."
-      ]
+        "Plan for both service calls and bid work, since they bring in cash on different schedules. Register a DBA or an LLC, get a free EIN from the IRS, and get electrical permits for jobs from your city or county; permits are separate from the licenses in steps 1 and 2.",
+        "Ask your agent for liability quotes that match the work you do, and check whether your state asks electrical contractors for a bond."
+      ],
+      "more": {
+        "text": "The SBA and IRS details behind these steps are the same for every trade, so they are in our",
+        "href": "/guides/how-to-start-a-field-service-business",
+        "label": "guide to starting a field service business"
+      }
     },
     {
       "id": "tools",

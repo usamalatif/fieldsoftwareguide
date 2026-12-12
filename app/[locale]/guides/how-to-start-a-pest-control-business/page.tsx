@@ -7,6 +7,7 @@ import { articleDates } from '@/content/articles'
  * variants (DataForSEO US 480/mo, KD 0 to 2) and "pest control business" (1,300, KD 0); treg keyword
  * research round 2, 2026-12-05. Sources: SBA and IRS pages, the BLS pest control workers page and EPA
  * applicator certification page, read 2026-12-05. Not legal or tax advice.
+ * 2026-12-12 (MERGE-DAY): AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
  */
 
 const PATH = '/guides/how-to-start-a-pest-control-business'
@@ -109,11 +110,14 @@ const g: GuideData = { path: PATH, ...{
       "id": "setup",
       "heading": "Steps 3 to 6: Plan, register and insure",
       "paragraphs": [
-        "The SBA describes two formats. A traditional plan uses a standard structure and goes into detail in each section; a lean startup plan is typically one page and can take as little as an hour. A lean plan that covers your services, customers, costs and revenue is enough to start, and a traditional plan helps if you will ask a lender for money.",
-        "The SBA says that if you do business as yourself under your legal name, you will not need to register anywhere, and that most states require you to register a DBA (“doing business as”) name if you use one. LLCs and corporations register with the state where they do business. Which structure suits you depends on liability and taxes, so ask an accountant or attorney.",
-        "The IRS says you never have to pay a fee for an Employer Identification Number and that you can get one online directly from the IRS in minutes. It says you generally need an EIN to hire employees, operate a partnership or corporation, or pay certain taxes.",
-        "The SBA lists general liability insurance for claims such as bodily injury and property damage, which matters when you work in other people’s homes and buildings. It says the federal government requires every business with employees to carry workers’ compensation, unemployment and disability insurance, and that some states require more. Get quotes from a licensed agent."
-      ]
+        "Plan around recurring plan pricing and route density, because recurring customers carry a pest control business. Register a DBA or an LLC and get a free EIN from the IRS before you hire technicians.",
+        "Tell your insurance agent that you apply pesticides in homes and businesses, and check whether your state pest control license sets its own insurance requirements."
+      ],
+      "more": {
+        "text": "The SBA and IRS details behind these steps are the same for every trade, so they are in our",
+        "href": "/guides/how-to-start-a-field-service-business",
+        "label": "guide to starting a field service business"
+      }
     },
     {
       "id": "equipment",

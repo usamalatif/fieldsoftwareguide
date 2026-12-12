@@ -7,6 +7,7 @@ import { articleDates } from '@/content/articles'
  * keyword-research/round2_2026-12-05/page-plan-round2.csv (DataForSEO US data via treg round 2, 2026-12-05).
  * Sources: the SBA business plan page (section names, lean components and format guidance read 2026-12-08)
  * and the BLS page listed for pay. The trade content under each heading is our guidance, not SBA text.
+ * 2026-12-12 (MERGE-DAY): AdSense review. The SBA plan-format paragraphs repeated word for word across the trade business plans moved to /guides/how-to-start-a-field-service-business; this page keeps its trade sections and links there. No new facts.
  */
 
 const PATH = '/guides/pressure-washing-business-plan'
@@ -32,7 +33,7 @@ const g: GuideData = { path: PATH, ...{
   "h1Lead": "Pressure washing business plan",
   "h1Tail": "what to write in each section for a pressure washing business",
   "heroLine": "The plan structure the SBA describes, filled in for a pressure washing business, with a one-page lean version. SBA page checked December 8, 2026.",
-  "answer": "A pressure washing business plan describes your services, customers, equipment, pricing, wash water handling and how you will win repeat and commercial work. The SBA describes two formats: a traditional plan with sections such as an executive summary, company description, market analysis, organization and management, service line, marketing and sales, funding request and financial projections, and a one-page lean startup plan. For pressure washing, the plan should cover residential or commercial focus, equipment and water recovery costs, pricing per job and how many jobs a week you need to break even.",
+  "answer": "A pressure washing business plan describes your services, customers, equipment, pricing, wash water handling and how you will win repeat and commercial work. For pressure washing, the plan should cover residential or commercial focus, equipment and water recovery costs, pricing per job and how many jobs a week you need to break even.",
   "tableHeading": "Pressure washing business plan, section by section",
   "tableNote": "Section names from the SBA business plan page, checked December 8, 2026. What to include under each is our guidance.",
   "columns": [
@@ -84,14 +85,19 @@ const g: GuideData = { path: PATH, ...{
       "id": "formats",
       "heading": "Traditional or lean plan?",
       "paragraphs": [
-        "The SBA says traditional business plans are more common, use a standard structure and encourage you to go into detail in each section, and that lenders and investors commonly request this kind of plan. It says lean startup plans can take as little as one hour to make and are typically only one page. It also says there is no right or wrong way to write a business plan."
-      ]
+        "For a one-rig pressure washing start, the one-page lean plan below is usually enough. Write the full traditional plan if you will borrow, for example for pressure washer, surface cleaner, water tank, recovery system, trailer or truck, since the SBA says lenders and investors commonly ask for that format."
+      ],
+      "more": {
+        "text": "The SBA’s description of both formats and all its sections is in our",
+        "href": "/guides/how-to-start-a-field-service-business",
+        "label": "guide to starting a field service business"
+      }
     },
     {
       "id": "lean",
       "heading": "One-page lean plan for a pressure washing business",
       "paragraphs": [
-        "The SBA lists nine components for a lean startup plan. Here is what each means for this trade:"
+        "The SBA’s nine lean plan components, filled in for a pressure washing business:"
       ],
       "bullets": [
         "Key partnerships: an equipment dealer, a chemical supplier, a bookkeeper, an insurance agent, property managers and realtors.",
@@ -141,7 +147,7 @@ const g: GuideData = { path: PATH, ...{
   "faqs": [
     {
       "question": "What should a pressure washing business plan include?",
-      "answer": "The SBA traditional format includes an executive summary, company description, market analysis, organization and management, service line, marketing and sales, funding request and financial projections. For pressure washing, focus on services, equipment, pricing per job, wash water handling and seasonal cash flow."
+      "answer": "Use the eight SBA traditional sections in the table above. For pressure washing, focus on services, equipment, pricing per job, wash water handling and seasonal cash flow."
     },
     {
       "question": "Do I need a business plan to start a pressure washing business?",
