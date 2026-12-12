@@ -15,7 +15,7 @@ export const articleDates: Record<string, { firstPublished?: string; contentUpda
   '/compare/fieldpulse-alternatives': { firstPublished: '2026-11-11', contentUpdated: '2026-12-10' },
   '/guides/refrigerant-tracking-software': { firstPublished: '2026-11-18', contentUpdated: '2026-12-11' },
   '/compare/housecall-pro-vs-servicetitan': { firstPublished: '2026-11-18', contentUpdated: '2026-12-10' },
-  '/guides/hvac-dispatch-software': { firstPublished: '2026-11-19', contentUpdated: '2026-12-12' }, // MERGE-DAY
+  '/guides/hvac-dispatch-software': { firstPublished: '2026-11-19', contentUpdated: '2026-12-12' },
   '/guides/commercial-hvac-software': { firstPublished: '2026-11-19', contentUpdated: '2026-12-10' },
   '/compare/servicetitan-vs-jobber': { firstPublished: '2026-11-19', contentUpdated: '2026-12-10' },
   '/guides/field-service-invoicing-software': { firstPublished: '2026-11-21', contentUpdated: '2026-12-10' },
