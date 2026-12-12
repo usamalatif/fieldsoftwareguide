@@ -8,7 +8,7 @@ import { articleDates } from '@/content/articles'
  * Sources: Google Business Profile local ranking help page, Google Local Services Ads US getting started page and
  * the FTC August 2024 press release on the consumer reviews rule, all read 2026-12-08. Channel advice is our guidance;
  * no statistics or costs are given.
- * 2026-12-12 (MERGE-DAY): AdSense review. The Google ranking, FTC review rule and Local Services Ads paragraphs repeated word for word across the three marketing guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific channels and links there. No new facts.
+ * 2026-12-12: AdSense review. The Google ranking, FTC review rule and Local Services Ads paragraphs repeated word for word across the three marketing guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific channels and links there. No new facts.
  */
 
 const PATH = '/guides/plumbing-marketing'

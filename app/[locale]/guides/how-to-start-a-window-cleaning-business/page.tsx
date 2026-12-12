@@ -7,7 +7,7 @@ import { articleDates } from '@/content/articles'
  * and variants (DataForSEO US 390/mo each, KD 0) and "window cleaning business" (1,300, KD 26); treg
  * keyword research round 2, 2026-12-05. Sources: SBA and IRS pages, read 2026-12-05. OSHA pages returned
  * 403, so no workplace safety rule is stated. Not legal or tax advice.
- * 2026-12-12 (MERGE-DAY): AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
+ * 2026-12-12: AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
  */
 
 const PATH = '/guides/how-to-start-a-window-cleaning-business'

@@ -7,7 +7,7 @@ import { articleDates } from '@/content/articles'
  * and variants (DataForSEO US 1,000/mo each, KD 12) and "pressure washing business" (5,400, KD 13); treg
  * keyword research round 2, 2026-12-05. Sources: SBA and IRS pages and an Ohio EPA fact sheet on mobile
  * power washing wastewater (a state document, attributed to Ohio EPA only), read 2026-12-05.
- * 2026-12-12 (MERGE-DAY): AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
+ * 2026-12-12: AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
  */
 
 const PATH = '/guides/how-to-start-a-pressure-washing-business'

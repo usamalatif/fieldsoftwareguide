@@ -7,7 +7,7 @@ import { articleDates } from '@/content/articles'
  * roofing business" variants; from keyword-research/round2_2026-12-05/page-plan-round2.csv (DataForSEO US data via treg round 2, 2026-12-05).
  * Sources: BLS roofers page (read 2026-12-08); SBA and IRS pages (read 2026-12-05). State roofing contractor
  * licensing is not described (varies by state). Not legal or tax advice.
- * 2026-12-12 (MERGE-DAY): AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
+ * 2026-12-12: AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
  */
 
 const PATH = '/guides/how-to-start-a-roofing-business'

@@ -7,7 +7,7 @@ import { articleDates } from '@/content/articles'
  * plan" and variants (DataForSEO US 2,400/mo each, KD 0); treg keyword research round 2, 2026-12-05.
  * Sources: the SBA business plan page (section headings and lean plan components as read 2026-12-05) and
  * the BLS janitors page. The cleaning content under each heading is our guidance, not SBA text.
- * 2026-12-12 (MERGE-DAY): AdSense review. The SBA plan-format paragraphs repeated word for word across the trade business plans moved to /guides/how-to-start-a-field-service-business; this page keeps its trade sections and links there. No new facts.
+ * 2026-12-12: AdSense review. The SBA plan-format paragraphs repeated word for word across the trade business plans moved to /guides/how-to-start-a-field-service-business; this page keeps its trade sections and links there. No new facts.
  */
 
 const PATH = '/guides/cleaning-business-plan'

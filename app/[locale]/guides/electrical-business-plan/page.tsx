@@ -7,7 +7,7 @@ import { articleDates } from '@/content/articles'
  * keyword-research/round2_2026-12-05/page-plan-round2.csv (DataForSEO US data via treg round 2, 2026-12-05).
  * Sources: the SBA business plan page (section names, lean components and format guidance read 2026-12-08) and the BLS electricians page (read 2026-12-08).
  * The trade content under each heading is our guidance, not SBA text.
- * 2026-12-12 (MERGE-DAY): AdSense review. The SBA plan-format paragraphs repeated word for word across the trade business plans moved to /guides/how-to-start-a-field-service-business; this page keeps its trade sections and links there. No new facts.
+ * 2026-12-12: AdSense review. The SBA plan-format paragraphs repeated word for word across the trade business plans moved to /guides/how-to-start-a-field-service-business; this page keeps its trade sections and links there. No new facts.
  */
 
 const PATH = '/guides/electrical-business-plan'

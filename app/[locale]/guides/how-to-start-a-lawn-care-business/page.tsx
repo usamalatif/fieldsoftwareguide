@@ -11,7 +11,7 @@ import { articleDates } from '@/content/articles'
  * landscapers stays on /by-industry/landscaping. Sources: SBA business guide pages, the IRS EIN page
  * and EPA's pesticide applicator certification page, read 2026-12-05. No startup cost or job price
  * figures are given (no official source). General information, not legal or tax advice.
- * 2026-12-12 (MERGE-DAY): AdSense review. The SBA and IRS paragraphs repeated across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its lawn care steps and links there. No new facts.
+ * 2026-12-12: AdSense review. The SBA and IRS paragraphs repeated across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its lawn care steps and links there. No new facts.
  */
 
 const PATH = '/guides/how-to-start-a-lawn-care-business'

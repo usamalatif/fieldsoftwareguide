@@ -5,7 +5,7 @@ import { articleDates } from '@/content/articles'
 /**
  * /guides/how-to-start-a-field-service-business: hub for the startup steps every trade shares (business plan formats, structure and
  * registration, EIN, licenses, insurance, Google Business Profile, reviews, Local Services Ads).
- * 2026-12-12 (MERGE-DAY): created after the AdSense rejection. The trade start, business plan and
+ * 2026-12-12: created after the AdSense rejection. The trade start, business plan and
  * marketing guides repeated these SBA, IRS, Google and FTC paragraphs word for word (35 to 55% shared
  * text); they now keep their trade-specific content and link here. Facts are the ones those pages
  * already carried, checked 2026-12-05 (SBA, IRS) and 2026-12-08 (SBA plan page, Google, FTC); no new

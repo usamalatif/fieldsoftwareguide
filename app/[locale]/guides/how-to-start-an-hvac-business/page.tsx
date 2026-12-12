@@ -7,7 +7,7 @@ import { articleDates } from '@/content/articles'
  * US 480/mo each, KD 0) and "hvac business" (2,900, KD 9); treg keyword research round 2, 2026-12-05.
  * Sources: SBA and IRS pages, EPA Section 608 certification page and the BLS HVAC page, read 2026-12-05.
  * State contractor licensing is not described (varies by state). Not legal or tax advice.
- * 2026-12-12 (MERGE-DAY): AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
+ * 2026-12-12: AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
  */
 
 const PATH = '/guides/how-to-start-an-hvac-business'

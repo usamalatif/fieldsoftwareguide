@@ -7,7 +7,7 @@ import { articleDates } from '@/content/articles'
  * (DataForSEO US 4,400/mo each, KD 6 to 10) and "cleaning business" (5,400, KD 16); treg keyword
  * research round 2, 2026-12-05. Sources: SBA and IRS pages and the BLS janitors and building cleaners
  * page, read 2026-12-05. No startup cost or price figures (no official source). Not legal or tax advice.
- * 2026-12-12 (MERGE-DAY): AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
+ * 2026-12-12: AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
  */
 
 const PATH = '/guides/how-to-start-a-cleaning-business'

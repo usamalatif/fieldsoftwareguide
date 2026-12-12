@@ -7,7 +7,7 @@ import { articleDates } from '@/content/articles'
  * (DataForSEO US 390/mo, KD 0) and "plumbing business" (2,400, KD 8); treg keyword research round 2,
  * 2026-12-05. Sources: SBA and IRS pages and the BLS plumbers page, read 2026-12-05. License levels are not
  * described (vary by state; the Texas board page could not be read). Not legal or tax advice.
- * 2026-12-12 (MERGE-DAY): AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
+ * 2026-12-12: AdSense review. The SBA and IRS paragraphs repeated word for word across the trade start guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific steps and links there. No new facts.
  */
 
 const PATH = '/guides/how-to-start-a-plumbing-business'
