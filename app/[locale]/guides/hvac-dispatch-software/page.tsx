@@ -29,6 +29,10 @@ import { articleDates } from '@/content/articles'
  * 2026-11-20: added Housecall Pro's separate HVAC package (its /industries/hvac-software/ page,
  * modified 2026-10-28, rechecked 2026-11-20): Basic $79, Essentials $229 for 1 user / $299 for 5,
  * MAX $649 for 8 (FAQ says $399 for one user; card shows $349). Billing basis not labeled.
+ * 2026-12-12: added the technician-app section and FAQ for "hvac dispatch app" queries (GSC
+ * 2026-11-10..12-07: hvac dispatch app 84 impressions at 64.7). Offline facts reuse the verified
+ * /guides/offline-field-service-app sources (checked 2026-11-17 to 2026-11-24); no new fetches.
+ * No iPad claim: none of these 7 vendors' pages we used names the iPad.
  */
 
 const PATH = '/guides/hvac-dispatch-software'
@@ -203,6 +207,11 @@ const faqs = [
     answer:
       'No. Every tool on this list does both in one schedule or dispatch board. The difference is in add-ons and plans: capacity planning, automated assignment, route optimization and vehicle GPS are where vendors split features by tier.',
   },
+  {
+    question: 'Does the HVAC dispatch app work without signal?',
+    answer:
+      'It depends on the app. ServiceTitan documents the most offline work, including job status, forms, estimates and some payments held until reconnect. FieldPulse and Jobber let technicians update jobs, notes and photos offline, Service Fusion covers notes, photos and checklists, and Housecall Pro is view only. FieldEdge lists offline mode on its roadmap. Test it in airplane mode during a demo.',
+  },
 ]
 
 const sources = [
@@ -238,6 +247,13 @@ const sources = [
   { name: 'Service Fusion Subscription Agreement (auto-renewal, 30 days’ notice)', url: 'https://www.servicefusion.com/subscription-agreement', checked: '2026-11-24' },
   { name: 'Service Fusion AI call answering service (ZyraTalk)', url: 'https://www.servicefusion.com/ai-call-answering-service', checked: '2026-11-24' },
   { name: 'Service Fusion ServiceCall.ai (call tracking and VoIP)', url: 'https://www.servicefusion.com/servicecall-call-tracker', checked: '2026-11-24' },
+  { name: 'ServiceTitan help: Field Mobile App offline capabilities (updated November 20, 2026)', url: 'https://help.servicetitan.com/docs/servicetitan-field-mobile-app-offline-capabilities', checked: '2026-11-24' },
+  { name: 'FieldPulse help: offline mode', url: 'https://help.fieldpulse.com/en/articles/4063488-offline-mode', checked: '2026-11-24' },
+  { name: 'Jobber help: use the Jobber app offline (updated November 17, 2026)', url: 'https://help.getjobber.com/en/articles/use-the-jobber-app-offline/', checked: '2026-11-19' },
+  { name: 'Service Fusion blog: introducing offline mode (June 22, 2026)', url: 'https://www.servicefusion.com/blog/introducing-offline-mode', checked: '2026-11-24' },
+  { name: 'Workiz mobile app (offline updates)', url: 'https://www.workiz.com/features/mobile-app/', checked: '2026-11-24' },
+  { name: 'Housecall Pro help: offline mode on mobile', url: 'https://help.housecallpro.com/en/articles/17032352-offline-mode-on-mobile', checked: '2026-11-17' },
+  { name: 'FieldEdge future features (Mobile 2.0 offline mode)', url: 'https://fieldedge.com/future-features/', checked: '2026-11-24' },
   { name: 'EPA Section 608 technician certification', url: 'https://www.epa.gov/section608/section-608-technician-certification', checked: '2026-11-19' },
   { name: 'EPA Section 608 technician certification requirements (types)', url: 'https://www.epa.gov/section608/section-608-technician-certification-requirements', checked: '2026-11-19' },
 ]
@@ -496,6 +512,59 @@ export default function HvacDispatchSoftwarePage() {
             <Link href="/guides/refrigerant-tracking-software" className={A}>refrigerant tracking software</Link>.
           </p>
 
+          <h2 id="technician-app">The technician side: the dispatch app without signal</h2>
+          <p>
+            A dispatch board is only as current as the updates coming back from the field. HVAC calls
+            often take a technician into a basement, crawl space, attic or mechanical room where the
+            phone can lose signal, so it matters what the app still lets them do offline and what
+            reaches the board once they reconnect. The vendors&rsquo; own help pages describe a wide
+            range:
+          </p>
+          <ul>
+            <li>
+              <strong>ServiceTitan</strong> documents the most offline work: job status, time, notes,
+              photos, forms, signatures and estimates, with keyed-in card, check, ACH and cash payments
+              held until the device reconnects. Card swipe and Tap to Pay still need a connection.
+            </li>
+            <li>
+              <strong>FieldPulse</strong> switches to offline mode by itself and keeps a week of cached
+              jobs. Technicians can change status, add notes and photos, clock in and out and work on
+              forms, estimates and invoices, but payments and new jobs wait for a connection.
+            </li>
+            <li>
+              <strong>Jobber</strong> keeps the day&rsquo;s schedule on the phone and lets technicians run
+              timers, add notes with photos, fill out checklists and mark visits complete. Invoices and
+              Tap to Pay need a connection.
+            </li>
+            <li>
+              <strong>Service Fusion</strong> added offline mode in June 2026 for viewing schedules and
+              job details and editing notes, photos, tasks and checklists. Job status changes and
+              payments offline are listed as planned, not available yet.
+            </li>
+            <li>
+              <strong>Workiz</strong> says technicians can see job details and update them with limited
+              or no connectivity, without listing which actions work.
+            </li>
+            <li>
+              <strong>Housecall Pro</strong> is view only offline: it downloads up to 10 jobs a day for
+              today and the next two days, and needs a connection to change or finish a job.
+            </li>
+            <li>
+              <strong>FieldEdge</strong> lists offline mode for its Mobile 2.0 app as in development on
+              its roadmap. Its plans include 2, 4 or 6 mobile app licenses, so count your technicians
+              before choosing a plan.
+            </li>
+          </ul>
+          <p>
+            For a shop that dispatches emergency calls through the day, the practical question is
+            whether a status change made in a basement shows up on the board when the tech walks back
+            out. Our{' '}
+            <Link href="/guides/offline-field-service-app" className={A}>offline field service app</Link>{' '}
+            guide covers each app&rsquo;s offline limits in more detail, and our{' '}
+            <Link href="/guides/field-service-mobile-app" className={A}>field service mobile app</Link>{' '}
+            guide covers devices, tablets and which plan or license gives a technician the app.
+          </p>
+
           <h2 id="which-to-choose">Which HVAC dispatch software fits your shop?</h2>
         </div>
 
@@ -528,6 +597,7 @@ export default function HvacDispatchSoftwarePage() {
             <li>Create a maintenance agreement and confirm the next 12 months of visits appear without manual booking.</li>
             <li>Run route optimization for a real day, and check who in your office is allowed to run it.</li>
             <li>Book a job online after hours and see where it lands on the board.</li>
+            <li>Put a technician&rsquo;s phone in airplane mode, change a job status and add photos, then reconnect and check what reached the board.</li>
             <li>Get the plan, add-ons and per-user cost in writing for your actual technician count.</li>
           </ol>
           <p>
