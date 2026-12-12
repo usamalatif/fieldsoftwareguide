@@ -10,11 +10,13 @@ export function IndustryHero({ industry: ind, dict }: { industry: Industry; dict
     .filter((n): n is number => n != null)
     .sort((a, b) => a - b)[0]
 
-  const startPrice = cheapest != null ? `$${cheapest}/mo` : isPricePublishable(ind.priceRange) ? priceShort(ind) : 'Varies'
+  // 'Quote only' replaces 'Varies' except on the held rental and oil-gas pages, whose text stays unchanged.
+  const held = ind.slug === 'equipment-rental' || ind.slug === 'oil-gas'
+  const startPrice = cheapest != null ? `$${cheapest}/mo` : isPricePublishable(ind.priceRange) ? priceShort(ind) : held ? 'Varies' : 'Quote only'
 
   const kpis: { label: string; value: string; accent?: boolean }[] = [
     { label: ind.slug === 'equipment-rental' ? 'Top FSM pick' : ind.slug === 'oil-gas' ? 'Closest documented fit' : 'Top pick', value: topPick?.name ?? '—' },
-    { label: ind.slug === 'equipment-rental' ? 'Lowest FSM plan' : 'Starts at', value: startPrice, accent: true },
+    { label: ind.slug === 'equipment-rental' ? 'Lowest FSM plan' : ind.slug === 'oil-gas' ? 'Starts at' : 'Lowest published plan', value: startPrice, accent: true },
     {
       label: ind.reviewedCount ? 'Tools shortlisted' : 'Tools compared',
       value: ind.reviewedCount ? `${ind.providers.length} of ${ind.reviewedCount}` : String(ind.providers.length),

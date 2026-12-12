@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { buildMetadata } from '@/lib/seo'
-import { getAllIndustries, priceShort, isPricePublishable } from '@/lib/industries'
+import { getAllIndustries } from '@/lib/industries'
 import { getProvider } from '@/lib/providers'
 import { Breadcrumb } from '@/components/Breadcrumb'
 import { AnswerBlock } from '@/components/AnswerBlock'
@@ -86,7 +86,8 @@ export default async function ByIndustryPage({ params }: { params: Promise<{ loc
                 </h2>
                 <p className="mt-1 text-[13.5px] text-slate-500 dark:text-slate-400">
                   {ind.slug === 'equipment-rental' ? 'Service-side pick' : 'Top pick'}: {top?.name ?? '—'}
-                  {isPricePublishable(ind.priceRange) ? ` · plans ${priceShort(ind)}/mo` : ''}
+                  {/* Only the top pick's own published price, never another tool's. */}
+                  {ind.providers[0]?.monthlyFromUsd != null ? ` · plans from $${ind.providers[0].monthlyFromUsd}/mo` : ''}
                 </p>
               </Link>
             )
