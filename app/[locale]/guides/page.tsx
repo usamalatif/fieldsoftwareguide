@@ -77,6 +77,7 @@ const guides = [
   { title: 'Landscaping estimating software (2026)', desc: 'LMN, Aspire, SynkedUP and more: estimating methods and prices.', href: '/guides/landscaping-estimating-software', tag: 'Landscaping' },
   { title: 'What is a work order?', desc: 'Definition, types, priority levels and the process from request to close.', href: '/guides/what-is-a-work-order', tag: 'Work orders' },
   { title: 'Work order template (free)', desc: 'The fields to include and a copy-paste form for Word, Docs or a spreadsheet.', href: '/guides/work-order-template', tag: 'Work orders' },
+  { title: 'How to start a field service business', desc: 'The steps every trade shares: plan, registration, EIN, licenses, insurance and local marketing.', href: '/guides/how-to-start-a-field-service-business', tag: 'Starting out' },
   { title: 'How to start a cleaning business', desc: 'Nine steps: plan, registration, EIN, licenses, insurance, hiring, pricing and software.', href: '/guides/how-to-start-a-cleaning-business', tag: 'Starting out' },
   { title: 'Cleaning business plan', desc: 'The SBA plan sections filled in for a cleaning company, plus a one-page lean plan.', href: '/guides/cleaning-business-plan', tag: 'Starting out' },
   { title: 'How to start a pressure washing business', desc: 'Nine steps, including wash water rules, equipment, pricing and software.', href: '/guides/how-to-start-a-pressure-washing-business', tag: 'Starting out' },

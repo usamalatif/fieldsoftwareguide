@@ -8,6 +8,7 @@ import { articleDates } from '@/content/articles'
  * Sources: Google Business Profile local ranking help page, Google Local Services Ads US getting started page and
  * the FTC August 2024 press release on the consumer reviews rule, all read 2026-12-08. Channel advice is our guidance;
  * no statistics or costs are given.
+ * 2026-12-12: AdSense review. The Google ranking, FTC review rule and Local Services Ads paragraphs repeated word for word across the three marketing guides moved to /guides/how-to-start-a-field-service-business; this page keeps its trade-specific channels and links there. No new facts.
  */
 
 const PATH = '/guides/pest-control-marketing'
@@ -32,7 +33,7 @@ const g: GuideData = { path: PATH, ...{
   ],
   "h1Lead": "Pest control marketing",
   "h1Tail": "how to get more pest control jobs from local customers",
-  "heroLine": "The channels that bring local service jobs, with what Google and the FTC say about profiles, ads and reviews. Sources checked December 8, 2026.",
+  "heroLine": "Marketing for pest control companies: Google profile, reviews, Local Services Ads, seasonal campaigns and recurring plans, with Google and FTC rules checked December 8, 2026.",
   "answer": "Pest control marketing should bring customers who stay on a recurring plan, not only one-time calls. Keep a complete, verified Google Business Profile, ask every customer for a review (the FTC’s 2024 rule bans buying fake reviews), and consider Google Local Services Ads, where Google says you pay only for leads and pest control services are an eligible US category. Time campaigns to the pest seasons in your area, offer a recurring plan on every one-time call and build referral relationships with realtors and property managers.",
   "tableHeading": "Pest control marketing channels",
   "tableNote": "Channels are our guidance. Google and FTC facts from the sources below, checked December 8, 2026. No costs are given: they depend on your market and budget.",
@@ -102,31 +103,16 @@ const g: GuideData = { path: PATH, ...{
     },
     {
       "id": "google",
-      "heading": "Google Business Profile: the base of local marketing",
+      "heading": "Google profile, reviews and Local Services Ads for pest control",
       "paragraphs": [
-        "Google says local results are mainly based on relevance, distance and prominence (its help page also calls the third factor popularity). It defines relevance as how well a Business Profile matches what someone is searching for, distance as how far each business is from the customer searching, and prominence as how well-known a business is, based partly on how many websites link to the business and how many reviews it has. Google also says there is no way to request or pay for a better local ranking.",
-        "What Google’s help page recommends, in short:"
+        "Verify your Google Business Profile, list the pests you treat and the areas you serve, and add photos of your technicians and vehicles. Ask for a review after the first service and again after you resolve a problem, and never offer a free treatment or discount for one: the FTC’s 2024 rule bans incentives tied to a positive review.",
+        "Google’s US list of Local Services Ads categories includes Pest control services. Google says you pay only for leads related to your services, and a lead that becomes a recurring plan keeps paying after the first visit."
       ],
-      "bullets": [
-        "Verify your business. Google says verification makes the profile more likely to show up in search results.",
-        "Fill in complete and accurate details: services, service area, hours and phone. Google says businesses with complete and accurate info are more likely to show up in local results.",
-        "Reply to reviews. Google says replying shows you value feedback and that more reviews and positive ratings can help local ranking.",
-        "Add photos of real jobs, your team and your vehicles."
-      ]
-    },
-    {
-      "id": "reviews",
-      "heading": "Reviews: ask every time, never buy",
-      "paragraphs": [
-        "Ask every customer for a review, but never buy them. The FTC’s final rule on consumer reviews, announced August 14, 2024, prohibits buying or selling fake reviews and offering compensation or incentives on the condition that a review says something positive or negative. The FTC says it can seek civil penalties against knowing violators. Undisclosed reviews from employees or relatives are also covered, so keep reviews to real customers."
-      ]
-    },
-    {
-      "id": "lsa",
-      "heading": "Google Local Services Ads",
-      "paragraphs": [
-        "Google’s Local Services Ads appear in Google Search when people look for the services you offer in the areas you choose. Google says you pay only for leads related to your business and services. Its US list of eligible categories includes Pest control services. Before ads run, Google asks for a license or business registration, and providers who complete its screening show a Google Verified badge."
-      ]
+      "more": {
+        "text": "How Google ranks local results, its profile tips, the full FTC review rule and how Local Services Ads screening works are explained once in our",
+        "href": "/guides/how-to-start-a-field-service-business",
+        "label": "guide to starting a field service business"
+      }
     },
     {
       "id": "recurring",
@@ -153,7 +139,7 @@ const g: GuideData = { path: PATH, ...{
       "id": "track",
       "heading": "Track where every job comes from",
       "paragraphs": [
-        "Ask each new customer how they found you and record it in your scheduling or CRM software. After a few months you will know which channels bring booked jobs, not just calls, and you can put more time and money there."
+        "Record how each new customer found you and whether they signed up for a recurring plan. A channel that brings plan customers is worth more than one that brings one-time calls."
       ]
     }
   ],
@@ -178,10 +164,6 @@ const g: GuideData = { path: PATH, ...{
     {
       "question": "How do pest control companies get customers?",
       "answer": "Most combine a complete Google Business Profile, steady reviews, seasonal campaigns, referral partners and in some areas door-to-door sales, then convert one-time calls into recurring plans. Paid options include Google Local Services Ads."
-    },
-    {
-      "question": "Can I pay Google to rank higher in local results?",
-      "answer": "No. Google says there is no way to request or pay for a better local ranking. Local Services Ads are paid placements, separate from the local ranking."
     },
     {
       "question": "Can I offer a free treatment for a 5-star review?",

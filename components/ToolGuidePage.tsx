@@ -14,7 +14,14 @@ import { BreadcrumbJsonLd, FAQJsonLd, ArticleJsonLd } from '@/components/JsonLd'
  */
 
 export type GuideLink = { href: string; label: string; text: string }
-export type GuideSection = { id: string; heading: string; paragraphs?: string[]; bullets?: string[] }
+export type GuideSection = {
+  id: string
+  heading: string
+  paragraphs?: string[]
+  bullets?: string[]
+  /** Optional closing sentence with one internal link, rendered after the bullets. */
+  more?: { text: string; href: string; label: string }
+}
 export type GuideData = {
   path: string
   title: string
@@ -119,6 +126,11 @@ export function ToolGuidePage({ g, firstPublished, contentUpdated }: { g: GuideD
                 <ul>
                   {s.bullets.map((b) => <li key={b}>{b}</li>)}
                 </ul>
+              )}
+              {s.more && (
+                <p>
+                  {s.more.text} <Link href={s.more.href} className={A}>{s.more.label}</Link>.
+                </p>
               )}
             </div>
           ))}

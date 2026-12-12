@@ -7,6 +7,7 @@ import { articleDates } from '@/content/articles'
  * plan" and variants (DataForSEO US 2,400/mo each, KD 0); treg keyword research round 2, 2026-12-05.
  * Sources: the SBA business plan page (section headings and lean plan components as read 2026-12-05) and
  * the BLS janitors page. The cleaning content under each heading is our guidance, not SBA text.
+ * 2026-12-12: AdSense review. The SBA plan-format paragraphs repeated word for word across the trade business plans moved to /guides/how-to-start-a-field-service-business; this page keeps its trade sections and links there. No new facts.
  */
 
 const PATH = '/guides/cleaning-business-plan'
@@ -32,7 +33,7 @@ const g: GuideData = { path: PATH, ...{
   "h1Lead": "Cleaning business plan",
   "h1Tail": "what to write in each section for a cleaning company",
   "heroLine": "The plan structure the SBA describes, filled in for a house or commercial cleaning business, with a one-page lean version, checked December 5, 2026.",
-  "answer": "A cleaning business plan describes your services, clients, prices, costs and how you will win and keep customers. The SBA describes two formats: a traditional plan with sections such as an executive summary, company description, market analysis, organization and management, services, marketing and sales, funding request and financial projections, and a one-page lean startup plan. For a cleaning company, the plan should state residential or commercial focus, service area, pricing method, labor cost per clean, supplies and insurance, and how many recurring clients you need to break even.",
+  "answer": "A cleaning business plan describes your services, clients, prices, costs and how you will win and keep customers. For a cleaning company, the plan should state residential or commercial focus, service area, pricing method, labor cost per clean, supplies and insurance, and how many recurring clients you need to break even.",
   "tableHeading": "Cleaning business plan, section by section",
   "tableNote": "Section names from the SBA business plan page, checked December 5, 2026. What to include for a cleaning business is our guidance.",
   "columns": [
@@ -84,14 +85,19 @@ const g: GuideData = { path: PATH, ...{
       "id": "formats",
       "heading": "Traditional or lean plan?",
       "paragraphs": [
-        "The SBA says traditional business plans are more common, use a standard structure and encourage you to go into detail in each section, and that lean startup plans can take as little as one hour to make and are typically only one page. A one-person house cleaning business can start with a lean plan. Write a traditional plan if you will ask a bank or investor for money or plan to hire a crew quickly."
-      ]
+        "For a solo or small-crew cleaning start, the one-page lean plan below is usually enough. Write the full traditional plan if you will borrow, for example for supplies, a vehicle and insurance, since the SBA says lenders and investors commonly ask for that format."
+      ],
+      "more": {
+        "text": "The SBA’s description of both formats and all its sections is in our",
+        "href": "/guides/how-to-start-a-field-service-business",
+        "label": "guide to starting a field service business"
+      }
     },
     {
       "id": "lean",
       "heading": "One-page lean plan for a cleaning business",
       "paragraphs": [
-        "The SBA lists nine components for a lean startup plan. Here is what each means for a cleaning company:"
+        "The SBA’s nine lean plan components, filled in for a cleaning company:"
       ],
       "bullets": [
         "Key partnerships: supply vendors, a bookkeeper, your insurance agent, property managers or realtors who refer move-out cleans.",
