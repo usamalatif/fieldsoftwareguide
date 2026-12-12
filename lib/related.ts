@@ -113,6 +113,7 @@ const guideLabels: Record<string, string> = {
   'field-service-technician': 'Field service technicians',
   'preventive-maintenance-software': 'Preventive maintenance',
   'construction-estimating-software': 'Construction estimating',
+  'construction-scheduling-software': 'Construction scheduling',
   'roofing-estimating-software': 'Roofing estimating',
   'painting-estimating-software': 'Painting estimating',
   'hvac-estimating-software': 'HVAC estimating',
@@ -162,6 +163,7 @@ const guideClusters: { title: string; slugs: string[] }[] = [
     title: 'Running the day',
     slugs: [
       'field-service-scheduling-software',
+      'construction-scheduling-software',
       'route-optimization-software',
       'field-service-gps-tracking-software',
       'field-service-mobile-app',
