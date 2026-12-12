@@ -355,7 +355,7 @@ ${industrySections}
 
 ## About
 
-${site.name} is an independent comparison site. It does not accept payment from vendors for placement or ranking. Some outbound links are affiliate links; this never affects rankings or scores. Author: Usama Latif (${site.url}/author/usama-latif).
+${site.name} is an independent comparison site. It does not accept payment from vendors for placement or ranking. It does not use affiliate links. Author: Usama Latif (${site.url}/author/usama-latif).
 
 ## Last Updated
 

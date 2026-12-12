@@ -3,8 +3,11 @@
  * hardcode them in pages. Swap a placeholder for your real tracked affiliate link
  * once approved and every page updates at once.
  *
- * affiliateUrl: set to your tracked affiliate link. Until approved, leave the
- * partner/marketing URL (rel="sponsored nofollow" is applied automatically).
+ * affiliateUrl: 2026-12-12 (AdSense review): set to each vendor's homepage. The old
+ * placeholders pointed at partner-program pages, which sent buyers to reseller pages, and
+ * pages said "some links are affiliate links" when none existed. If real affiliate links are
+ * added, put them here, change rel back to "sponsored nofollow" in the three link components,
+ * and restore the affiliate disclosures (footer, about, terms, disclaimer, privacy, compare).
  *
  * Pricing note: `publishedFromUsd` is the lowest price the vendor lists on its OWN
  * pricing page (checked 2026-07-08), which is the ANNUAL-BILLING rate — the basis
@@ -40,7 +43,7 @@ export const providers: Record<string, Provider> = {
     slug: 'jobber',
     name: 'Jobber',
     blurb: 'Cloud FSM for small home-service businesses: quoting, scheduling, invoicing, payments.',
-    affiliateUrl: 'https://www.getjobber.com/partners/', // TODO: replace with tracked affiliate link
+    affiliateUrl: 'https://www.getjobber.com/',
     publishedFromUsd: 29, // Core, 1 user, annual billing
     monthlyBilledUsd: 49, // Core, month-to-month
     priceSource: { url: 'https://www.getjobber.com/pricing/', checked: '2026-07-08' },
@@ -52,7 +55,7 @@ export const providers: Record<string, Provider> = {
     slug: 'housecall-pro',
     name: 'Housecall Pro',
     blurb: 'All-in-one field service app for home-service pros: scheduling, dispatch, invoicing, payments.',
-    affiliateUrl: 'https://www.housecallpro.com/partner/', // TODO: replace with tracked affiliate link
+    affiliateUrl: 'https://www.housecallpro.com/',
     publishedFromUsd: 59, // Basic, 1 user, annual billing
     monthlyBilledUsd: 79, // Basic, month-to-month
     priceSource: { url: 'https://www.housecallpro.com/pricing/', checked: '2026-07-08' },
@@ -64,7 +67,7 @@ export const providers: Record<string, Provider> = {
     slug: 'servicetitan',
     name: 'ServiceTitan',
     blurb: 'Enterprise-grade platform for larger commercial + residential trades, deep operations tooling.',
-    affiliateUrl: 'https://www.servicetitan.com/partners', // TODO: replace with tracked affiliate link
+    affiliateUrl: 'https://www.servicetitan.com/',
     publishedFromUsd: null, // custom / contact sales (verified 2026-07-08)
     priceSource: { url: 'https://www.servicetitan.com/pricing', checked: '2026-07-08' },
     mono: '#1F1F1F',
@@ -75,7 +78,7 @@ export const providers: Record<string, Provider> = {
     slug: 'workiz',
     name: 'Workiz',
     blurb: 'FSM for small-to-midsize service businesses, strong on scheduling, dispatch, and built-in comms.',
-    affiliateUrl: 'https://www.workiz.com/partners/', // TODO: replace with tracked affiliate link
+    affiliateUrl: 'https://www.workiz.com/',
     publishedFromUsd: null, // base plan custom / contact sales (verified 2026-07-08)
     priceSource: { url: 'https://www.workiz.com/pricing-plans/', checked: '2026-07-08' },
     mono: '#7A3BF5',
@@ -86,7 +89,7 @@ export const providers: Record<string, Provider> = {
     slug: 'fieldpulse',
     name: 'FieldPulse',
     blurb: 'FSM suite for growing trades and multi-location contractors: CRM, scheduling, estimates, work orders.',
-    affiliateUrl: 'https://www.fieldpulse.com/partners', // TODO: replace with tracked affiliate link
+    affiliateUrl: 'https://www.fieldpulse.com/',
     publishedFromUsd: null, // seat-based, custom / contact sales (verified 2026-07-08)
     priceSource: { url: 'https://www.fieldpulse.com/pricing', checked: '2026-07-08' },
     mono: '#F0642D',
@@ -97,7 +100,7 @@ export const providers: Record<string, Provider> = {
     slug: 'commusoft',
     name: 'Commusoft',
     blurb: 'Job-management software for UK/US trades (heating, plumbing, HVAC): scheduling, reminders, CRM.',
-    affiliateUrl: 'https://www.commusoft.com/partners/referral-partners/', // TODO: replace with tracked affiliate link
+    affiliateUrl: 'https://www.commusoft.com/en-us/',
     publishedFromUsd: null, // contracted licenses, custom / contact sales (verified 2026-07-08)
     priceSource: { url: 'https://www.commusoft.com/en-us/plans/', checked: '2026-07-08' },
     mono: '#0E6DD4',

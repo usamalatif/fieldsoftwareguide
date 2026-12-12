@@ -89,7 +89,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const valueProps = [
     { t: 'Real, vendor-checked pricing', d: 'Every price comes from the vendor’s own pricing page, with the date we checked it. Custom-priced tools say so — no invented numbers.' },
     { t: 'Built by industry', d: 'HVAC needs aren’t plumbing needs. Each guide compares the tools that actually fit your trade, not a generic top-10 list.' },
-    { t: 'Independent & specific', d: 'We’re not a software vendor. Affiliate links never change our picks, and every page names specific tools, prices, and trade-offs.' },
+    { t: 'Independent & specific', d: 'We’re not a software vendor and vendors cannot pay for placement. Every page names specific tools, prices, and trade-offs.' },
   ]
 
   return (

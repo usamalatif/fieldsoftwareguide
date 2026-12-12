@@ -47,7 +47,7 @@ const en: Dictionary = {
     learn: 'Compare',
     browse: 'By industry',
     site: 'Site',
-    affiliate: 'Some links are affiliate links. We may earn a commission — it never affects our scoring.',
+    affiliate: 'We do not use affiliate links or paid placements. Vendors cannot pay to change our rankings.',
     rights: 'Independent FSM software research · by industry & business size',
   },
 }

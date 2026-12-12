@@ -68,8 +68,8 @@ export default function DisclaimerPage() {
 
           <h2>Affiliate links</h2>
           <p>
-            Some outbound links are affiliate links. If you click one and sign up with a vendor, we
-            may earn a commission at no extra cost to you. Details are in our{' '}
+            We do not use affiliate links at the moment, and links to vendor websites earn us
+            nothing. If that changes, we will say so on this page and in our{' '}
             <Link href="/terms">terms and affiliate disclosure</Link>.
           </p>
 

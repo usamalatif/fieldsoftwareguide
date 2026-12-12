@@ -6,7 +6,7 @@ import { site } from '@/lib/site'
 
 export const metadata = buildMetadata({
   title: 'Terms & Affiliate Disclosure',
-  description: `Terms of use and affiliate disclosure for ${site.name}, including how we use affiliate links and the limits of the information we publish.`,
+  description: `Terms of use and affiliate disclosure for ${site.name}, including our affiliate disclosure and the limits of the information we publish.`,
   slug: 'terms',
 })
 
@@ -24,15 +24,15 @@ export default function TermsPage() {
         <h1 className="mt-4 text-[30px] font-extrabold leading-[1.1] tracking-[-0.025em] text-slate-900 md:text-[34px] dark:text-white">
           Terms &amp; affiliate disclosure
         </h1>
-        <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">Last updated: July 2026</p>
+        <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">Last updated: December 2026</p>
         <div className="prose-body mt-6">
           <h2>Affiliate disclosure</h2>
           <p>
-            Some outbound links on {site.name} are affiliate or partner links. If you click one and
-            sign up with a software vendor, we may earn a commission at no additional cost to you.
-            These relationships help fund our research. They never affect our rankings, scores, or
-            which tools we recommend — our picks are based on features, fit, and public reviews, and
-            all pricing is checked against each vendor’s own pricing page.
+            {site.name} does not use affiliate or partner links at the moment, and no vendor pays
+            us. Links to vendor websites are ordinary links. If we add affiliate links in the
+            future, we will disclose them here, and they will never affect our rankings or which
+            tools we recommend. Our picks are based on documented features and fit, and all
+            pricing is checked against each vendor’s own pricing page.
           </p>
 
           <h2>No guarantees</h2>
