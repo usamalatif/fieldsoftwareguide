@@ -106,7 +106,7 @@ const guides = [
   { title: 'Pressure washing equipment checklist', desc: 'Washer, surface cleaner, soft wash, recovery gear and safety equipment.', href: '/guides/pressure-washing-business-equipment', tag: 'Starting out' },
   { title: 'Landscaping equipment checklist', desc: 'Mowers, trimmers, blowers, trailer, what to rent and treatment licensing.', href: '/guides/landscaping-business-equipment', tag: 'Starting out' },
   { title: 'Handyman tools checklist', desc: 'Hand and power tools, repair stock and the EPA lead-safe rule.', href: '/guides/handyman-business-equipment', tag: 'Starting out' },
-  { title: 'How to start a lawn care business', desc: 'Nine steps: plan, registration, EIN, licenses, pesticide rules, insurance, pricing and software.', href: '/guides/how-to-start-a-lawn-care-business', tag: 'Landscaping' },
+  { title: 'How to start a lawn care or landscaping business', desc: 'Nine steps: plan, registration, EIN, licenses, pesticide rules, insurance, pricing, software, and what changes for landscape installs.', href: '/guides/how-to-start-a-lawn-care-business', tag: 'Landscaping' },
   { title: 'What is a field service technician?', desc: 'Salary by trade (BLS median pay), duties, training, licenses and the apps technicians use.', href: '/guides/field-service-technician', tag: 'Basics' },
   { title: 'Landscape design software (2026)', desc: 'Realtime Landscaping, DynaScape, VizTerra, SketchUp and more: prices, platforms, estimating features and free options.', href: '/guides/landscape-design-software', tag: 'Landscaping' },
   { title: 'HVAC load calculation (Manual J)', desc: 'How a load calculation works: inputs, block vs room by room, rules of thumb, Manual S and D.', href: '/guides/hvac-load-calculation', tag: 'HVAC' },
