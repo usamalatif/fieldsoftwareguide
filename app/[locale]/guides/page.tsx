@@ -70,6 +70,7 @@ const guides = [
   { title: 'What is field service management software?', desc: 'How FSM software runs a job from request to payment, core features, who uses it, pricing models and published prices.', href: '/guides/what-is-field-service-management-software', tag: 'Basics' },
   { title: 'Preventive maintenance software (2026)', desc: 'MaintainX, UpKeep, Fiix, Limble and more: free plans, PM triggers and prices.', href: '/guides/preventive-maintenance-software', tag: 'Maintenance' },
   { title: 'Construction estimating software (2026)', desc: 'STACK, PlanSwift, Buildertrend, Clear Estimates and more: takeoff, cost data and prices.', href: '/guides/construction-estimating-software', tag: 'Estimating' },
+  { title: 'Construction scheduling software (2026)', desc: 'Buildertrend, Procore, Fieldwire, JobTread and Contractor Foreman: Gantt, critical path, lookaheads and prices.', href: '/guides/construction-scheduling-software', tag: 'Scheduling' },
   { title: 'Free estimating software (2026)', desc: 'STACK, Square, Wave, Zoho Invoice and Roofr free plans, limits and fees.', href: '/guides/free-estimating-software', tag: 'Estimating' },
   { title: 'Roofing estimating software (2026)', desc: 'Roofr, RoofSnap, AccuLynx, HOVER and more: report and plan prices.', href: '/guides/roofing-estimating-software', tag: 'Estimating' },
   { title: 'Painting estimating software (2026)', desc: 'PaintScout, DripJobs, Estimate Rocket and Clear Estimates compared.', href: '/guides/painting-estimating-software', tag: 'Estimating' },

@@ -175,6 +175,7 @@ export const staticRouteLastmod: Record<string, string> = {
   '/guides/field-service-technician': articleDates['/guides/field-service-technician'].contentUpdated,
   '/guides/preventive-maintenance-software': articleDates['/guides/preventive-maintenance-software'].contentUpdated,
   '/guides/construction-estimating-software': articleDates['/guides/construction-estimating-software'].contentUpdated,
+  '/guides/construction-scheduling-software': articleDates['/guides/construction-scheduling-software'].contentUpdated,
   '/guides/free-estimating-software': articleDates['/guides/free-estimating-software'].contentUpdated,
   '/guides/roofing-estimating-software': articleDates['/guides/roofing-estimating-software'].contentUpdated,
   '/guides/painting-estimating-software': articleDates['/guides/painting-estimating-software'].contentUpdated,
