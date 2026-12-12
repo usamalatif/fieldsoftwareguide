@@ -14,7 +14,7 @@ export default function PrivacyPage() {
     <div className="mx-auto max-w-3xl px-4 py-8">
       <Breadcrumb items={[{ name: 'Home', href: '/' }, { name: 'Privacy', href: '/privacy' }]} />
       <h1 className="text-3xl font-bold tracking-tight md:text-4xl">Privacy Policy</h1>
-      <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">Last updated: July 2026</p>
+      <p className="mt-2 text-sm text-slate-500 dark:text-slate-400">Last updated: December 2026</p>
       <div className="prose-body mt-6">
         <p>
           This Privacy Policy explains how {site.name} (&ldquo;we&rdquo;, &ldquo;us&rdquo;)
@@ -22,22 +22,33 @@ export default function PrivacyPage() {
         </p>
         <h2>Information we collect</h2>
         <p>
-          We collect standard analytics data such as pages visited, approximate location,
-          device, and referrer. We do not require you to create an account to read our content.
+          We use Google Analytics, loaded through Google Tag Manager, to collect standard usage
+          data such as pages visited, approximate location, device, browser, referrer and IP
+          address. We do not require you to create an account to read our content, and we do not
+          sell personal information.
         </p>
         <h2>Cookies and advertising</h2>
         <p>
-          We use cookies to understand site usage and to serve advertising. Third-party vendors,
-          including Google, use cookies to serve ads based on your prior visits to this and
-          other websites. Google&rsquo;s use of advertising cookies enables it and its partners
-          to serve ads to you based on your visit to our site and/or other sites on the
-          internet. You may opt out of personalised advertising by visiting Google&rsquo;s Ads
-          Settings.
+          We use cookies to understand site usage and to serve advertising through Google AdSense.
+          Third parties, including Google, may place and read cookies on your browser, or use web
+          beacons and IP addresses, to collect information as a result of ad serving on this
+          site. Third-party vendors, including Google, use cookies to serve ads based on your
+          prior visits to this and other websites. Google&rsquo;s use of advertising cookies
+          enables it and its partners to serve ads to you based on your visit to our site and
+          other sites on the internet.
+        </p>
+        <p>
+          You can opt out of personalised advertising in{' '}
+          <a href="https://adssettings.google.com/" rel="nofollow noopener" target="_blank">Google&rsquo;s Ads Settings</a>,
+          or opt out of some third-party vendors&rsquo; use of cookies for personalised advertising at{' '}
+          <a href="https://www.aboutads.info/choices/" rel="nofollow noopener" target="_blank">aboutads.info</a>.
+          Learn{' '}
+          <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow noopener" target="_blank">how Google uses data when you use our partners&rsquo; sites or apps</a>.
+          Our <Link href="/cookie-policy">cookie policy</Link> lists the cookies we use.
         </p>
         <h2>Affiliate links</h2>
         <p>
-          Some outbound links are affiliate links. If you click one and sign up with a provider,
-          we may receive a commission at no additional cost to you.
+          We do not use affiliate links at the moment. If we add them, we will update this policy.
         </p>
         <h2>Your choices</h2>
         <p>

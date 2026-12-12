@@ -21,7 +21,7 @@ const checklist = [
   'Tools that only quote custom pricing are labelled “Custom” — we never invent a number.',
   'We compare software by industry, because HVAC needs differ from plumbing or telecom needs.',
   'Rankings are based on features, fit, and public reviews — not on who pays us.',
-  'We are vendor-neutral: affiliate links never change a tool’s ranking.',
+  'We are vendor-neutral: vendors cannot pay to change a tool’s ranking.',
 ]
 
 export default function AboutPage() {
@@ -54,8 +54,8 @@ export default function AboutPage() {
               comes from the vendor’s own current pricing page and records the date we checked it,
               and tools that only quote custom pricing are labelled as such rather than guessed. The
               site is run by Usama Latif, who builds software and AI products and researches these
-              platforms through vendors’ own pricing, feature, and help pages. Some links are affiliate links and we may earn a commission, but
-              that never changes a tool’s ranking. This is general information, not purchasing or
+              platforms through vendors’ own pricing, feature, and help pages. We do not use affiliate links, and vendors cannot pay to
+              change a tool’s ranking. This is general information, not purchasing or
               legal advice.
             </p>
           </AnswerBlock>
@@ -85,9 +85,9 @@ export default function AboutPage() {
         <div className="prose-body mt-10">
           <h2>We are independent</h2>
           <p>
-            Some links on this site are affiliate links, meaning we may earn a commission if you
-            sign up with a tool, at no extra cost to you. Affiliate relationships never determine
-            our assessments or rankings. This is general information, not legal or purchasing
+            We do not use affiliate links or sell placements, and no vendor pays us. If we add
+            affiliate links in the future, we will disclose them on this site, and they will never
+            determine our assessments or rankings. This is general information, not legal or purchasing
             advice; for a specific decision, evaluate the software against your own requirements.
           </p>
           <p>

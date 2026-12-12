@@ -310,7 +310,7 @@ export default function JobberVsHousecallProPage() {
             <a
               href={jobber.affiliateUrl}
               target="_blank"
-              rel="sponsored nofollow noopener"
+              rel="nofollow noopener"
               className="inline-flex h-11 items-center rounded-[10px] bg-orange-500 px-5 text-sm font-bold text-white hover:bg-orange-600"
             >
               Visit Jobber →
@@ -318,14 +318,14 @@ export default function JobberVsHousecallProPage() {
             <a
               href={hcp.affiliateUrl}
               target="_blank"
-              rel="sponsored nofollow noopener"
+              rel="nofollow noopener"
               className="inline-flex h-11 items-center rounded-[10px] border border-slate-300 bg-white px-5 text-sm font-bold text-slate-800 hover:border-orange-300 dark:bg-slate-900 dark:text-slate-200"
             >
               Visit Housecall Pro →
             </a>
           </div>
           <p className="mt-3 text-[12.5px] text-slate-400">
-            Some links are affiliate links — this never affects our analysis. Prices verified July
+            Links go to each vendor’s own website; they are not affiliate links. Prices verified July
             8, 2026; Jobber’s banded pricing varies by team size, so confirm at your exact size.
           </p>
 

@@ -6,7 +6,8 @@ import { ProviderLogo } from './ProviderLogo'
 /**
  * FSM software comparison — the visual centerpiece. Desktop = table with charcoal
  * header + highlighted "Best overall" row (orange left border). Mobile = stacked cards.
- * Affiliate links rel="sponsored nofollow"; resolved from the central registry.
+ * "Visit" links go to vendor homepages (rel="nofollow"; no affiliate deals as of 2026-12-12);
+ * URLs come from the central registry in lib/providers.ts.
  * Price = the lowest plan the vendor publishes, or "Custom" when they only quote.
  */
 export function ComparisonTable({
@@ -69,7 +70,7 @@ export function ComparisonTable({
                     <a
                       href={p.affiliateUrl}
                       target="_blank"
-                      rel="sponsored nofollow noopener"
+                      rel="nofollow noopener"
                       className={
                         best
                           ? 'inline-flex h-[38px] items-center whitespace-nowrap gap-1.5 rounded-[9px] bg-orange-500 px-4 text-[13.5px] font-bold text-white hover:bg-orange-600'
@@ -116,7 +117,7 @@ export function ComparisonTable({
                 <a
                   href={p.affiliateUrl}
                   target="_blank"
-                  rel="sponsored nofollow noopener"
+                  rel="nofollow noopener"
                   className={
                     best
                       ? 'inline-flex h-9 items-center whitespace-nowrap rounded-[9px] bg-orange-500 px-4 text-[13px] font-bold text-white'

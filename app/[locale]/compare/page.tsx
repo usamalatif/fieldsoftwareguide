@@ -34,7 +34,7 @@ const faqs = [
   {
     question: 'How is this comparison kept independent?',
     answer:
-      'Prices come from each vendor’s own pricing page and are dated. Some links are affiliate links and we may earn a commission, but that never changes the order or recommendations.',
+      'Prices come from each vendor’s own pricing page and are dated. We do not use affiliate links, and vendors cannot pay to change the order or recommendations.',
   },
   {
     question: 'Does FSM software work with QuickBooks?',
@@ -135,7 +135,7 @@ export default function ComparePage() {
           </h1>
           <p className="mt-5 max-w-[660px] text-[17px] leading-[1.6] text-slate-300 md:text-[19px]">
             An independent look at the major FSM platforms — compared on published pricing,
-            features, and where each one fits best. We earn commission, never on ranking.
+            features, and where each one fits best. Vendors cannot pay to change the order.
           </p>
         </div>
       </section>
@@ -152,7 +152,7 @@ export default function ComparePage() {
             ServiceTitan is the enterprise standard for larger commercial trades and is
             custom-quoted. Workiz, FieldPulse, and Commusoft round out the mid-market, also on
             custom pricing. The comparison below is independent — listed by published price, then
-            custom-quoted tools, never by commission. For the right pick in your trade, open your
+            custom-quoted tools, never by payment. For the right pick in your trade, open your
             industry’s guide.
           </p>
         </AnswerBlock>
@@ -182,7 +182,7 @@ export default function ComparePage() {
                 <a
                   href={p.affiliateUrl}
                   target="_blank"
-                  rel="sponsored nofollow noopener"
+                  rel="nofollow noopener"
                   className="inline-flex h-10 items-center rounded-[9px] bg-orange-500 px-4 text-sm font-bold text-white hover:bg-orange-600"
                 >
                   Visit {p.name}
@@ -194,8 +194,8 @@ export default function ComparePage() {
         <p className="mt-6 text-[12.5px] text-slate-400">
           Prices are each vendor’s lowest published plan
           with annual billing (check dates are in the sources below) — month-to-month rates run higher; “Custom
-          pricing” means the vendor quotes per business. Some links are
-          affiliate links — this never affects the order. For the best tool in your trade, see the{' '}
+          pricing” means the vendor quotes per business. “Visit” buttons go to each
+          vendor’s own website; they are not affiliate links. For the best tool in your trade, see the{' '}
           <Link href="/by-industry" className="font-semibold text-orange-600 dark:text-orange-400">industry guides</Link>.
         </p>
 
