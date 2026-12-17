@@ -413,9 +413,38 @@ const originalIndustryLinks: Record<string, RelatedLink[]> = {
   ],
 }
 
+/**
+ * Guides written for one trade, linked from that trade's page so the page reaches its own
+ * cluster (added 2026-12-17; before this, guides linked to the trade page but not back).
+ * Listed before the shared group guides. Equipment Rental and Oil & Gas are left out on purpose.
+ */
+const tradeGuides: Record<string, string[]> = {
+  hvac: ['hvac-estimating-software', 'hvac-maintenance-agreement-software', 'hvac-load-calculation-software', 'how-to-start-an-hvac-business'],
+  plumbing: ['plumbing-estimating-software', 'flat-rate-pricing-software', 'how-to-start-a-plumbing-business', 'plumbing-business-plan', 'plumbing-marketing'],
+  electrical: ['electrical-estimating-software', 'how-to-start-an-electrical-business', 'electrical-business-plan'],
+  telecom: ['subcontractor-management-software', 'offline-field-service-app'],
+  'pest-control': ['how-to-start-a-pest-control-business', 'pest-control-business-plan', 'pest-control-marketing'],
+  roofing: ['roofing-estimating-software', 'how-to-start-a-roofing-business', 'roofing-business-plan', 'roofing-marketing'],
+  landscaping: ['landscaping-estimating-software', 'landscaping-business-plan', 'landscaping-business-equipment'],
+  cleaning: ['how-to-start-a-cleaning-business', 'cleaning-business-plan', 'cleaning-business-equipment'],
+  handyman: ['how-to-start-a-handyman-business', 'handyman-business-plan', 'handyman-business-equipment'],
+  'pressure-washing': ['how-to-start-a-pressure-washing-business', 'pressure-washing-business-plan', 'pressure-washing-business-equipment'],
+  'window-cleaning': ['how-to-start-a-window-cleaning-business', 'window-cleaning-business-plan'],
+  'pool-service': ['how-to-start-a-pool-cleaning-business', 'pool-cleaning-business-plan'],
+  painting: ['painting-estimating-software'],
+  'general-contractor': ['construction-estimating-software', 'construction-scheduling-software'],
+}
+
+const tradeGuideLinks = (slug: string): RelatedLink[] =>
+  (tradeGuides[slug] ?? []).map((s) => ({ href: `/guides/${s}`, label: guideLabels[s] ?? s }))
+
+/** Drops repeated hrefs (first one wins) and links that are not live. */
+const uniqueLive = (links: RelatedLink[]): RelatedLink[] =>
+  links.filter((l, i) => isLive(l.href) && links.findIndex((m) => m.href === l.href) === i)
+
 export function relatedForIndustry(ind: IndustryLike, published: IndustryLike[]): RelatedGroup[] {
   if (!ind.datePublished || ind.datePublished < INDUSTRY_LINKS_FROM) {
-    const links = (originalIndustryLinks[ind.slug] ?? []).filter((l) => isLive(l.href))
+    const links = uniqueLive([...(originalIndustryLinks[ind.slug] ?? []), ...tradeGuideLinks(ind.slug)])
     return links.length ? [{ title: `Guides for ${ind.name.toLowerCase()} businesses`, links }] : []
   }
   const names = new Map(published.map((i) => [i.slug, i.name]))
@@ -437,9 +466,10 @@ export function relatedForIndustry(ind: IndustryLike, published: IndustryLike[])
     }
   }
 
-  const guides = [...new Set(groups.flatMap((g) => g.guides))]
-    .filter((s) => isLive(`/guides/${s}`))
-    .map((s) => ({ href: `/guides/${s}`, label: guideLabels[s] ?? s }))
+  const guides = uniqueLive([
+    ...tradeGuideLinks(ind.slug),
+    ...groups.flatMap((g) => g.guides).map((s) => ({ href: `/guides/${s}`, label: guideLabels[s] ?? s })),
+  ])
 
   return [
     { title: 'Similar trades', links: trades },
