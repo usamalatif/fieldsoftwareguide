@@ -8,7 +8,7 @@ import { BreadcrumbJsonLd } from '@/components/JsonLd'
 export const metadata = buildMetadata({
   title: 'How We Review FSM Software: Our Methodology',
   description:
-    'How FieldSoftwareGuide reviews and ranks field service management software: our pricing-confidence standard, scoring criteria, and independence policy.',
+    'How FieldSoftwareGuide compares field service management software: where prices come from, what we check for each trade, and why no vendor can pay for a spot.',
   slug: 'how-we-review',
 })
 
@@ -20,8 +20,8 @@ const crumbs = [
 const criteria = [
   { t: 'Pricing (checked, not guessed)', d: 'We take the lowest plan each vendor publishes on its own pricing page and record the date checked. Custom-priced tools are labelled “Custom” — never a made-up number.' },
   { t: 'Fit for the industry', d: 'A tool is judged against what that trade actually needs — maintenance contracts for HVAC, inspections for oil & gas, asset tracking for rentals — not a generic feature checklist.' },
-  { t: 'Core features', d: 'Scheduling, dispatch, work orders, mobile app quality, invoicing/payments, and integrations (especially QuickBooks) are weighed for every tool.' },
-  { t: 'Independence', d: 'Rankings are set before any affiliate consideration. Commission never moves a tool up or down. We are not a software vendor.' },
+  { t: 'Core features', d: 'For every tool we check what the vendor documents for scheduling, dispatch, work orders, the mobile app, invoicing and payments, and integrations, especially QuickBooks.' },
+  { t: 'Independence', d: 'We do not use affiliate links or paid placements, and no vendor pays us. Visit buttons go to vendor homepages. We are not a software vendor.' },
 ]
 
 export default function HowWeReviewPage() {
@@ -48,18 +48,18 @@ export default function HowWeReviewPage() {
               FieldSoftwareGuide ranks field service management software on four things: verified
               pricing, fit for your specific industry, core features (scheduling, dispatch, work
               orders, mobile app, invoicing, integrations), and independence. We do not publish
-              star ratings: third-party review scores change often, and we only publish figures we
-              can source and date. Every price we publish comes from the vendor’s own current
-              pricing page and is dated; tools that only quote custom pricing are labelled as such,
-              never estimated. Rankings are decided on merit before any affiliate relationship is
-              considered, and commission never changes a tool’s position. We are not a software
+              star ratings or scores: third-party review scores change often, and we only publish
+              figures we can source and date. Every price we publish comes from the vendor’s own
+              current pricing page and is dated; tools that only quote custom pricing are labelled
+              as such, never estimated. Features come from vendor documentation, not hands-on
+              testing. We do not use affiliate links or paid placements, and we are not a software
               vendor, so we have no product to push.
             </p>
           </AnswerBlock>
         </div>
 
         <h2 className="text-[28px] font-extrabold tracking-[-0.02em] text-slate-900 dark:text-white">
-          What we score
+          What we check
         </h2>
         <ul className="mt-6 space-y-3">
           {criteria.map((c) => (
