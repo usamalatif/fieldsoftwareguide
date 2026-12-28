@@ -136,15 +136,11 @@ export function ComparisonTable({
         {industryName === 'Equipment Rental'
           ? 'Jobber and Housecall Pro standard annual-billing entry plans checked November 7, 2026. “Custom” means the vendor quotes per business. '
           : `Prices are each vendor’s lowest published plan with annual billing (checked ${pricesChecked}); month-to-month runs higher. “Custom” means the vendor quotes per business. `}
-        {industryName === 'Equipment Rental' || industryName === 'Oil & Gas' ? (
-          <>{site.name} may earn a commission from some software links. Compare documented features, pricing, and vendor terms before deciding.</>
-        ) : (
-          <>
-            {site.name} may earn a
-            commission from software links — this never affects our scoring. Verify current pricing for
-            your {industryName} business before deciding.
-          </>
-        )}
+        Prices and features come from the vendor pages listed in the sources at the end of this
+        page. {site.name} does not use affiliate links or paid placements.
+        {industryName === 'Equipment Rental' || industryName === 'Oil & Gas'
+          ? ' Compare documented features, pricing, and vendor terms before deciding.'
+          : ''}
       </p>
     </div>
   )

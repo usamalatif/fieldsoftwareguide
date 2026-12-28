@@ -499,15 +499,12 @@ function ProviderFit({ industry: ind }: { industry: Industry }) {
       <h2 id="provider-fit-heading" className="text-[28px] font-extrabold tracking-[-0.02em] text-slate-900 dark:text-white">
         How each shortlisted tool fits {ind.name === ind.name.toUpperCase() ? ind.name : ind.name.toLowerCase()} work
       </h2>
-      <p className="mt-2 max-w-[760px] text-[15px] leading-[1.7] text-slate-500 dark:text-slate-400">
-        Strengths and limitations below come from vendor pricing, feature, and help pages listed in
-        the sources.{isRental && (
-          <>
-            {' '}None of these tools was verified to handle rental reservations, availability,
-            or rental contracts, so pair any of them with a dedicated rental platform for that side.
-          </>
-        )}
-      </p>
+      {isRental && (
+        <p className="mt-2 max-w-[760px] text-[15px] leading-[1.7] text-slate-500 dark:text-slate-400">
+          None of these tools was verified to handle rental reservations, availability, or rental
+          contracts, so pair any of them with a dedicated rental platform for that side.
+        </p>
+      )}
       <div className="mt-5 grid grid-cols-1 gap-3.5 md:grid-cols-2">
         {rows.map(({ ref, p }) => (
           <article key={ref.slug} className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
@@ -536,8 +533,7 @@ function BySize({ industry: ind }: { industry: Industry }) {
         Which {ind.name} software should you choose?
       </h2>
       <p className="mt-2 max-w-[760px] text-[15px] leading-[1.7] text-slate-500 dark:text-slate-400">
-        Start from your team size. Published prices are annual-billing rates from each vendor’s own
-        pricing page; see the sources at the end of this page.
+        Start from your team size.
       </p>
       <div className="mt-5 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
         <table className="w-full min-w-[640px] border-collapse text-left text-sm">
@@ -607,12 +603,10 @@ function PricingList({ industry: ind, L }: { industry: Industry; L: (p: string) 
         ))}
       </dl>
       <p className="border-t border-slate-100 px-6 py-3 text-[12.5px] text-slate-400 dark:border-slate-800">
-        {ind.slug === 'equipment-rental'
-          ? ''
-          : `Lowest vendor-published plan with annual billing (checked ${fmtChecked(ind.priceRange.source?.checked)}); month-to-month rates run higher. `}
+        {ind.slug === 'equipment-rental' ? '' : `Billed annually, checked ${fmtChecked(ind.priceRange.source?.checked)}. `}
         {(isPricePublishable(ind.priceRange) || ind.slug === 'equipment-rental') && ind.priceRange.note
           ? <LinkedText text={ind.priceRange.note} L={L} />
-          : 'Custom-priced tools require a quote; costs scale with technicians and features.'}
+          : null}
       </p>
     </div>
   )
