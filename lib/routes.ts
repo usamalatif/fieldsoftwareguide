@@ -228,14 +228,14 @@ export const staticRouteLastmod: Record<string, string> = {
   '/reviews/jobber': articleDates['/reviews/jobber'].contentUpdated,
   '/reviews/housecall-pro': articleDates['/reviews/housecall-pro'].contentUpdated,
   '/reviews/servicetitan': articleDates['/reviews/servicetitan'].contentUpdated,
-  '/about': '2026-10-22',
+  '/about': '2026-12-29',
   '/contact': '2026-07-08',
   '/privacy': '2026-07-08',
   '/terms': '2026-07-08',
   '/disclaimer': '2026-12-07',
   '/cookie-policy': '2026-12-07',
-  '/how-we-review': '2026-12-28',
-  '/author/usama-latif': '2026-10-22',
+  '/how-we-review': '2026-12-29',
+  '/author/usama-latif': '2026-12-29',
 }
 
 export const staticRoutes: readonly string[] = Object.keys(staticRouteLastmod)
