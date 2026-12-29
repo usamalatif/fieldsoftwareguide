@@ -204,7 +204,7 @@ export const plumbing: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-29', // MERGE-DAY: set to merge date
+  lastUpdated: '2026-12-29',
   dataVerified: true,
   sources: [
     { name: 'Jobber plumbing software', url: 'https://www.getjobber.com/industries/plumbing-software/', checked: '2026-07-08' },
