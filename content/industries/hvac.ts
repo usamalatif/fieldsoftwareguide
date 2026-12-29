@@ -21,7 +21,9 @@ import type { Industry } from '@/lib/industries'
  * service software for small business 21 at 90.1; best hvac software for small business 7 at 74.7.
  */
 
-export type HvacTeamCostRow = { team: string; jobber: string; housecallPro: string; note: string }
+/** One row of a Jobber vs Housecall Pro cost-by-team-size table (also used by plumbing). */
+export type TeamCostRow = { team: string; jobber: string; housecallPro: string; note: string }
+export type HvacTeamCostRow = TeamCostRow
 
 /** Standard monthly rates billed annually, from the vendors' main pricing grids. */
 export const hvacTeamCosts: HvacTeamCostRow[] = [
