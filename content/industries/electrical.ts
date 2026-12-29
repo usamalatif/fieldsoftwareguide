@@ -178,7 +178,7 @@ export const electrical: Industry = {
     },
   ],
 
-  lastUpdated: '2026-12-29', // MERGE-DAY: set to merge date
+  lastUpdated: '2026-12-29',
   dataVerified: true,
   sources: [
     { name: 'Jobber electrical contractor software', url: 'https://www.getjobber.com/industries/electrical-contractor-software/', checked: '2026-10-27' },
